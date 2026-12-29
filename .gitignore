@@ -1,6 +1,7 @@
-# This checkout may live inside SkySpark's src/xeto directory.
-/forge.*/
-/utah.equips.chiller/
+/lib/
+/var/
+/fan.props
+/xeto.props
 /.build/
 /dist/
 /.tools/

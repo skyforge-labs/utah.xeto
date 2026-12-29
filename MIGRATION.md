@@ -1,6 +1,6 @@
 # Moving to the SkySpark 4 libraries
 
-Version 0.0.4 establishes the maintained SkySpark/Haxall 4.0.6 line using sys/ph
+Version 0.0.4 established the maintained SkySpark/Haxall 4.0.6 line using sys/ph
 5.0.x. The previous public release (0.0.2) and the unpublished SkySpark 3 work
 use a different namespace layout and dependency generation.
 
@@ -78,8 +78,9 @@ not rewrite historical releases.
 
 Compiled files are no longer checked into `main`. Each release is built from
 its tagged commit, tested on Windows and Linux, and includes checksums.
-The source layout is flat so this checkout can serve directly as `src/xeto/`
-inside a SkySpark work directory; the portable build stages that layout itself.
+The repository root is now the work directory. The six sources and
+`xeto-build.props` live in `src/xeto/`. Keep existing 4.0.6 source workspaces
+on the previous revision. Clone separately for 4.0.7.
 
 ## Point display names
 
@@ -109,7 +110,15 @@ Do not issue commands while validating. Compare sampled histories and site
 and equipment references before and after. Roll back the library files and
 project snapshot together if any binding or unit changes unexpectedly.
 
-The experimental 4.0.7 build lowercases the initial letter of uppercase query
+## 0.0.6 on SkySpark 4.0.7
+
+The 4.0.7 source lowercases the initial letter of uppercase query
 slots, uses typed references and integer stages, and creates named point
 subtypes for inline display overrides. Compare downstream queries and spec
 references before testing that model. Keep its binaries separate from 4.0.6.
+The 4.0.7 loader expects `xeto-meta.props` inside each binary. Rebuild from
+the new sources or install the 0.0.6 release. Keep all Utah libraries at
+the same version. For example, `HxChWEnab` becomes `hxChWEnab` and the CRAC
+slot `DaFanCmd` becomes `daFanCmd`. Electrical meter and duct points use
+4.0.7 base types with explicit measurement and direction markers. Check
+queries that select old parent specs by qualified name.

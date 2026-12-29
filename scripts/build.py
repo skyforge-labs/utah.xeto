@@ -14,10 +14,10 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 LIBS = ("utah", "utah.ahu", "utah.terminal", "utah.hotwater", "utah.chilledwater", "utah.meter")
-HAXALL_VERSION = "4.0.6"
+HAXALL_VERSION = "4.0.7"
+SRC = ROOT / "src/xeto"
 CHECKSUMS = {
     "4.0.7": "18962ca323a37a8b88f64b6daf8be4dfff34517871787564498abc5a535929b7",
-    "4.0.6": "b0d5347f3614f8d8bef317e28e51e66e7fcb6d6879c731549b90108eb3430dc8",
 }
 
 
@@ -70,42 +70,6 @@ def init_work(work):
     (work / "xeto.props").write_text("path=\n", encoding="utf-8")
 
 
-def adapt_407(src, props):
-    """Transform the isolated copy for the Xeto 4.0.7 compiler."""
-    for path in src.glob("utah*/*.xeto"):
-        text = path.read_text(encoding="utf-8")
-        if path.name == "lib.xeto":
-            text = re.sub(r'BuildVar "([\w.]+)"', lambda m: json.dumps(props[m[1]]), text)
-            text = text.replace('"ph.equips"', '"sys.refs"')
-        text = re.sub(r"(?m)^( +)([A-Z])(?=\w*:)", lambda m: m[1] + m[2].lower(), text)
-        text = text.replace("equipRef: Ref ", "equipRef: sys.refs::ContainedByRef ")
-        text = text.replace("airRef: MultiRef", "airRef: sys.refs::FedByRef")
-        text = text.replace("stage: Number", "stage: Int")
-        if path.name == "points.elec.xeto":
-            text = re.sub(r"ElecAcTotalImport(\w+)Sensor {", r"ElecAc\1Sensor {\n  total\n  import", text)
-            text = text.replace("ElecAcTotalPfSensor {", "ElecAcPfSensor {\n  total")
-            text = re.sub(r"ElecAcLAvg(?:Unsigned)?Rms(\w+)Sensor {", r"ElecAcRms\1Sensor {\n  elecLineAvg", text)
-        text = re.sub(r"siteRef: Ref<of: *Site>", "siteRef: sys.refs::ContainedByRef<of:Site>", text)
-        for old, base, marker in [
-            ("NaturalGasMeter", "FlowMeter", "naturalGas"),
-            ("WaterMeter", "FlowMeter", "water"),
-            ("InletAirTempSensor", "DuctAirTempSensor", "inlet"),
-            ("DischargeAirFlowSp", "DuctAirFlowSp", "discharge"),
-            ("DischargeDamperCmd", "DuctAirDamperModulatingCmd", "discharge"),
-        ]:
-            text = re.sub(r"\b" + old + r"\b([^{\n]*\{)", base + r"\1\n  " + marker, text)
-        # Inline query refinements in 4.0.7 only accept global tags.
-        # Give each pair of custom display names a nominal point subtype.
-        extra = {}
-        def specialize(m):
-            name = re.findall(r"(?m)^(\w+):", text[:m.start()])[-1] + m[1][0].upper() + m[1][1:] + "Point"
-            name = extra.setdefault((m[2], m[4]), name)
-            return f"    {m[1]}: {name}{m[3]}"
-        text = re.sub(r"(?m)^    (\w+): +(\w+)(\??) +(\{\n +navNameShort:.*\n +navNameLong:.*\n    \})", specialize, text)
-        text += "".join(f"\n{name}: {base} {body}\n" for (base, body), name in extra.items())
-        path.write_text(text, encoding="utf-8")
-
-
 def check_notices(root):
     for lib in LIBS:
         for path in (root / lib).rglob("*.xeto"):
@@ -115,12 +79,16 @@ def check_notices(root):
 
 
 def build(home, package=False):
+    if not (home / "lib/xeto/sys.refs.xetolib").is_file():
+        raise RuntimeError("Use SkySpark or Haxall 4.0.7 with sys.refs")
+    if {p.name for p in SRC.iterdir() if p.is_dir()} != set(LIBS):
+        raise RuntimeError("SkySpark indexes every directory under src/xeto. Check the library list.")
+    check_notices(SRC)
     if package:
-        check_notices(ROOT)
         status = subprocess.check_output(["git", "status", "--porcelain", "--untracked-files=normal"], cwd=ROOT, text=True)
         if status.strip():
             raise RuntimeError("Commit source changes before packaging so the manifest identifies the exact source")
-    props = dict(line.split("=", 1) for line in (ROOT / "build.props").read_text().splitlines() if "=" in line and not line.startswith("//"))
+    props = dict(line.split("=", 1) for line in (SRC / "xeto-build.props").read_text().splitlines() if "=" in line and not line.startswith("//"))
     version = props["utah.version"]
     if not re.fullmatch(r"\d+\.\d+\.\d+", version):
         raise RuntimeError("utah.version must have three numeric components")
@@ -134,18 +102,20 @@ def build(home, package=False):
         init_work(work)
         src = work / "src/xeto"
         src.mkdir(parents=True)
-        shutil.copy2(ROOT / "build.props", src)
+        shutil.copy2(SRC / "xeto-build.props", src)
         for lib in LIBS:
-            if not (ROOT / lib / "lib.xeto").is_file():
+            if not (SRC / lib / "lib.xeto").is_file():
                 raise RuntimeError(f"Missing library manifest: {lib}")
-            shutil.copytree(ROOT / lib, src / lib)
-        modern = (home / "lib/xeto/ph.equips.x.xetolib").exists()
-        if modern and package:
-            raise RuntimeError("The preview ZIP targets 4.0.6 only. Run 4.0.7 validation without --package.")
-        if modern:
-            adapt_407(src, props)
+            shutil.copytree(SRC / lib, src / lib)
         print(run_xeto(home, work, "build", *LIBS), flush=True)
-        artifacts = [work / "lib/xeto" / f"{lib}.xetolib" for lib in LIBS]
+        # GitHubRepo fetches one library at a time. Boot a new environment
+        # after installing the base so domains can only see that dependency.
+        remote = base / "github"
+        init_work(remote)
+        for group in (LIBS[:1], LIBS[1:]):
+            print(run_fan(home, remote, str(ROOT / "scripts/github_install.fan"),
+                          str(src), *group), flush=True)
+        artifacts = [remote / "lib/xeto" / f"{lib}.xetolib" for lib in LIBS]
         for artifact in artifacts:
             if not artifact.is_file() or artifact.stat().st_size == 0:
                 raise RuntimeError(f"Build did not produce {artifact.name}")
@@ -157,8 +127,6 @@ def build(home, package=False):
         output.mkdir(parents=True)
         for artifact in artifacts:
             shutil.copy2(artifact, output)
-        listing = run_xeto(home, installed, "repo", *LIBS)
-        (base / "repo.txt").write_text(listing, encoding="utf-8")
         dump_dir = base / "dump"
         dump_dir.mkdir()
         run_xeto(home, installed, "dump", *LIBS, "-outDir", str(dump_dir))
@@ -167,8 +135,15 @@ def build(home, package=False):
             if not dump.is_file() or not dump.stat().st_size:
                 raise RuntimeError(f"Installed library could not be loaded: {lib}")
         print(f"PASS: all {len(LIBS)} compiled libraries load without Utah source", flush=True)
-        checks = run_fan(home, installed, str(ROOT / "scripts/check_point_names.fan")).splitlines()
+        validator = str(ROOT / "scripts/check_point_names.fan")
+        checks = run_fan(home, installed, validator).splitlines()
         inventory = [line[6:] for line in checks if line.startswith("POINT\t")]
+        local = base / "offline"
+        init_work(local)
+        shutil.copytree(work / "lib/xeto", local / "lib/xeto")
+        direct = run_fan(home, local, validator).splitlines()
+        if not inventory or sorted(inventory) != sorted(line[6:] for line in direct if line.startswith("POINT\t")):
+            raise RuntimeError("GitHub and local builds produced different point inventories")
         print("\n".join(line for line in checks if not line.startswith("POINT\t")), flush=True)
         (stage_parent / f"points-{home.name}.tsv").write_text("\n".join(inventory), encoding="utf-8")
         if not package:
@@ -183,11 +158,11 @@ def build(home, package=False):
         for name in docs:
             shutil.copy2(ROOT / name, dest)
         commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
-        manifest = {"version": version, "commit": commit, "toolchain": str(home), "libraries": list(LIBS)}
+        manifest = {"version": version, "commit": commit, "libraries": list(LIBS), "target": "4.0.7"}
         # Keep release metadata portable: do not disclose the builder's local path.
-        manifest["toolchain"] = HAXALL_VERSION if home.name == f"haxall-{HAXALL_VERSION}" else "external (see build log)"
+        manifest["toolchain"] = home.name if home.name in ("haxall-4.0.7", "skyspark-4.0.7") else "external"
         (dest / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
-        bundle = dest / f"utah-xeto-{version}-skyspark4.zip"
+        bundle = dest / f"utah-xeto-{version}-skyspark-4.0.7.zip"
         with zipfile.ZipFile(bundle, "w", zipfile.ZIP_DEFLATED) as z:
             for artifact in artifacts:
                 z.write(dest / artifact.name, f"lib/xeto/{artifact.name}")
