@@ -1,0 +1,179 @@
+//
+// Copyright (c) 2025, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   24 Nov 2025   James Gessel   Creation
+//
+// Hot Water Heating System Points - Pump, Valve, Temperatures
+
+// HW valves / HtgCmd / HWElecHtg* live in utah/points.cross.xeto
+
+///////////////////////////////////////////
+// Heating coil water/air entering/leaving temperature
+///////////////////////////////////////////
+
+UtahHWCWETemp: UtahHeatingCoil & UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWCWETemp"
+  navNameLong: Str "Hot Water Coil Entering Water Temperature"
+  hot
+  water
+  navName: "HWCWETemp"
+}
+
+// Heating coil water leaving temperature
+UtahHWCWLTemp: UtahHeatingCoil & UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "HCWLTemp"
+  navNameLong: Str "Hot Water Coil Leaving Water Temperature"
+  hot
+  water
+  navName: "HCWLTemp"
+}
+
+// Heating coil air entering temperature
+UtahHWCAETemp: UtahHeatingCoil & UtahAirTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWCAETemp"
+  navNameLong: Str "Hot Water Coil Entering Air Temperature"
+  hot
+  water
+  navName: "HWCAETemp"
+}
+
+// Heating coil air leaving temperature
+UtahHWCALTemp: UtahHeatingCoil & UtahAirTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWCALTemp"
+  navNameLong: Str "Hot Water Coil Leaving Air Temperature"
+  hot
+  water
+  navName: "HWCALTemp"
+}
+
+///////////////////////////////////////////
+// Hot water circulation pump command
+///////////////////////////////////////////
+
+// Hot water circulation pump status
+UtahHWCPSts: UtahCPCmdSts & UtahHisCov {
+  navNameShort: Str "HWCPSts"
+  navNameLong: Str "Hot Water Circulation Pump Status"
+  hot
+  water
+  navName: "HWCPSts"
+}
+
+///////////////////////////////////////////
+// Hot water Electric Heating
+///////////////////////////////////////////
+
+// Preferred electric heat (no HotWater)
+UtahElecHtgCmd: UtahElecCmd & UtahHisCov {
+  navNameShort: Str "ElecHtgCmd"
+  navNameLong: Str "Electric Heating Command"
+  heating
+  navName: "ElecHtgCmd"
+}
+
+UtahElecHtgCmdSts: UtahElecCmdSts & UtahHisCov {
+  navNameShort: Str "ElecHtgSts"
+  navNameLong: Str "Electric Heating Status"
+  heating
+  navName: "ElecHtgSts"
+}
+
+UtahElecHtgPower: NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "ElecHtgPower"
+  navNameLong: Str "Electric Heating Power"
+  elec
+  power
+  heating
+  unit: Unit <quantity:"power"> "kW"
+  navName: "ElecHtgPower"
+}
+
+UtahElecHtgLAT: UtahHeatingCoil & UtahAirTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "ElecHtgLAT"
+  navNameLong: Str "Electric Heating Leaving Air Temperature"
+  elec
+  navName: "ElecHtgLAT"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Natural gas heat
+//////////////////////////////////////////////////////////////////////////
+
+UtahGasHtgCmd: RunCmd & UtahHisCov {
+  navNameShort: Str "GasHtgCmd"
+  navNameLong: Str "Gas Heating Command"
+  naturalGas
+  heating
+  navName: "GasHtgCmd"
+}
+
+UtahGasHtgCmdSts: RunSensor & UtahHisCov {
+  navNameShort: Str "GasHtgSts"
+  navNameLong: Str "Gas Heating Status"
+  naturalGas
+  heating
+  navName: "GasHtgSts"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Steam heat
+//////////////////////////////////////////////////////////////////////////
+
+UtahStmHtgVlvCmd: UtahHeatingCoil & UtahStmVlvCmd & UtahHisCov {
+  navNameShort: Str "StmHtgVlvCmd"
+  navNameLong: Str "Steam Heating Valve Command"
+  steam
+  navName: "StmHtgVlvCmd"
+}
+
+UtahStmHtgVlvPos: UtahHeatingCoil & UtahStmVlvPos & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmHtgVlvPos"
+  navNameLong: Str "Steam Heating Valve Position Command"
+  steam
+  navName: "StmHtgVlvPos"
+}
+
+UtahStmHtgLAT: UtahHeatingCoil & UtahAirTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmHtgLAT"
+  navNameLong: Str "Steam Heating Leaving Air Temperature"
+  steam
+  navName: "StmHtgLAT"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Heating coil flow / DP / power / energy (AHU-scoped)
+//////////////////////////////////////////////////////////////////////////
+
+UtahHWCFlow: UtahHeatingCoil & UtahWaterFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWCFlow"
+  navNameLong: Str "Hot Water Coil Flow"
+  hot
+  water
+  navName: "HWCFlow"
+}
+
+UtahHWCDP: UtahHeatingCoil & UtahWaterDPSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWCDP"
+  navNameLong: Str "Hot Water Coil Differential Pressure"
+  hot
+  water
+  navName: "HWCDP"
+}
+
+UtahHWCPower: UtahHeatingCoil & UtahWaterPowerSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWCPower"
+  navNameLong: Str "Hot Water Coil Power"
+  hot
+  water
+  navName: "HWCPower"
+}
+
+UtahHWCEnergy: UtahHeatingCoil & UtahWaterEnergySensor & UtahHisConsumptionMajorEquip {
+  navNameShort: Str "HWCEnergy"
+  navNameLong: Str "Hot Water Coil Energy"
+  hot
+  water
+  navName: "HWCEnergy"
+}

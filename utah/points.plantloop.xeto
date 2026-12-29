@@ -1,0 +1,334 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// Primary/secondary plant-loop point hierarchy.
+// Abstracts carry loop role; ChW/HW concretes add fluid markers + navName.
+
+//////////////////////////////////////////////////////////////////////////
+// Abstracts — primary / secondary water loop
+//////////////////////////////////////////////////////////////////////////
+
+UtahPriRetTemp: UtahPrimary & UtahWaterTempReturn & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahPriSupTemp: UtahPrimary & UtahWaterTempSupply & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahPriSupTempSp: UtahPrimary & UtahWaterTempSupplySp & UtahHisCov <abstract> {
+  water
+}
+
+UtahSecRetTemp: UtahSecondary & UtahWaterTempReturn & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahSecSupTemp: UtahSecondary & UtahWaterTempSupply & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahSecSupTempSp: UtahSecondary & UtahWaterTempSupplySp & UtahHisCov <abstract> {
+  water
+}
+
+UtahPriFlow: UtahPrimary & UtahWaterFlowSensor & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahSecFlow: UtahSecondary & UtahWaterFlowSensor & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahPriVol: UtahPrimary & UtahWaterVolumeSensor & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahSecVol: UtahSecondary & UtahWaterVolumeSensor & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahPriPress: UtahPrimary & UtahWaterPressSensor & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahPriPressSp: UtahPrimary & UtahWaterPressSp & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahSecPress: UtahSecondary & UtahWaterPressSensor & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahSecPressSp: UtahSecondary & UtahWaterPressSp & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahPriDP: UtahPrimary & UtahWaterDPSensor & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahPriDPSp: UtahPrimary & UtahWaterDPSp & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahSecDP: UtahSecondary & UtahWaterDPSensor & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+UtahSecDPSp: UtahSecondary & UtahWaterDPSp & UtahHisSampledMajorEquip <abstract> {
+  water
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Chilled water concretes
+//////////////////////////////////////////////////////////////////////////
+
+UtahPriChWRetTemp: UtahPriRetTemp {
+  navNameShort: Str "PriChWRetTemp"
+  navNameLong: Str "Primary Chilled Water Return Temperature"
+  chilled
+  navName: "PriChWRetTemp"
+}
+UtahPriChWSupTemp: UtahPriSupTemp {
+  navNameShort: Str "PriChWSupTemp"
+  navNameLong: Str "Primary Chilled Water Supply Temperature"
+  chilled
+  navName: "PriChWSupTemp"
+}
+UtahPriChWSupTempSp: UtahPriSupTempSp {
+  navNameShort: Str "PriChWSupTempSp"
+  navNameLong: Str "Primary Chilled Water Supply Temperature Setpoint"
+  chilled
+  navName: "PriChWSupTempSp"
+}
+UtahSecChWRetTemp: UtahSecRetTemp {
+  navNameShort: Str "SecChWRetTemp"
+  navNameLong: Str "Secondary Chilled Water Return Temperature"
+  chilled
+  navName: "SecChWRetTemp"
+}
+UtahSecChWSupTemp: UtahSecSupTemp {
+  navNameShort: Str "SecChWSupTemp"
+  navNameLong: Str "Secondary Chilled Water Supply Temperature"
+  chilled
+  navName: "SecChWSupTemp"
+}
+UtahSecChWSupTempSp: UtahSecSupTempSp {
+  navNameShort: Str "SecChWSupTempSp"
+  navNameLong: Str "Secondary Chilled Water Supply Temperature Setpoint"
+  chilled
+  navName: "SecChWSupTempSp"
+}
+UtahPriChWFlow: UtahPriFlow {
+  navNameShort: Str "PriChWFlow"
+  navNameLong: Str "Primary Chilled Water Flow"
+  chilled
+  navName: "PriChWFlow"
+}
+UtahSecChWFlow: UtahSecFlow {
+  navNameShort: Str "SecChWFlow"
+  navNameLong: Str "Secondary Chilled Water Flow"
+  chilled
+  navName: "SecChWFlow"
+}
+UtahPriChWVol: UtahPriVol {
+  navNameShort: Str "PriChWVol"
+  navNameLong: Str "Primary Chilled Water Volume"
+  chilled
+  navName: "PriChWVol"
+}
+UtahSecChWVol: UtahSecVol {
+  navNameShort: Str "SecChWVol"
+  navNameLong: Str "Secondary Chilled Water Volume"
+  chilled
+  navName: "SecChWVol"
+}
+UtahPriChWPress: UtahPriPress {
+  navNameShort: Str "PriChWPress"
+  navNameLong: Str "Primary Chilled Water Pressure"
+  chilled
+  navName: "PriChWPress"
+}
+UtahPriChWPressSp: UtahPriPressSp {
+  navNameShort: Str "PriChWPressSp"
+  navNameLong: Str "Primary Chilled Water Pressure Setpoint"
+  chilled
+  navName: "PriChWPressSp"
+}
+UtahSecChWPress: UtahSecPress {
+  navNameShort: Str "SecChWPress"
+  navNameLong: Str "Secondary Chilled Water Pressure"
+  chilled
+  navName: "SecChWPress"
+}
+UtahSecChWPressSp: UtahSecPressSp {
+  navNameShort: Str "SecChWPressSp"
+  navNameLong: Str "Secondary Chilled Water Pressure Setpoint"
+  chilled
+  navName: "SecChWPressSp"
+}
+UtahPriChWDP: UtahPriDP {
+  navNameShort: Str "PriChWDP"
+  navNameLong: Str "Primary Chilled Water Differential Pressure"
+  chilled
+  navName: "PriChWDP"
+}
+UtahPriChWDPSp: UtahPriDPSp {
+  navNameShort: Str "PriChWDPSp"
+  navNameLong: Str "Primary Chilled Water Differential Pressure Setpoint"
+  chilled
+  navName: "PriChWDPSp"
+}
+UtahSecChWDP: UtahSecDP {
+  navNameShort: Str "SecChWDP"
+  navNameLong: Str "Secondary Chilled Water Differential Pressure"
+  chilled
+  navName: "SecChWDP"
+}
+UtahSecChWDPSp: UtahSecDPSp {
+  navNameShort: Str "SecChWDPSp"
+  navNameLong: Str "Secondary Chilled Water Differential Pressure Setpoint"
+  chilled
+  navName: "SecChWDPSp"
+}
+
+UtahChWEnergy: UtahWaterEnergySensor & UtahHisConsumptionMajorEquip {
+  navNameShort: Str "ChWEnergy"
+  navNameLong: Str "Chilled Water Energy"
+  chilled
+  water
+  navName: "ChWEnergy"
+  unit: Unit <quantity:"energy"> "MMBTU"
+}
+
+UtahChWPower: UtahWaterPowerSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWPower"
+  navNameLong: Str "Chilled Water Power"
+  chilled
+  water
+  navName: "ChWPower"
+}
+
+UtahChWTons: UtahTons & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWTons"
+  navNameLong: Str "Chilled Water Tons"
+  chilled
+  water
+  navName: "ChWTons"
+  unit: Unit <quantity:"power"> "tonref"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Hot water concretes
+//////////////////////////////////////////////////////////////////////////
+
+UtahPriHWRetTemp: UtahPriRetTemp {
+  navNameShort: Str "PriHWRetTemp"
+  navNameLong: Str "Primary Hot Water Return Temperature"
+  hot
+  navName: "PriHWRetTemp"
+}
+UtahPriHWSupTemp: UtahPriSupTemp {
+  navNameShort: Str "PriHWSupTemp"
+  navNameLong: Str "Primary Hot Water Supply Temperature"
+  hot
+  navName: "PriHWSupTemp"
+}
+UtahPriHWSupTempSp: UtahPriSupTempSp {
+  navNameShort: Str "PriHWSupTempSp"
+  navNameLong: Str "Primary Hot Water Supply Temperature Setpoint"
+  hot
+  navName: "PriHWSupTempSp"
+}
+UtahSecHWRetTemp: UtahSecRetTemp {
+  navNameShort: Str "SecHWRetTemp"
+  navNameLong: Str "Secondary Hot Water Return Temperature"
+  hot
+  navName: "SecHWRetTemp"
+}
+UtahSecHWSupTemp: UtahSecSupTemp {
+  navNameShort: Str "SecHWSupTemp"
+  navNameLong: Str "Secondary Hot Water Supply Temperature"
+  hot
+  navName: "SecHWSupTemp"
+}
+UtahSecHWSupTempSp: UtahSecSupTempSp {
+  navNameShort: Str "SecHWSupTempSp"
+  navNameLong: Str "Secondary Hot Water Supply Temperature Setpoint"
+  hot
+  navName: "SecHWSupTempSp"
+}
+UtahPriHWFlow: UtahPriFlow {
+  navNameShort: Str "PriHWFlow"
+  navNameLong: Str "Primary Hot Water Flow"
+  hot
+  navName: "PriHWFlow"
+}
+UtahSecHWFlow: UtahSecFlow {
+  navNameShort: Str "SecHWFlow"
+  navNameLong: Str "Secondary Hot Water Flow"
+  hot
+  navName: "SecHWFlow"
+}
+UtahPriHWVol: UtahPriVol {
+  navNameShort: Str "PriHWVol"
+  navNameLong: Str "Primary Hot Water Volume"
+  hot
+  navName: "PriHWVol"
+}
+UtahSecHWVol: UtahSecVol {
+  navNameShort: Str "SecHWVol"
+  navNameLong: Str "Secondary Hot Water Volume"
+  hot
+  navName: "SecHWVol"
+}
+UtahPriHWPress: UtahPriPress {
+  navNameShort: Str "PriHWPress"
+  navNameLong: Str "Primary Hot Water Pressure"
+  hot
+  navName: "PriHWPress"
+}
+UtahPriHWPressSp: UtahPriPressSp {
+  navNameShort: Str "PriHWPressSp"
+  navNameLong: Str "Primary Hot Water Pressure Setpoint"
+  hot
+  navName: "PriHWPressSp"
+}
+UtahSecHWPress: UtahSecPress {
+  navNameShort: Str "SecHWPress"
+  navNameLong: Str "Secondary Hot Water Pressure"
+  hot
+  navName: "SecHWPress"
+}
+UtahSecHWPressSp: UtahSecPressSp {
+  navNameShort: Str "SecHWPressSp"
+  navNameLong: Str "Secondary Hot Water Pressure Setpoint"
+  hot
+  navName: "SecHWPressSp"
+}
+UtahPriHWDP: UtahPriDP {
+  navNameShort: Str "PriHWDP"
+  navNameLong: Str "Primary Hot Water Differential Pressure"
+  hot
+  navName: "PriHWDP"
+}
+UtahPriHWDPSp: UtahPriDPSp {
+  navNameShort: Str "PriHWDPSp"
+  navNameLong: Str "Primary Hot Water Differential Pressure Setpoint"
+  hot
+  navName: "PriHWDPSp"
+}
+UtahSecHWDP: UtahSecDP {
+  navNameShort: Str "SecHWDP"
+  navNameLong: Str "Secondary Hot Water Differential Pressure"
+  hot
+  navName: "SecHWDP"
+}
+UtahSecHWDPSp: UtahSecDPSp {
+  navNameShort: Str "SecHWDPSp"
+  navNameLong: Str "Secondary Hot Water Differential Pressure Setpoint"
+  hot
+  navName: "SecHWDPSp"
+}

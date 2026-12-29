@@ -1,0 +1,106 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   05 Jan 2026   Paul Quinn   Creation
+//
+// Condenser Water System Points - Valves, Coil Temperatures, Circ Pumps, Flow
+
+//////////////////////////////////////////////////////////////////////////
+// Condenser Water Points
+//////////////////////////////////////////////////////////////////////////
+
+//UtahCW: Water & UtahCondenser {  //  Moved to UtahComponents
+//  navName: "CW"
+//}
+
+//////////////////////////////////////////////////////////////////////////
+// CondenserIsolation Valve Points
+//////////////////////////////////////////////////////////////////////////
+
+// Condenser water isolation valve command
+UtahCWIsoVlvCmd: UtahCW & UtahIsoValveCmd & UtahHisCov {
+  navNameShort: Str "CWIsoVlvCmd"
+  navNameLong: Str "Condenser Water Isolation Valve Command"
+  navName: "CWIsoVlvPos"
+}
+
+// Condenser water isolation valve position
+UtahCWIsoVlvPos: UtahCW & UtahIsoValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "CWIsoVlvPos"
+  navNameLong: Str "Condenser Water Isolation Valve Position Command"
+  navName: "ChWIsoVlvPos"
+}
+
+// Condenser water isolation valve position status
+UtahCWIsoVlvPosSts: UtahCW & UtahIsoValvePosSts & UtahHisCov {
+  navNameShort: Str "CWIsoVlvPosSts"
+  navNameLong: Str "Condenser Water Isolation Valve Position Feedback"
+  navName: "CWIsoVlvPosSts"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Condenser Water Temperature Points
+//////////////////////////////////////////////////////////////////////////
+
+// Condenser water entering temperature
+UtahCWETemp: UtahCW & UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "CWETemp"
+  navNameLong: Str "Condenser Water Entering Temperature"
+  navName: "CWETemp"
+}
+
+// Condenser water leaving temperature
+UtahCWLTemp: UtahCW & UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "CWLTemp"
+  navNameLong: Str "Condenser Water Leaving Temperature"
+  navName: "CWLTemp"
+}
+
+// Condenser water leaving temperature setpoint
+UtahCWLTempSp: UtahCW & UtahWaterTempLeavingSp & UtahHisCov {
+  navNameShort: Str "CWLTempSp"
+  navNameLong: Str "Condenser Water Leaving Temperature Setpoint"
+  navName: "CWLTempSp"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Pump Command Points
+//////////////////////////////////////////////////////////////////////////
+
+// Condenser water circulation pump command
+UtahCWCPCmd: UtahCW & UtahCPCmd & UtahHisCov {
+  navNameShort: Str "CWCPCmd"
+  navNameLong: Str "Condenser Water Circulation Pump Command"
+  navName: "CWCPCmd"
+}
+
+// Condenser water circulation pump command status
+UtahCWCPCmdSts: UtahCW & UtahCPCmdSts & UtahHisCov {
+  navNameShort: Str "CWCPCmdSts"
+  navNameLong: Str "Condenser Water Circulation Pump Status"
+  navName: "CWCPCmdSts"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Condenser Water Flow Points
+//////////////////////////////////////////////////////////////////////////
+
+// Condenser water flow
+UtahCWFlow: UtahCW & UtahWaterFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "CWFlow"
+  navNameLong: Str "Condenser Water Flow"
+  navName: "CWFlow"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Condenser Water Diff Pressure Points
+//////////////////////////////////////////////////////////////////////////
+
+// Condenser Water Diff Pressure
+UtahCWDP: UtahCW & UtahWaterDPSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "CWDP"
+  navNameLong: Str "Condenser Water Differential Pressure"
+  navName: "CWDP"
+}

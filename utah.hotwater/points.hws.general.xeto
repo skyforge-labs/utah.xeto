@@ -1,0 +1,77 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   09 Jan 2026   Paul Quinn   Creation
+//
+// General Hot Water Points - Enable, Command
+
+//////////////////////////////////////////////////////////////////////////
+// General HWS Points
+//////////////////////////////////////////////////////////////////////////
+
+// Makeup Water Valve
+UtahHWMkupWVlvCmd: UtahMakeupValveCmd & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWMkupWVlvCmd"
+  navNameLong: Str "Hot Water Makeup Water Valve Command"
+  hot
+  water
+  navName: "HWMkupWVlvCmd"
+}
+
+// Bypass Water Valve command
+UtahHWBypVlvCmd: UtahBypassValveCmd & UtahHisCov {
+  navNameShort: Str "HWBypVlvCmd"
+  navNameLong: Str "Hot Water Bypass Valve Command"
+  hot
+  water
+  navName: "HWBypVlvCmd"
+}
+
+// Bypass Water Valve
+UtahHWBypVlvPos: UtahBypassValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWBypVlvPos"
+  navNameLong: Str "Hot Water Bypass Valve Position Command"
+  hot
+  water
+  navName: "HWBypVlvPos"
+}
+
+// Bypass Water Valve status
+UtahHWBypVlvPosSts: UtahBypassValvePosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWBypVlvPosSts"
+  navNameLong: Str "Hot Water Bypass Valve Position Feedback"
+  hot
+  water
+  navName: "HWBypVlvPosSts"
+}
+
+// Hot water isolation valve command status (secondary loop SEC)
+UtahHWIsoVlvCmdSts: UtahIsoValveCmdSts & UtahHisCov {
+  navNameShort: Str "HWIsoVlvCmdSts"
+  navNameLong: Str "Hot Water Isolation Valve Status"
+  hot
+  water
+  navName: "HWIsoVlvCmdSts"
+}
+
+// Secondary hot water entering temp setpoint
+UtahSecHWETempSp: UtahSecondary & UtahWaterTempSp & UtahHisCov {
+  navNameShort: Str "SecHWETempSp"
+  navNameLong: Str "Secondary Hot Water Entering Temperature Setpoint"
+  hot
+  water
+  entering
+  navName: "SecHWETempSp"
+}
+// Building Max Hot Water Valve Position
+UtahBldgHWVlvPosMax: UtahValvePos & UtahHisCov {
+  navNameShort: Str "BldgHWVlvPosMax"
+  navNameLong: Str "Building Hot Water Valve Maximum Position Command"
+  hot
+  water
+  building
+  max
+  navName: "BldgChWVlvPosMax"
+}

@@ -1,0 +1,180 @@
+//
+// Copyright (c) 2025, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   24 Nov 2025   James Gessel   Creation
+//
+// Return Air Points - Temperature, Humidity, Fan, Damper, Pressure
+
+// Return Air Points
+
+//////////////////////////////////////////////////////////////////////////
+// Return air temperature
+//////////////////////////////////////////////////////////////////////////
+
+// UtahRaTemp → utah/points.cross.xeto
+
+// Return air temperature setpoint
+UtahRaTempSp: UtahReturn & UtahAirTempSp & UtahHisCov{
+  navNameShort: Str "RaTempSp"
+  navNameLong: Str "Return Air Temperature Setpoint"
+  navName: "RaTempSp"
+  color: Str? "green"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Return air humidity
+//////////////////////////////////////////////////////////////////////////
+
+UtahRaHum: UtahReturn & UtahAirHumiditySensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaHum"
+  navNameLong: Str "Return Air Humidity"
+  navName: "RaHum"
+}
+
+// Return air Dehumidify setpoint
+UtahRaDehumidifySp: UtahReturn & UtahAirDehumidifySp & UtahHisCov {
+  navNameShort: Str "RaDehumidifySp"
+  navNameLong: Str "Return Air Dehumidification Setpoint"
+  navName: "RaHumSp"
+}
+
+// Return air Humidify setpoint
+UtahRaHumidifySp: UtahReturn & UtahAirHumidifySp & UtahHisCov {
+  navNameShort: Str "RaHumidifySp"
+  navNameLong: Str "Return Air Humidification Setpoint"
+  navName: "RaHumSp"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Return air damper
+//////////////////////////////////////////////////////////////////////////
+
+// Return air damper position
+UtahRaDmprPos: UtahReturn & UtahDamperPos & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaDmprPos"
+  navNameLong: Str "Return Air Damper Position Command"
+  navName: "RaDmprPos"
+}
+
+UtahRaDmprPosSts: UtahReturn & UtahDamperPosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaDmprPosSts"
+  navNameLong: Str "Return Air Damper Position Feedback"
+  navName: "RaDmprPosSts"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Return air fan command
+//////////////////////////////////////////////////////////////////////////
+
+UtahRaFanCmd: UtahReturn & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "RaFanCmd"
+  navNameLong: Str "Return Air Fan Command"
+  navName: "RaFanCmd"
+}
+
+// Return air fan status
+UtahRaFanCmdSts: UtahReturn & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "RaFanSts"
+  navNameLong: Str "Return Air Fan Status"
+  navName: "RaFanSts"
+}
+
+// Return air fan speed
+UtahRaFanSpd: UtahReturn & UtahFanSpd & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaFanSpd"
+  navNameLong: Str "Return Air Fan Speed Command"
+  navName: "RaFanSpd"
+}
+
+UtahRaFanSpdSts: UtahReturn & UtahFanSpdSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaFanSpdSts"
+  navNameLong: Str "Return Air Fan Speed Feedback"
+  navName: "RaFanSpdSts"
+}
+
+// Return air fan frequency
+UtahRaFanFreq: UtahReturn & UtahFanFreqSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaFanFreq"
+  navNameLong: Str "Return Air Fan Frequency"
+  navName: "RaFanFreq"
+}
+
+// Return air fan enable
+UtahRaFanEnab: UtahReturn & UtahFanEnabCmd & UtahHisCov {
+  navNameShort: Str "RaFanEnab"
+  navNameLong: Str "Return Air Fan Enable Command"
+  navName: "RaFanEnab"
+}
+
+// Return air fan electrical power
+UtahRaFanPower: UtahReturn & UtahFanPowerPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaFanPower"
+  navNameLong: Str "Return Air Fan Power"
+  navName: "RaFanPower"
+}
+
+// Return air fan alarm
+UtahRaFanAlrm: UtahReturn & UtahFanAlarmPoint & UtahHisCov {
+  navNameShort: Str "RaFanAlrm"
+  navNameLong: Str "Return Air Fan Alarm"
+  navName: "RaFanAlrm"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Return air flow
+//////////////////////////////////////////////////////////////////////////
+
+UtahRaFlow: UtahReturn & UtahAirFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaFlow"
+  navNameLong: Str "Return Air Flow"
+  navName: "RaFlow"
+}
+
+UtahRaFlowSp: UtahReturn & UtahAirFlowSp & UtahHisCov {
+  navNameShort: Str "RaFlowSp"
+  navNameLong: Str "Return Air Flow Setpoint"
+  navName: "RaFlowSp"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Return air CO2
+//////////////////////////////////////////////////////////////////////////
+
+UtahRaCO2: UtahReturn & UtahAirCo2Sensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaCO2"
+  navNameLong: Str "Return Air Carbon Dioxide"
+  navName: "RaCO2"
+}
+
+UtahRaCO2Sp: UtahReturn & UtahAirCo2Sp & UtahHisCov {
+  navNameShort: Str "RaCO2Sp"
+  navNameLong: Str "Return Air Carbon Dioxide Setpoint"
+  navName: "RaCO2Sp"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Return air pressure
+//////////////////////////////////////////////////////////////////////////
+
+UtahRaPress: UtahReturn & UtahAirPressureSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaPress"
+  navNameLong: Str "Return Air Pressure"
+  navName: "RaPress"
+}
+
+// Return air pressure setpoint
+UtahRaPressSp: UtahReturn & UtahAirPressureSp & UtahHisCov {
+  navNameShort: Str "RaPressSp"
+  navNameLong: Str "Return Air Pressure Setpoint"
+  navName: "RaPressSp"
+}
+
+// Return air pressure high alarm
+UtahRaPressAlrmHi: UtahReturn & UtahAirPressureAlarmPoint & UtahHisCov {
+  navNameShort: Str "RaPressAlrmHi"
+  navNameLong: Str "Return Air High Pressure Alarm"
+  high
+  navName: "RaPressAlrmHi"
+}

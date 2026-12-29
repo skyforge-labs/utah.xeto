@@ -1,0 +1,154 @@
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahAhuHvacModeSts: EnumPoint & SensorPoint & UtahHisCov {
+  navNameShort: Str "HvacModeSts"
+  navNameLong: Str "Air Handler Heating Ventilation and Air Conditioning Mode Status"
+  hvac
+  mode
+  enum: Str?
+  navName: "HvacModeSts"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahAhuState: EnumPoint & SensorPoint & UtahHisCov {
+  navNameShort: Str "AhuState"
+  navNameLong: Str "Air Handler State"
+  state
+  enum: Str?
+  navName: "AhuState"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahChWReturnTemp: UtahWaterTempReturn & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWReturnTemp"
+  navNameLong: Str "Chilled Water Return Temperature"
+  chilled
+  navName: "ChWReturnTemp"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahClgDemand: NumberPoint & CmdPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "ClgDemand"
+  navNameLong: Str "Cooling Demand Command"
+  cooling
+  demand
+  unit: Unit <invariant> "%"
+  navName: "ClgDemand"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahClgOutput: NumberPoint & CmdPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "ClgOutput"
+  navNameLong: Str "Cooling Output Command"
+  cooling
+  output
+  unit: Unit <invariant> "%"
+  navName: "ClgOutput"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahDaFanElecPower: UtahElecPower & UtahHisSampledMajorEquip {
+  navNameShort: Str "DaFanElecPower"
+  navNameLong: Str "Discharge Air Fan Electric Power"
+  fan
+  discharge
+  navName: "DaFanElecPower"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahDaHumSp: UtahDischarge & UtahAirHumiditySp & UtahHisCov {
+  navNameShort: Str "DaHumSp"
+  navNameLong: Str "Discharge Air Humidity Setpoint"
+  navName: "DaHumSp"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahEaDmprPos: UtahExhaust & UtahDamperPos & UtahHisSampledMajorEquip {
+  navNameShort: Str "EaDmprPos"
+  navNameLong: Str "Exhaust Air Damper Position Command"
+  navName: "EaDmprPos"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahEaFanCmd: UtahExhaust & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "EaFanCmd"
+  navNameLong: Str "Exhaust Air Fan Command"
+  navName: "EaFanCmd"
+  enum: Str?
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahEaFanCmdSts: UtahExhaust & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "EaFanSts"
+  navNameLong: Str "Exhaust Air Fan Status"
+  navName: "EaFanSts"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahEaFanSpdSts: UtahExhaust & UtahFanSpdSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "EaFanSpdSts"
+  navNameLong: Str "Exhaust Air Fan Speed Feedback"
+  navName: "EaFanSpdSts"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahEconAvailable: BoolPoint & SensorPoint & UtahHisCov {
+  navNameShort: Str "EconAvailable"
+  navNameLong: Str "Economizer Available"
+  economizing
+  available
+  enum: Str?
+  navName: "EconAvailable"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahEffectiveOccCmd: UtahOccCmd {
+  navNameShort: Str "EffectiveOccupied"
+  navNameLong: Str "Effective Occupancy Command"
+  effective
+  navName: "EffectiveOccupied"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahHumidifierOutputCmd: UtahHumid & NumberPoint & CmdPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "HumidifierOutputCmd"
+  navNameLong: Str "Humidifier Output Command"
+  output
+  unit: Unit <invariant> "%"
+  navName: "HumidifierOutputCmd"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahHwDP: UtahWaterDPSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HwDP"
+  navNameLong: Str "Hot Water Differential Pressure"
+  hot
+  navName: "HwDP"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahOaCO2: UtahOutside & UtahAirCo2Sensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "OaCO2"
+  navNameLong: Str "Outside Air Carbon Dioxide"
+  navName: "OaCO2"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahPreheatPumpCmd: UtahCPCmd & UtahHisCov {
+  navNameShort: Str "PreheatPumpCmd"
+  navNameLong: Str "Preheat Pump Command"
+  preheat
+  enum: Str?
+  navName: "PreheatPumpCmd"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahRaFanElecPower: UtahElecPower & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaFanElecPower"
+  navNameLong: Str "Return Air Fan Electric Power"
+  fan
+  return
+  navName: "RaFanElecPower"
+}

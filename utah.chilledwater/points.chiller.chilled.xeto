@@ -1,0 +1,76 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   05 Jan 2026   Paul Quinn   Creation
+//
+// Chilled Water System Points - Valves, Coil Temperatures, Circ Pumps, Flow
+
+//////////////////////////////////////////////////////////////////////////
+// Isolation Valve Points
+//////////////////////////////////////////////////////////////////////////
+
+// Chilled water isolation valve position
+UtahChWIsoVlvPos: UtahIsoValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWIsoVlvPos"
+  navNameLong: Str "Chilled Water Isolation Valve Position Command"
+  chilled
+  water
+  isolation
+  navName: "ChWIsoVlvPos"
+}
+
+// Chilled water isolation valve position status
+UtahChWIsoVlvPosSts: UtahIsoValvePosSts & UtahHisCov {
+  navNameShort: Str "ChWIsoVlvPosSts"
+  navNameLong: Str "Chilled Water Isolation Valve Position Feedback"
+  chilled
+  water
+  isolation
+  navName: "ChWIsoVlvPosSts"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Chilled Water Temperature Points
+//////////////////////////////////////////////////////////////////////////
+
+// Chilled water entering temperature
+UtahChWETemp: UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWETemp"
+  navNameLong: Str "Chilled Water Entering Temperature"
+  chilled
+  water
+  navName: "ChWETemp"
+}
+
+// Chilled water leaving temperature
+UtahChWLTemp: UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWLTemp"
+  navNameLong: Str "Chilled Water Leaving Temperature"
+  chilled
+  water
+  navName: "ChWLTemp"
+}
+
+// Chilled water leaving temperature setpoint
+UtahChWLTempSp: UtahWaterTempLeavingSp & UtahHisCov {
+  navNameShort: Str "ChWLTempSp"
+  navNameLong: Str "Chilled Water Leaving Temperature Setpoint"
+  chilled
+  water
+  navName: "ChWLTempSp"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Chilled Water Diff Pressure Points
+//////////////////////////////////////////////////////////////////////////
+
+// Chilled Water Diff Pressure
+UtahChWDP: UtahWaterDPSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWDP"
+  navNameLong: Str "Chilled Water Differential Pressure"
+  chilled
+  water
+  navName: "ChWDP"
+}

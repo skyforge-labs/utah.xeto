@@ -1,0 +1,95 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   07 Jan 2026   Paul Quinn   Creation
+//
+// Abstract Base Cooling Tower with all possible points (optional)
+
+UtahCRAC: Crac <abstract> {
+
+  chilledWaterPlantRef: Ref?
+  hotWaterPlantRef: Ref?
+
+  points: {
+    // Temperature Points
+    spcTemp:    UtahZoneTemp?
+    spcTempSp:  UtahZoneTempSp?
+
+    hotAisleTemp: UtahHotAisleTemp?
+    coldAisleTemp: UtahColdAisleTemp?
+
+  //  Discharge Air Points
+    DaFanCmd:     UtahDaFanCmd?
+    DaFanCmdSts:  UtahDaFanCmdSts?
+    DaFanAlrm:    UtahDaFanAlrm?
+    DaFanSpd:     UtahDaFanSpd?
+    DaFanFreq:    UtahDaFanFreq?
+    DaHum:        UtahDaHum?
+    DaHumLmtHi:   UtahDaHumLmtHi?
+    DaTemp:       UtahDaTemp?
+    DaTempSp:     UtahDaTempSp?
+
+  //  Return Air Points
+    RaTemp:       UtahRaTemp?
+    RaHumidity:   UtahRaHum?
+    RaDehumidifySp: UtahRaDehumidifySp?
+
+  //  Chilled Water Points
+    ChWVlvPos:    UtahChWVlvPos?
+    ChWVlvPosSts: UtahChWVlvPosSts?
+    ChWCWETemp:   UtahChWCWETemp?
+    ChWCWLTemp:   UtahChWCWLTemp?
+    ChWFlow:      UtahChWFlow?
+    ChWCAETemp:   UtahChWCAETemp?
+    ChWCALTemp:   UtahChWCALTemp?
+    ChWCALHum:    UtahChWCALHum?
+
+  //  DX Cooling Stages
+    ClgStg1Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg1Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 1 Command"
+    }
+    ClgStg1CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg1Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 1 Status"
+    }
+    ClgStg2Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg2Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 2 Command"
+    }
+    ClgStg2CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg2Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 2 Status"
+    }
+    ClgStg3Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg3Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 3 Command"
+    }
+    ClgStg3CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg3Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 3 Status"
+    }
+    ClgStg4Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg4Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 4 Command"
+    }
+    ClgStg4CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg4Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 4 Status"
+    }
+
+  //  Economize Mode
+    EconMode:        UtahEconModeEnum?
+
+  //  Humidifier Points
+    HumidifierEnab:    UtahHumidifierEnab?
+    HumidifierCmd:     UtahHumidifierCmd?
+    HumidifierVlvPos:  UtahHumidifierStmVlvPos?
+    HumidifierFanCmd:  UtahHumidifierFanCmd?
+
+  //  Dehumidifier Points
+    DehumidifyMode:    UtahDehumidifyMode?
+    }
+}

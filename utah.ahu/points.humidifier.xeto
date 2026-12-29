@@ -1,0 +1,76 @@
+//
+// Copyright (c) 2025, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   24 Nov 2025   James Gessel   Creation
+//
+// Humidifier Points - Enable, Command, Status, Output, Valve, Fan Speed
+
+//////////////////////////////////////////////////////////////////////////
+// Humidifier Points
+//////////////////////////////////////////////////////////////////////////
+
+// Humidifier enable (permission to run). Not cmd or proven status.
+UtahHumidifierEnab: UtahHumid & BoolPoint & EnableCmd & UtahHisCov {
+  navNameShort: Str "HumidifierEnab"
+  navNameLong: Str "Humidifier Enable Command"
+  navName: "HumidifierEnab"
+}
+
+// Humidifier run command (desired on/off). Not enable or proven status.
+UtahHumidifierCmd: UtahHumid & BoolPoint & RunCmd & UtahHisCov {
+  navNameShort: Str "HumidifierCmd"
+  navNameLong: Str "Humidifier Command"
+  run
+  navName: "HumidifierCmd"
+}
+
+// Humidifier run feedback (actual on/off). Matches HumidifierCmd.
+UtahHumidifierCmdSts: UtahHumid & RunSensor & UtahHisCov {
+  navNameShort: Str "HumidifierCmdSts"
+  navNameLong: Str "Humidifier Status"
+  navName: "HumidifierCmdSts"
+}
+
+// Humidifier output level (e.g. steam %, scaled demand)
+UtahHumidifierOutput: UtahHumid & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "HumidifierOutput"
+  navNameLong: Str "Humidifier Output Feedback"
+  navName: "HumidifierOutput"
+}
+
+// Humidifier steam valve command
+UtahHumidifierStmVlvCmd: UtahHumid & UtahStmVlvCmd & UtahHisCov {
+  navNameShort: Str "HumidifierStmVlvCmd"
+  navNameLong: Str "Humidifier Steam Valve Command"
+  navName: "HumidifierStmVlvCmd"
+}
+
+// Humidifier steam valve position
+UtahHumidifierStmVlvPos: UtahHumid & UtahStmVlvPos & UtahHisSampledMajorEquip {
+  navNameShort: Str "HumidifierStmVlvPos"
+  navNameLong: Str "Humidifier Steam Valve Position Command"
+  navName: "HumidifierStmVlvPos"
+}
+
+// Humidifier fan Cmd
+UtahHumidifierFanCmd: UtahHumid & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "HumidifierFanCmd"
+  navNameLong: Str "Humidifier Fan Command"
+  navName: "HumidifierFanCmd"
+}
+
+// Humidifier fan speed
+UtahHumidifierFanSpd: UtahHumid & UtahFanSpd & UtahHisSampledMajorEquip {
+  navNameShort: Str "HumidifierFanSpd"
+  navNameLong: Str "Humidifier Fan Speed Command"
+  navName: "HumidifierFanSpd"
+}
+
+// Humidifier setpoint
+UtahHumidSp: UtahAirHumidifySp & UtahHisSampledMajorEquip {
+  navNameShort: Str "HumidifySp"
+  navNameLong: Str "Humidification Setpoint"
+  navName: "HumidifySp"
+}

@@ -1,0 +1,66 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   21 Apr 2026   Paul Quinn   Creation
+//
+// Exhaust fan temperature enable/disable setpoints (hysteresis control)
+
+// Turn-on temperature setpoint — fan starts when space/duct temp crosses this (application-defined)
+UtahTempOnSp: UtahExhaust & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "TempOnSp"
+  navNameLong: Str "Exhaust Fan On Temperature Setpoint"
+  onsp
+  navName: "TempOnSp"
+}
+
+// Turn-off temperature setpoint — fan stops when temp crosses this (application-defined)
+UtahTempOffSp: UtahExhaust & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "TempOffSp"
+  navNameLong: Str "Exhaust Fan Off Temperature Setpoint"
+  offsp
+  navName: "TempOffSp"
+}
+
+UtahRFTempOnSp: UtahRelief & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "RFTempOnSp"
+  navNameLong: Str "Relief Fan On Temperature Setpoint"
+  onsp
+  navName: "RFTempOnSp"
+}
+
+UtahRFTempOffSp: UtahRelief & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "RFTempOffSp"
+  navNameLong: Str "Relief Fan Off Temperature Setpoint"
+  offsp
+  navName: "RFTempOffSp"
+}
+
+UtahSFTempOnSp: UtahSupply & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "SFTempOnSp"
+  navNameLong: Str "Supply Fan On Temperature Setpoint"
+  onsp
+  navName: "SFTempOnSp"
+}
+
+UtahSFTempOffSp: UtahSupply & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "SFTempOffSp"
+  navNameLong: Str "Supply Fan Off Temperature Setpoint"
+  offsp
+  navName: "SFTempOffSp"
+}
+
+UtahTFTempOnSp: UtahTransfer & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "TFTempOnSp"
+  navNameLong: Str "Transfer Fan On Temperature Setpoint"
+  onsp
+  navName: "TFTempOnSp"
+}
+
+UtahTFTempOffSp: UtahTransfer & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "TFTempOffSp"
+  navNameLong: Str "Transfer Fan Off Temperature Setpoint"
+  offsp
+  navName: "TFTempOffSp"
+}

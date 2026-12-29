@@ -1,0 +1,132 @@
+//
+// Copyright (c) 2025, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   24 Nov 2025   James Gessel   Creation
+//
+// Dual-Duct Systems - Hot & Cold Deck Points
+
+
+// Cold Deck
+UtahCDDaTemp: UtahColdDeck & UtahDischarge & UtahAirTempSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "CDDaTemp"
+  navNameLong: Str "Cold Deck Discharge Air Temperature"
+  navName: "CDDaTemp"
+  color: Str? "blue"
+}
+
+UtahCDDaTempSp: UtahColdDeck & UtahDischarge & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "CDDaTempSp"
+  navNameLong: Str "Cold Deck Discharge Air Temperature Setpoint"
+  navName: "CDDaTempSp"
+  color: Str? "blue"
+  strokeDasharray: Str? "2,2"
+}
+
+UtahCDDaFlow: UtahColdDeck & UtahDischarge & UtahAirFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "CDDaFlow"
+  navNameLong: Str "Cold Deck Discharge Air Flow"
+  navName: "CDDaFlow"
+}
+
+UtahCDDaFlowSp: UtahColdDeck & UtahDischarge & UtahAirFlowSp & UtahHisSampledMajorEquip {
+  navNameShort: Str "CDDaFlowSp"
+  navNameLong: Str "Cold Deck Discharge Air Flow Setpoint"
+  navName: "CDDaFlowSp"
+}
+
+UtahCDDmprPos: UtahColdDeck & UtahDischarge & UtahDamperPos & UtahHisSampledMajorEquip {
+  navNameShort: Str "CDDmprPos"
+  navNameLong: Str "Cold Deck Damper Position Command"
+  navName: "CDDmprPos"
+}
+
+UtahCDDmprPosSts: UtahColdDeck & UtahDischarge & UtahDamperPosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "CDDmprPosSts"
+  navNameLong: Str "Cold Deck Damper Position Feedback"
+  navName: "CDDmprPosSts"
+}
+
+UtahCDDmprCmd: UtahColdDeck & UtahDischarge & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "CDDmprCmd"
+  navNameLong: Str "Cold Deck Damper Command"
+  val: Bool?
+  navName: "CDDmprCmd"
+}
+
+UtahCDDaPress: UtahColdDeck & UtahDischarge & UtahAirPressureSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "CDPress"
+  navNameLong: Str "Cold Deck Discharge Air Pressure"
+  val: Number?
+  navName: "CDPress"
+  precision: 0.01
+}
+
+UtahCDDaPressSp: UtahColdDeck & UtahDischarge & UtahAirPressureSp & UtahHisCov {
+  navNameShort: Str "CDPressSp"
+  navNameLong: Str "Cold Deck Discharge Air Pressure Setpoint"
+  navName: "CDPressSp"
+  precision: 0.01
+}
+
+// Hot Deck
+UtahHDDaTemp: UtahHotDeck & UtahDischarge & UtahAirTempSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDDaTemp"
+  navNameLong: Str "Hot Deck Discharge Air Temperature"
+  navName: "HDDaTemp"
+  color: Str? "red"
+}
+
+UtahHDDaTempSp: UtahHotDeck & UtahDischarge & UtahAirTempSp & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDDaTempSp"
+  navNameLong: Str "Hot Deck Discharge Air Temperature Setpoint"
+  navName: "HDDaTempSp"
+  color: Str? "red"
+  strokeDasharray: Str? "2,2"
+}
+
+UtahHDDaFlow: UtahHotDeck & UtahDischarge & UtahAirFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDFlow"
+  navNameLong: Str "Hot Deck Discharge Air Flow"
+  navName: "HDFlow"
+}
+
+UtahHDDaFlowSp: UtahHotDeck & UtahDischarge & UtahAirFlowSp & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDFlowSp"
+  navNameLong: Str "Hot Deck Discharge Air Flow Setpoint"
+  navName: "HDFlowSp"
+}
+
+UtahHDDmprPos: UtahHotDeck & UtahDischarge & UtahDamperPos & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDDmprPos"
+  navNameLong: Str "Hot Deck Damper Position Command"
+  navName: "HDDmprPos"
+}
+
+UtahHDDmprPosSts: UtahHotDeck & UtahDischarge & UtahDamperPosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDDmprPosSts"
+  navNameLong: Str "Hot Deck Damper Position Feedback"
+  navName: "HDDmprPosSts"
+}
+
+UtahHDDaPress: UtahHotDeck & UtahDischarge & UtahAirPressureSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDPress"
+  navNameLong: Str "Hot Deck Discharge Air Pressure"
+  val: Number?
+  navName: "HDPress"
+  precision: 0.01
+}
+
+UtahHDDaPressSp: UtahHotDeck & UtahDischarge & UtahAirPressureSp & UtahHisCov {
+  navNameShort: Str "HDPressSp"
+  navNameLong: Str "Hot Deck Discharge Air Pressure Setpoint"
+  navName: "HDPressSp"
+  precision: 0.01
+}
+
+UtahHDDaHum: UtahHotDeck & UtahDischarge & UtahAirHumiditySensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDHum"
+  navNameLong: Str "Hot Deck Discharge Air Humidity"
+  navName: "HDHum"
+}

@@ -1,0 +1,183 @@
+//
+// Copyright (c) 2025, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   13 Jan 2026   Paul Quinn   Creation
+//
+// Exhaust Fan points
+
+// Exhaust Fan Enabled
+UtahEFEnab: UtahExhaust & EnableCmd & UtahHisCov {
+  navNameShort: Str "EFEnab"
+  navNameLong: Str "Exhaust Fan Enable Command"
+  navName: "EFEnab"
+}
+
+UtahEFanCmd: UtahExhaust & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "EFCmd"
+  navNameLong: Str "Exhaust Fan Command"
+    navName: "EFCmd"
+}
+
+UtahEFanCmdSts: UtahExhaust & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "EFCmdSts"
+  navNameLong: Str "Exhaust Fan Status"
+    navName: "EFCmdSts"
+}
+
+
+UtahEFanSpd: UtahExhaust & UtahFanSpd & UtahHisSampledDefault {
+  navNameShort: Str "EFSpd"
+  navNameLong: Str "Exhaust Fan Speed Command"
+    navName: "EFSpd"
+}
+
+UtahEFanSpdSts: UtahExhaust & UtahFanSpdSts & UtahHisSampledDefault {
+  navNameShort: Str "EFSpdSts"
+  navNameLong: Str "Exhaust Fan Speed Feedback"
+    navName: "EFSpdSts"
+}
+
+//  Fan Power
+UtahEFanPower: UtahExhaust & UtahFanPowerPoint & UtahHisSampledDefault {
+  navNameShort: Str "EFFanPower"
+  navNameLong: Str "Exhaust Fan Power"
+    navName: "EFFanPower"
+}
+
+//  Fan Energy
+UtahEFanEnergy: UtahExhaust & UtahFanEnergyPoint & UtahHisSampledDefault {
+  navNameShort: Str "EFFanEnergy"
+  navNameLong: Str "Exhaust Fan Energy"
+    navName: "EFFanEnergy"
+}
+
+// Relief Fan Enabled
+UtahRFEnab: UtahRelief & EnableCmd & UtahHisCov {
+  navNameShort: Str "RFEnab"
+  navNameLong: Str "Relief Fan Enable Command"
+  navName: "RFEnab"
+}
+
+UtahRFanCmd: UtahRelief & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "RFCmd"
+  navNameLong: Str "Relief Fan Command"
+  navName: "RFCmd"
+}
+
+UtahRFanCmdSts: UtahRelief & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "RFCmdSts"
+  navNameLong: Str "Relief Fan Status"
+  navName: "RFCmdSts"
+}
+
+UtahRFanSpd: UtahRelief & UtahFanSpd & UtahHisSampledDefault {
+  navNameShort: Str "RFSpd"
+  navNameLong: Str "Relief Fan Speed Command"
+  navName: "RFSpd"
+}
+
+UtahRFanSpdSts: UtahRelief & UtahFanSpdSts & UtahHisSampledDefault {
+  navNameShort: Str "RFSpdSts"
+  navNameLong: Str "Relief Fan Speed Feedback"
+  navName: "RFSpdSts"
+}
+
+UtahRFanPower: UtahRelief & UtahFanPowerPoint & UtahHisSampledDefault {
+  navNameShort: Str "RFFanPower"
+  navNameLong: Str "Relief Fan Power"
+  navName: "RFFanPower"
+}
+
+UtahRFanEnergy: UtahRelief & UtahFanEnergyPoint & UtahHisSampledDefault {
+  navNameShort: Str "RFFanEnergy"
+  navNameLong: Str "Relief Fan Energy"
+  navName: "RFFanEnergy"
+}
+
+// Supply Fan Enabled
+UtahSFEnab: UtahSupply & EnableCmd & UtahHisCov {
+  navNameShort: Str "SFEnab"
+  navNameLong: Str "Supply Fan Enable Command"
+  navName: "SFEnab"
+}
+
+UtahSFanCmd: UtahSupply & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "SFCmd"
+  navNameLong: Str "Supply Fan Command"
+  navName: "SFCmd"
+}
+
+UtahSFanCmdSts: UtahSupply & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "SFCmdSts"
+  navNameLong: Str "Supply Fan Status"
+  navName: "SFCmdSts"
+}
+
+UtahSFanSpd: UtahSupply & UtahFanSpd & UtahHisSampledDefault {
+  navNameShort: Str "SFSpd"
+  navNameLong: Str "Supply Fan Speed Command"
+  navName: "SFSpd"
+}
+
+UtahSFanSpdSts: UtahSupply & UtahFanSpdSts & UtahHisSampledDefault {
+  navNameShort: Str "SFSpdSts"
+  navNameLong: Str "Supply Fan Speed Feedback"
+  navName: "SFSpdSts"
+}
+
+UtahSFanPower: UtahSupply & UtahFanPowerPoint & UtahHisSampledDefault {
+  navNameShort: Str "SFFanPower"
+  navNameLong: Str "Supply Fan Power"
+  navName: "SFFanPower"
+}
+
+UtahSFanEnergy: UtahSupply & UtahFanEnergyPoint & UtahHisSampledDefault {
+  navNameShort: Str "SFFanEnergy"
+  navNameLong: Str "Supply Fan Energy"
+  navName: "SFFanEnergy"
+}
+
+// Transfer Fan Enabled
+UtahTFEnab: UtahTransfer & EnableCmd & UtahHisCov {
+  navNameShort: Str "TFEnab"
+  navNameLong: Str "Transfer Fan Enable Command"
+  navName: "TFEnab"
+}
+
+UtahTFanCmd: UtahTransfer & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "TFCmd"
+  navNameLong: Str "Transfer Fan Command"
+  navName: "TFCmd"
+}
+
+UtahTFanCmdSts: UtahTransfer & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "TFCmdSts"
+  navNameLong: Str "Transfer Fan Status"
+  navName: "TFCmdSts"
+}
+
+UtahTFanSpd: UtahTransfer & UtahFanSpd & UtahHisSampledDefault {
+  navNameShort: Str "TFSpd"
+  navNameLong: Str "Transfer Fan Speed Command"
+  navName: "TFSpd"
+}
+
+UtahTFanSpdSts: UtahTransfer & UtahFanSpdSts & UtahHisSampledDefault {
+  navNameShort: Str "TFSpdSts"
+  navNameLong: Str "Transfer Fan Speed Feedback"
+  navName: "TFSpdSts"
+}
+
+UtahTFanPower: UtahTransfer & UtahFanPowerPoint & UtahHisSampledDefault {
+  navNameShort: Str "TFFanPower"
+  navNameLong: Str "Transfer Fan Power"
+  navName: "TFFanPower"
+}
+
+UtahTFanEnergy: UtahTransfer & UtahFanEnergyPoint & UtahHisSampledDefault {
+  navNameShort: Str "TFFanEnergy"
+  navNameLong: Str "Transfer Fan Energy"
+  navName: "TFFanEnergy"
+}

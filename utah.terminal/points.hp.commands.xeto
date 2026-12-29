@@ -1,0 +1,80 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   07 May 2026   SkyForge   Creation
+//
+
+// Commands not already covered by reusable utah specs.
+
+UtahHeatPumpEnableCmd: EnableCmd & UtahHisCov {
+  navNameShort: Str "EnableCmd"
+  navNameLong: Str "Heat Pump Enable Command"
+  navName: "EnableCmd"
+}
+
+UtahHeatPumpModeCmd: UtahHeatPumpModePoint & CmdPoint & UtahHisCov {
+  navNameShort: Str "ModeCmd"
+  navNameLong: Str "Heat Pump Mode Command"
+  navName: "ModeCmd"
+}
+
+UtahHeatPumpCompressorCmd: UtahHeatPumpCompressor & RunCmd & UtahHisCov {
+  navNameShort: Str "CompressorCmd"
+  navNameLong: Str "Heat Pump Compressor Command"
+  navName: "CompressorCmd"
+}
+
+// Water-loop valve cmd (WSHP); reversing valve uses UtahHeatPumpReversingValveCmd
+UtahHeatPumpValveCmd: UtahValveCmd & UtahHisCov {
+  navNameShort: Str "ValveCmd"
+  navNameLong: Str "Heat Pump Valve Command"
+  navName: "ValveCmd"
+}
+
+// Water-loop valve position cmd (0-100%)
+UtahHeatPumpValvePosCmd: UtahValvePos & UtahHisCov {
+  navNameShort: Str "ValvePosCmd"
+  navNameLong: Str "Heat Pump Valve Position Command"
+  navName: "ValvePosCmd"
+}
+
+UtahHeatPumpReversingValveCmd: UtahHeatPumpReversingValve & UtahValveCmd & UtahHisCov {
+  navNameShort: Str "ReversingValveCmd"
+  navNameLong: Str "Heat Pump Reversing Valve Command"
+  navName: "ReversingValveCmd"
+}
+
+// Reversing valve position cmd (0-100%)
+UtahHeatPumpReversingValvePosCmd: UtahHeatPumpReversingValve & UtahValvePos & UtahHisCov {
+  navNameShort: Str "ReversingValvePosCmd"
+  navNameLong: Str "Heat Pump Reversing Valve Position Command"
+  navName: "ReversingValvePosCmd"
+}
+
+UtahHeatPumpAuxHeatCmd: UtahHeatPumpAuxHeat & RunCmd & UtahHisCov {
+  navNameShort: Str "AuxHeatCmd"
+  navNameLong: Str "Heat Pump Auxiliary Heat Command"
+  navName: "AuxHeatCmd"
+}
+
+UtahHeatPumpEmergencyHeatCmd: UtahHeatPumpEmergencyHeat & RunCmd & UtahHisCov {
+  navNameShort: Str "EmergencyHeatCmd"
+  navNameLong: Str "Heat Pump Emergency Heat Command"
+  navName: "EmergencyHeatCmd"
+}
+
+UtahEconomizerCmd: UtahEconomizer & RunCmd & UtahHisCov {
+  navNameShort: Str "EconomizerCmd"
+  navNameLong: Str "Economizer Command"
+  navName: "EconomizerCmd"
+}
+
+UtahCapacityCmd: NumberPoint & CmdPoint & UtahHisCov {
+  navNameShort: Str "CapacityCmd"
+  navNameLong: Str "Heat Pump Capacity Command"
+  capacity
+  unit: Unit <invariant> "%"
+  navName: "CapacityCmd"
+}

@@ -1,0 +1,205 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// Primary/secondary plant pump hierarchy (ChW + HW share abstracts).
+
+//////////////////////////////////////////////////////////////////////////
+// Abstracts
+//////////////////////////////////////////////////////////////////////////
+
+UtahPriPumpCmd: UtahPrimary & UtahPumpCmd & UtahHisCov <abstract> { water }
+UtahPriPumpCmdSts: UtahPrimary & UtahPumpCmdSts & UtahHisCov <abstract> { water }
+UtahPriPumpSpd: UtahPrimary & UtahPumpSpd & UtahHisSampledMajorEquip <abstract> { water }
+UtahPriPumpSpdSts: UtahPrimary & UtahPumpSpdSts & UtahHisSampledMajorEquip <abstract> { water }
+UtahPriPumpFreq: UtahPrimary & UtahPumpFreqSensor & UtahHisSampledMajorEquip <abstract> { water }
+UtahPriPumpPower: UtahPrimary & UtahPumpPowerPoint & UtahHisSampledMajorEquip <abstract> { water }
+UtahPriPumpEnergy: UtahPrimary & UtahPumpEnergyPoint & UtahHisConsumptionMajorEquip <abstract> { water }
+
+UtahSecPumpCmd: UtahSecondary & UtahPumpCmd & UtahHisCov <abstract> { water }
+UtahSecPumpCmdSts: UtahSecondary & UtahPumpCmdSts & UtahHisCov <abstract> { water }
+UtahSecPumpSpd: UtahSecondary & UtahPumpSpd & UtahHisSampledMajorEquip <abstract> { water }
+UtahSecPumpSpdSts: UtahSecondary & UtahPumpSpdSts & UtahHisSampledMajorEquip <abstract> { water }
+UtahSecPumpFreq: UtahSecondary & UtahPumpFreqSensor & UtahHisSampledMajorEquip <abstract> { water }
+UtahSecPumpPower: UtahSecondary & UtahPumpPowerPoint & UtahHisSampledMajorEquip <abstract> { water }
+UtahSecPumpEnergy: UtahSecondary & UtahPumpEnergyPoint & UtahHisConsumptionMajorEquip <abstract> { water }
+
+//////////////////////////////////////////////////////////////////////////
+// Chilled water
+//////////////////////////////////////////////////////////////////////////
+
+UtahPriChWPCmd: UtahPriPumpCmd {
+  navNameShort: Str "PriChWPCmd"
+  navNameLong: Str "Primary Chilled Water Pump Command"
+  chilled
+  navName: "PriChWPCmd"
+}
+UtahPriChWPCmdSts: UtahPriPumpCmdSts {
+  navNameShort: Str "PriChWPCmdSts"
+  navNameLong: Str "Primary Chilled Water Pump Status"
+  chilled
+  navName: "PriChWPCmdSts"
+}
+UtahPriChWPSpd: UtahPriPumpSpd {
+  navNameShort: Str "PriChWPSpd"
+  navNameLong: Str "Primary Chilled Water Pump Speed Command"
+  chilled
+  navName: "PriChWPSpd"
+}
+UtahPriChWPSpdSts: UtahPriPumpSpdSts {
+  navNameShort: Str "PriChWPSpdSts"
+  navNameLong: Str "Primary Chilled Water Pump Speed Feedback"
+  chilled
+  navName: "PriChWPSpdSts"
+}
+UtahPriChWPFreq: UtahPriPumpFreq {
+  navNameShort: Str "PriChWPFreq"
+  navNameLong: Str "Primary Chilled Water Pump Frequency"
+  chilled
+  navName: "PriChWPFreq"
+}
+UtahPriChWPPower: UtahPriPumpPower {
+  navNameShort: Str "PriChWPPower"
+  navNameLong: Str "Primary Chilled Water Pump Power"
+  chilled
+  navName: "PriChWPPower"
+}
+UtahPriChWPEnergy: UtahPriPumpEnergy {
+  navNameShort: Str "PriChWPEnergy"
+  navNameLong: Str "Primary Chilled Water Pump Energy"
+  chilled
+  navName: "PriChWPEnergy"
+}
+
+UtahSecChWPCmd: UtahSecPumpCmd {
+  navNameShort: Str "SecChWPCmd"
+  navNameLong: Str "Secondary Chilled Water Pump Command"
+  chilled
+  navName: "SecChWPCmd"
+}
+UtahSecChWPCmdSts: UtahSecPumpCmdSts {
+  navNameShort: Str "SecChWPCmdSts"
+  navNameLong: Str "Secondary Chilled Water Pump Status"
+  chilled
+  navName: "SecChWPCmdSts"
+}
+UtahSecChWPSpd: UtahSecPumpSpd {
+  navNameShort: Str "SecChWPSpd"
+  navNameLong: Str "Secondary Chilled Water Pump Speed Command"
+  chilled
+  navName: "SecChWPSpd"
+}
+UtahSecChWPSpdSts: UtahSecPumpSpdSts {
+  navNameShort: Str "SecChWPSpdSts"
+  navNameLong: Str "Secondary Chilled Water Pump Speed Feedback"
+  chilled
+  navName: "SecChWPSpdSts"
+}
+UtahSecChWPFreq: UtahSecPumpFreq {
+  navNameShort: Str "SecChWPFreq"
+  navNameLong: Str "Secondary Chilled Water Pump Frequency"
+  chilled
+  navName: "SecChWPFreq"
+}
+UtahSecChWPPower: UtahSecPumpPower {
+  navNameShort: Str "SecChWPPower"
+  navNameLong: Str "Secondary Chilled Water Pump Power"
+  chilled
+  navName: "SecChWPPower"
+}
+UtahSecChWPEnergy: UtahSecPumpEnergy {
+  navNameShort: Str "SecChWPEnergy"
+  navNameLong: Str "Secondary Chilled Water Pump Energy"
+  chilled
+  navName: "SecChWPEnergy"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Hot water
+//////////////////////////////////////////////////////////////////////////
+
+UtahPriHWPCmd: UtahPriPumpCmd {
+  navNameShort: Str "PriHWPCmd"
+  navNameLong: Str "Primary Hot Water Pump Command"
+  hot
+  navName: "PriHWPCmd"
+}
+UtahPriHWPCmdSts: UtahPriPumpCmdSts {
+  navNameShort: Str "PriHWPCmdSts"
+  navNameLong: Str "Primary Hot Water Pump Status"
+  hot
+  navName: "PriHWPCmdSts"
+}
+UtahPriHWPSpd: UtahPriPumpSpd {
+  navNameShort: Str "PriHWPSpd"
+  navNameLong: Str "Primary Hot Water Pump Speed Command"
+  hot
+  navName: "PriHWPSpd"
+}
+UtahPriHWPSpdSts: UtahPriPumpSpdSts {
+  navNameShort: Str "PriHWPSpdSts"
+  navNameLong: Str "Primary Hot Water Pump Speed Feedback"
+  hot
+  navName: "PriHWPSpdSts"
+}
+UtahPriHWPFreq: UtahPriPumpFreq {
+  navNameShort: Str "PriHWPFreq"
+  navNameLong: Str "Primary Hot Water Pump Frequency"
+  hot
+  navName: "PriHWPFreq"
+}
+UtahPriHWPPower: UtahPriPumpPower {
+  navNameShort: Str "PriHWPPower"
+  navNameLong: Str "Primary Hot Water Pump Power"
+  hot
+  navName: "PriHWPPower"
+}
+UtahPriHWPEnergy: UtahPriPumpEnergy {
+  navNameShort: Str "PriHWPEnergy"
+  navNameLong: Str "Primary Hot Water Pump Energy"
+  hot
+  navName: "PriHWPEnergy"
+}
+
+UtahSecHWPCmd: UtahSecPumpCmd {
+  navNameShort: Str "SecHWPCmd"
+  navNameLong: Str "Secondary Hot Water Pump Command"
+  hot
+  navName: "SecHWPCmd"
+}
+UtahSecHWPCmdSts: UtahSecPumpCmdSts {
+  navNameShort: Str "SecHWPCmdSts"
+  navNameLong: Str "Secondary Hot Water Pump Status"
+  hot
+  navName: "SecHWPCmdSts"
+}
+UtahSecHWPSpd: UtahSecPumpSpd {
+  navNameShort: Str "SecHWPSpd"
+  navNameLong: Str "Secondary Hot Water Pump Speed Command"
+  hot
+  navName: "SecHWPSpd"
+}
+UtahSecHWPSpdSts: UtahSecPumpSpdSts {
+  navNameShort: Str "SecHWPSpdSts"
+  navNameLong: Str "Secondary Hot Water Pump Speed Feedback"
+  hot
+  navName: "SecHWPSpdSts"
+}
+UtahSecHWPFreq: UtahSecPumpFreq {
+  navNameShort: Str "SecHWPFreq"
+  navNameLong: Str "Secondary Hot Water Pump Frequency"
+  hot
+  navName: "SecHWPFreq"
+}
+UtahSecHWPPower: UtahSecPumpPower {
+  navNameShort: Str "SecHWPPower"
+  navNameLong: Str "Secondary Hot Water Pump Power"
+  hot
+  navName: "SecHWPPower"
+}
+UtahSecHWPEnergy: UtahSecPumpEnergy {
+  navNameShort: Str "SecHWPEnergy"
+  navNameLong: Str "Secondary Hot Water Pump Energy"
+  hot
+  navName: "SecHWPEnergy"
+}

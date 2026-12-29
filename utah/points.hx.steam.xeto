@@ -1,0 +1,131 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   09 Jan 2026   James Gessel   Creation
+//
+
+// General HWS Steam Heat Exchanger Points - Enable, Command, Temperatures
+
+//////////////////////////////////////////////////////////////////////////
+// General Steam Heat Exchanger Points
+//////////////////////////////////////////////////////////////////////////
+
+// Heat Exchanger Enabled
+UtahHxStmEnab: UtahHxSteam & EnableCmd & UtahHisCov {
+  navNameShort: Str "HxStmEnab"
+  navNameLong: Str "Steam Heat Exchanger Enable Command"
+  navName: "HxStmEnab"
+}
+
+// Heat Exchanger Cmd
+UtahHxStmCmd: UtahHxSteam & RunCmd & UtahHisCov {
+  navNameShort: Str "HxStmCmd"
+  navNameLong: Str "Steam Heat Exchanger Command"
+  navName: "HxStmCmd"
+}
+
+// Heat Exchanger Runtime hours
+UtahHxStmHours: UtahHxSteam & UtahHoursSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HxStmHours"
+  navNameLong: Str "Steam Heat Exchanger Runtime"
+  navName: "HxStmHours"
+}
+
+
+//////////////////////////////////////////////////////////////////////////
+// Steam Temperature Points
+//////////////////////////////////////////////////////////////////////////
+
+// Steam entering temperature
+UtahHxStmETemp: UtahHxSteam & UtahSteamTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "HxStmETemp"
+  navNameLong: Str "Heat Exchanger Steam Entering Temperature"
+  navName: "HxStmETemp"
+}
+
+// Steam leaving temperature
+UtahHxStmLTemp: UtahHxSteam & UtahSteamTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "HxStmLTemp"
+  navNameLong: Str "Heat Exchanger Steam Leaving Temperature"
+  navName: "HxStmLTemp"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Hot Water Temperature Points
+//////////////////////////////////////////////////////////////////////////
+
+// Hot water entering temperature
+UtahHxStmHWETemp: UtahHxSteam & UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "HxStmHWETemp"
+  navNameLong: Str "Heat Exchanger Steam Hot Water Entering Temperature"
+  hot
+  water
+  navName: "HxStmHWETemp"
+}
+
+// Hot water leaving temperature
+UtahHxStmHWLTemp: UtahHxSteam & UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "HxStmHWLTemp"
+  navNameLong: Str "Heat Exchanger Steam Hot Water Leaving Temperature"
+  hot
+  water
+  navName: "HxStmHWLTemp"
+}
+
+// Hot water leaving temperature setpoint
+UtahHxStmHWLTempSp: UtahHxSteam & UtahWaterTempLeavingSp & UtahHisSampledMajorEquip {
+  navNameShort: Str "HxStmHWLTempSp"
+  navNameLong: Str "Heat Exchanger Steam Hot Water Leaving Temperature Setpoint"
+  hot
+  water
+  navName: "HxStmHWLTempSp"
+}
+
+////////////////////////////////////
+// Steam Pressure
+////////////////////////////////////
+
+// Steam Pressure Sensor
+UtahHxStmPress: UtahHxSteam & UtahSteamPressureSensor  & UtahHisSampledMajorEquip<abstract>{
+  navNameShort: Str "HxStmPress"
+  navNameLong: Str "Heat Exchanger Steam Pressure"
+  navName: "HxStmPress"
+  unit: "psi"
+    }
+
+////////////////////////////////////
+// Hot Water Valve
+////////////////////////////////////
+
+// Hot Water Isolation Valve
+UtahHxStmHWIsoVlvCmd: UtahHxSteam & UtahIsoValveCmd & UtahHisCov <abstract>{
+  navNameShort: Str "HxStmHWIsoVlvCmd"
+  navNameLong: Str "Heat Exchanger Steam Hot Water Isolation Valve Command"
+  hot
+  water
+  navName: "HxStmHWIsoVlvCmd"
+    }
+
+//////////////////////////////////////////////////////////////////////////
+//  Hot Water Circulation Pumps
+//////////////////////////////////////////////////////////////////////////
+
+// Primary Hot water pump command
+UtahHxStmHWCPCmd: UtahHxSteam & UtahCPCmd & UtahHisCov {
+  navNameShort: Str "HxStmHWCPCmd"
+  navNameLong: Str "Heat Exchanger Steam Hot Water Circulation Pump Command"
+  hot
+  water
+  navName: "HxStmHWCPCmd"
+}
+
+// Primary Hot water pump command status
+UtahHxStmHWCPCmdSts: UtahHxSteam & UtahCPCmdSts & UtahHisCov {
+  navNameShort: Str "HxStmHWCPCmdSts"
+  navNameLong: Str "Heat Exchanger Steam Hot Water Circulation Pump Status"
+  hot
+  water
+  navName: "HxStmHWCPCmdSts"
+}

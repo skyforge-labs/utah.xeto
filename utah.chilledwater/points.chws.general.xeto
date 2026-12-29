@@ -1,0 +1,50 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   07 Jan 2026   Paul Quinn   Creation
+//
+// General Chiller Points - Enable, Command, Energy
+
+//////////////////////////////////////////////////////////////////////////
+// General CHWS Points
+//////////////////////////////////////////////////////////////////////////
+
+// Makeup Water Valve
+UtahChWMkupWVlvCmd: UtahMakeupValveCmd & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWMkupWVlvCmd"
+  navNameLong: Str "Chilled Water Makeup Water Valve Command"
+  chilled
+  water
+  navName: "ChWMkupWVlvCmd"
+}
+
+// Building Max Chilled Water Valve Position
+UtahBldgChWVlvPosMax: UtahValvePos & UtahHisCov {
+  navNameShort: Str "BldgChWVlvPosMax"
+  navNameLong: Str "Building Chilled Water Valve Maximum Position Command"
+  chilled
+  water
+  building
+  max
+  navName: "BldgChWVlvPosMax"
+}
+
+// Secondary-loop bypass valve command
+UtahChWBypVlvCmd: UtahBypassValveCmd & UtahHisCov {
+  navNameShort: Str "ChWBypVlvCmd"
+  navNameLong: Str "Chilled Water Bypass Valve Command"
+  chilled
+  water
+  navName: "ChWBypVlvCmd"
+}
+
+// Secondary-loop bypass valve position
+UtahChWBypVlvPos: UtahBypassValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWBypVlvPos"
+  navNameLong: Str "Chilled Water Bypass Valve Position Command"
+  chilled
+  water
+  navName: "ChWBypVlvPos"
+}

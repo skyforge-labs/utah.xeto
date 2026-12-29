@@ -1,0 +1,149 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// Cross-domain concrete points (AHU + terminal + plants). Keep here so
+// domain libs do not depend on each other.
+
+//////////////////////////////////////////////////////////////////////////
+// Coil valves / enable cmds (used by AHU, FCU, HP, unit heater)
+//////////////////////////////////////////////////////////////////////////
+
+UtahChWVlvPos: UtahValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWVlvPos"
+  navNameLong: Str "Chilled Water Valve Position Command"
+  chilled
+  water
+  navName: "ChWVlvPos"
+}
+
+UtahChWVlvPosSts: UtahValvePosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWVlvPosSts"
+  navNameLong: Str "Chilled Water Valve Position Feedback"
+  chilled
+  water
+  navName: "ChWVlvPosSts"
+}
+
+UtahHWVlvPos: UtahValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWVlvPos"
+  navNameLong: Str "Hot Water Valve Position Command"
+  hot
+  water
+  navName: "HWVlvPos"
+}
+
+UtahHWVlvPosSts: UtahValvePosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWVlvPosSts"
+  navNameLong: Str "Hot Water Valve Position Feedback"
+  hot
+  water
+  navName: "HWVlvPosSts"
+}
+
+UtahClgCmd: RunCmd & UtahHisCov {
+  navNameShort: Str "ClgCmd"
+  navNameLong: Str "Cooling Command"
+  chilled
+  water
+  navName: "ClgCmd"
+}
+
+UtahHtgCmd: RunCmd & UtahHisCov {
+  navNameShort: Str "HtgCmd"
+  navNameLong: Str "Heating Command"
+  hot
+  water
+  navName: "HtgCmd"
+}
+
+// DX cooling stage (FCU / minisplit / AHU)
+UtahDxClgPoint: UtahStagePoint <abstract> {
+  cooling
+  navName: "Dx cooling point"
+}
+
+UtahDxClgStageCmd: UtahDxClgPoint & UtahDxStageCmd & UtahHisCov {
+  navNameShort: Str "CCStageCmd"
+  navNameLong: Str "Direct Expansion Cooling Stage Command"
+  navName: "CCStageCmd"
+}
+
+UtahDxClgStageCmdSts: UtahDxClgPoint & UtahDxStageCmdSts & UtahHisCov {
+  navNameShort: Str "CCStageSts"
+  navNameLong: Str "Direct Expansion Cooling Stage Status"
+  navName: "CCStageSts"
+}
+
+// Electric heat (unit heater / AHU)
+UtahHWElecHtgCmd: UtahElecCmd & UtahHisCov {
+  navNameShort: Str "HWElecHtgCmd"
+  navNameLong: Str "Hot Water Electric Heating Command"
+  hot
+  water
+  heating
+  navName: "HWElecHtgCmd"
+}
+
+UtahHWElecHtgCmdSts: UtahElecCmdSts & UtahHisCov {
+  navNameShort: Str "HWElecHtgCmdSts"
+  navNameLong: Str "Hot Water Electric Heating Status"
+  hot
+  water
+  heating
+  navName: "HWElecHtgCmdSts"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Shared air-path sensors (AHU + terminal / HP)
+//////////////////////////////////////////////////////////////////////////
+
+UtahDaFanAlrm: UtahDischarge & UtahFanAlarmPoint & UtahHisCov {
+  navNameShort: Str "DaFanAlrm"
+  navNameLong: Str "Discharge Air Fan Alarm"
+  navName: "DaFanAlrm"
+}
+
+UtahDaTemp: UtahDischarge & UtahAirTempSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "DaTemp"
+  navNameLong: Str "Discharge Air Temperature"
+  navName: "DaTemp"
+  color: Str? "fuchsia"
+}
+
+UtahDaPress: UtahDischarge & UtahAirPressureSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "DaPress"
+  navNameLong: Str "Discharge Air Pressure"
+  navName: "DaPress"
+}
+
+UtahDaPressSp: UtahDischarge & UtahAirPressureSp & UtahHisCov {
+  navNameShort: Str "DaPressSp"
+  navNameLong: Str "Discharge Air Pressure Setpoint"
+  navName: "DaPressSp"
+}
+
+UtahRaTemp: UtahReturn & UtahAirTempSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "RaTemp"
+  navNameLong: Str "Return Air Temperature"
+  navName: "RaTemp"
+  color: Str? "orange"
+}
+
+UtahMaTemp: UtahMixed & UtahAirTempSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "MaTemp"
+  navNameLong: Str "Mixed Air Temperature"
+  navName: "MaTemp"
+}
+
+UtahOaDmprPos: UtahOutside & UtahDamperPos & UtahHisSampledMajorEquip {
+  navNameShort: Str "OaDmprPos"
+  navNameLong: Str "Outside Air Damper Position Command"
+  navName: "OaDmprPos"
+}
+
+UtahOaDmprCmd: UtahOutside & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "OaDmprCmd"
+  navNameLong: Str "Outside Air Damper Command"
+  navName: "OaDmprCmd"
+}

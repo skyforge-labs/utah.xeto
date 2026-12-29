@@ -1,0 +1,82 @@
+//
+// Copyright (c) 2025, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   24 Nov 2025   James Gessel   Creation
+//
+// Dual Duct
+
+///////////////////////////////////////////////
+// Air Flow
+///////////////////////////////////////////////
+
+UtahColdDeckDaFlow: UtahColdDeck & UtahDischarge & UtahAirFlowSensor & UtahHisSampledDefault {
+  navNameShort: Str "CDDaFlow"
+  navNameLong: Str "Cold Deck Discharge Air Flow"
+    navName: "CDDaFlow"
+}
+
+UtahColdDeckDaFlowSp: UtahColdDeck & UtahDischarge & UtahAirFlowSp & UtahHisSampledDefault {
+  navNameShort: Str "CDDaFlowSp"
+  navNameLong: Str "Cold Deck Discharge Air Flow Setpoint"
+    navName: "CDDaFlowSp"
+}
+
+UtahHotDeckDaFlow: UtahHotDeck & UtahDischarge & UtahAirFlowSensor & UtahHisSampledDefault {
+  navNameShort: Str "HDFlow"
+  navNameLong: Str "Hot Deck Discharge Air Flow"
+    navName: "HDFlow"
+}
+
+UtahHotDeckDaFlowSp: UtahHotDeck & UtahDischarge & UtahAirFlowSp & UtahHisSampledDefault {
+  navNameShort: Str "HDFlowSp"
+  navNameLong: Str "Hot Deck Discharge Air Flow Setpoint"
+    navName: "HDFlowSp"
+}
+
+
+UtahDualDeckTotalFlow: UtahDualDeck & UtahDischarge & UtahAirFlowSensor & UtahHisSampledDefault {
+  navNameShort: Str "DDTotFlow"
+  navNameLong: Str "Dual Deck Total Flow"
+    total
+    navName: "DDTotFlow"
+}
+
+UtahDualDeckTotalFlowSp: UtahDualDeck & UtahDischarge & UtahAirFlowSp & UtahHisSampledDefault {
+  navNameShort: Str "DDTotFlowSp"
+  navNameLong: Str "Dual Deck Total Flow Setpoint"
+    total
+    navName: "DDTotFlowSp"
+}
+///////////////////////////////////////////////
+// Air Damper
+///////////////////////////////////////////////
+
+UtahColdDeckDamperPos: UtahColdDeck & UtahDamperPos & UtahHisSampledDefault {
+  navNameShort: Str "CDDmprPos"
+  navNameLong: Str "Cold Deck Damper Position Command"
+    navName: "CDDmprPos"
+}
+
+UtahHotDeckDamperPos:  UtahHotDeck & UtahDamperPos & UtahHisSampledDefault {
+  navNameShort: Str "HDDmprPos"
+  navNameLong: Str "Hot Deck Damper Position Command"
+    navName: "HDDmprPos"
+}
+
+///////////////////////////////////////////////
+// Air Pressure
+///////////////////////////////////////////////
+
+UtahColdDeckAirPress: UtahColdDeck & UtahAirPressureSensor & UtahHisSampledDefault {
+  navNameShort: Str "CDPress"
+  navNameLong: Str "Cold Deck Air Pressure"
+    navName: "CDPress"
+}
+
+UtahHotDeckAirPress: UtahHotDeck & UtahAirPressureSensor & UtahHisSampledDefault {
+  navNameShort: Str "HDPress"
+  navNameLong: Str "Hot Deck Air Pressure"
+    navName: "HDPress"
+}

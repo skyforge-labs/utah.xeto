@@ -1,0 +1,113 @@
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahDaDamperCmdSts: UtahDischarge & UtahDamperCmdSts & UtahHisCov {
+  navNameShort: Str "DmprCmdSts"
+  navNameLong: Str "Discharge Air Damper Status"
+    navName: "DmprCmdSts"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahDaDamperPosSts: UtahDischarge & UtahDamperPosSts & UtahHisSampledDefault {
+  navNameShort: Str "DmprPosSts"
+  navNameLong: Str "Discharge Air Damper Position Feedback"
+    navName: "DmprPosSts"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahReheatValvePosOvrd: UtahZone & UtahReheat & UtahValvePos & UtahOverridePoint & UtahHisSampledDefault {
+  navNameShort: Str "ReheatValvePosOvrd"
+  navNameLong: Str "Reheat Valve Position Override"
+  navName: "ReheatValvePosOvrd"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahReheatValvePosSts: UtahZone & UtahReheat & UtahValvePosSts & UtahHisSampledDefault {
+  navNameShort: Str "ReheatVlvPosSts"
+  navNameLong: Str "Reheat Valve Position Feedback"
+    navName: "ReheatVlvPosSts"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahVavClgOutput: UtahZone & NumberPoint & CmdPoint & UtahHisSampledDefault {
+  navNameShort: Str "ClgOutput"
+  navNameLong: Str "Variable Air Volume Cooling Output Command"
+  cooling
+  output
+  unit: Unit <invariant> "%"
+  navName: "ClgOutput"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahVavEaOccFlowSp: UtahZone & UtahExhaust & UtahAirFlowSp & UtahOccupied & UtahHisCov {
+  navNameShort: Str "EaOccFlowSp"
+  navNameLong: Str "Variable Air Volume Exhaust Air Occupied Flow Setpoint"
+  navName: "EaOccFlowSp"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahVavEaUnoccFlowSp: UtahZone & UtahExhaust & UtahAirFlowSp & UtahUnoccupied & UtahHisCov {
+  navNameShort: Str "EaUnoccFlowSp"
+  navNameLong: Str "Variable Air Volume Exhaust Air Unoccupied Flow Setpoint"
+  navName: "EaUnoccFlowSp"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahVavEffectiveOccupiedCmd: UtahZoneOccupiedCmd {
+  navNameShort: Str "EffectiveOccupied"
+  navNameLong: Str "Zone Effective Occupancy Command"
+  effective
+  enum: Str?
+  navName: "EffectiveOccupied"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahVavInletTemp: InletAirTempSensor & UtahZone & UtahHisSampledDefault {
+  navNameShort: Str "InletTemp"
+  navNameLong: Str "Variable Air Volume Inlet Temperature"
+  unit: Unit <quantity:"temperature"> "°F"
+  navName: "InletTemp"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahVavRaFlow: UtahZone & UtahReturn & UtahAirFlowSensor & UtahHisSampledDefault {
+  navNameShort: Str "RaFlow"
+  navNameLong: Str "Variable Air Volume Return Air Flow"
+  navName: "RaFlow"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahVavRaOccFlowSp: UtahZone & UtahReturn & UtahAirFlowSp & UtahOccupied & UtahHisCov {
+  navNameShort: Str "RaOccFlowSp"
+  navNameLong: Str "Variable Air Volume Return Air Occupied Flow Setpoint"
+  navName: "RaOccFlowSp"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahVavRaUnoccFlowSp: UtahZone & UtahReturn & UtahAirFlowSp & UtahUnoccupied & UtahHisCov {
+  navNameShort: Str "RaUnoccFlowSp"
+  navNameLong: Str "Variable Air Volume Return Air Unoccupied Flow Setpoint"
+  navName: "RaUnoccFlowSp"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahVavRaValvePos: UtahZone & UtahReturn & UtahValvePos & UtahHisSampledDefault {
+  navNameShort: Str "RaValvePos"
+  navNameLong: Str "Variable Air Volume Return Air Valve Position Command"
+  navName: "RaValvePos"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahVavSaOccFlowSp: UtahZone & UtahSupply & UtahAirFlowSp & UtahOccupied & UtahHisCov {
+  navNameShort: Str "SaOccFlowSp"
+  navNameLong: Str "Variable Air Volume Supply Air Occupied Flow Setpoint"
+  navName: "SaOccFlowSp"
+}
+
+// Point definition retained from the SkySpark 3 mapping library.
+UtahVavSaUnoccFlowSp: UtahZone & UtahSupply & UtahAirFlowSp & UtahUnoccupied & UtahHisCov {
+  navNameShort: Str "SaUnoccFlowSp"
+  navNameLong: Str "Variable Air Volume Supply Air Unoccupied Flow Setpoint"
+  navName: "SaUnoccFlowSp"
+}

@@ -1,0 +1,90 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   14 Jul 2026   Creation
+//
+// Steam plant points (SP) for UtahSteamPlant.
+
+// Steam leaving temp
+UtahStmLTemp: UtahSteamTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmLTemp"
+  navNameLong: Str "Steam Leaving Temperature"
+  navName: "StmLTemp"
+}
+
+// Steam leaving temp setpoint
+UtahStmLTempSp: UtahSteamTempSp & UtahHisCov {
+  navNameShort: Str "StmLTempSp"
+  navNameLong: Str "Steam Leaving Temperature Setpoint"
+  leaving
+  navName: "StmLTempSp"
+}
+
+// Steam leaving pressure
+UtahStmLPress: UtahSteamPressureLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmLPress"
+  navNameLong: Str "Steam Leaving Pressure"
+  navName: "StmLPress"
+}
+
+// Steam leaving flow
+UtahStmLFlow: UtahSteamFlowLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmLFlow"
+  navNameLong: Str "Steam Leaving Flow"
+  navName: "StmLFlow"
+}
+
+// Steam power / load
+UtahStmPower: UtahSteamPowerSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmPower"
+  navNameLong: Str "Steam Power"
+  navName: "StmPower"
+}
+
+// Condensate entering temp
+UtahCondensateETemp: UtahCondensate & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "CondensateETemp"
+  navNameLong: Str "Condensate Entering Temperature"
+  temp
+  entering
+  unit: Unit <quantity:"temperature"> "°F"
+  navName: "CondensateETemp"
+}
+
+// Condensate flow
+UtahCondensateFlow: UtahCondensate & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "CondensateFlow"
+  navNameLong: Str "Condensate Flow"
+  flow
+  unit: Unit <quantity:"volumetricFlow"> "gal/min"
+  navName: "CondensateFlow"
+}
+
+// Flue / stack temp
+UtahFlueTemp: UtahFlue & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "FlueTemp"
+  navNameLong: Str "Flue Temperature"
+  temp
+  unit: Unit <quantity:"temperature"> "°F"
+  navName: "FlueTemp"
+}
+
+// Makeup water flow
+UtahStmMkupWFlow: UtahWaterFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmMkupWFlow"
+  navNameLong: Str "Steam Makeup Water Flow"
+  makeup
+  water
+  navName: "StmMkupWFlow"
+}
+
+// Makeup water volume
+UtahStmMkupWVol: UtahWaterVolumeSensor & UtahHisConsumptionMajorEquip {
+  navNameShort: Str "StmMkupWVol"
+  navNameLong: Str "Steam Makeup Water Volume"
+  makeup
+  water
+  navName: "StmMkupWVol"
+}

@@ -1,0 +1,32 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   12 Jan 2026   Paul Quinn   Creation
+//
+// General Cooling Tower Points - Enable, Command, Energy
+
+//////////////////////////////////////////////////////////////////////////
+// General Cooling Tower Sump Points
+//////////////////////////////////////////////////////////////////////////
+
+// Sump Temperature Sensor
+UtahSumpTemp: UtahSump & UtahWaterTempSensor <abstract>{
+  navNameShort: Str "SumpTemp"
+  navNameLong: Str "Sump Temperature"
+    }
+
+// Sump Heater Cmd
+UtahSumpHtrCmd: UtahSump & CmdPoint <abstract> {
+  navNameShort: Str "SumpHtrCmd"
+  navNameLong: Str "Sump Heater Command"
+    heating
+    }
+
+// Sump Heater Cmd Status
+UtahSumpHtrCmdSts: UtahSump & SensorPoint <abstract> {
+  navNameShort: Str "SumpHtrCmdSts"
+  navNameLong: Str "Sump Heater Status"
+    heating
+    }

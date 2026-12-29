@@ -1,0 +1,40 @@
+//
+// Copyright (c) 2025, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   13 Jan 2026   Paul Quinn   Creation
+//
+// Exhaust Air Flow
+
+//////////////////////////////////////////////////////////////////////////
+// Exhaust Air Flow
+//////////////////////////////////////////////////////////////////////////
+
+// Exhaust Air Flow
+UtahEFEaFlow: UtahExhaust & UtahAirFlowSensor & UtahHisSampledDefault {
+  navNameShort: Str "EFEaFlow"
+  navNameLong: Str "Exhaust Fan Exhaust Air Flow"
+  navName: "EFEaFlow"
+}
+
+// Relief Air Flow
+UtahRFEaFlow: UtahRelief & UtahAirFlowSensor & UtahHisSampledDefault {
+  navNameShort: Str "RFEaFlow"
+  navNameLong: Str "Relief Fan Exhaust Air Flow"
+  navName: "RFEaFlow"
+}
+
+// Supply Air Flow
+UtahSFEaFlow: UtahSupply & UtahAirFlowSensor & UtahHisSampledDefault {
+  navNameShort: Str "SFEaFlow"
+  navNameLong: Str "Supply Fan Exhaust Air Flow"
+  navName: "SFEaFlow"
+}
+
+// Transfer Air Flow
+UtahTFEaFlow: UtahTransfer & UtahAirFlowSensor & UtahHisSampledDefault {
+  navNameShort: Str "TFEaFlow"
+  navNameLong: Str "Transfer Fan Exhaust Air Flow"
+  navName: "TFEaFlow"
+}

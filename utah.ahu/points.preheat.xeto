@@ -1,0 +1,61 @@
+//
+// Copyright (c) 2025, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   14 Jul 2026   SkyForge   Creation — P1 AHU preheat coil gaps
+//
+// Preheat Coil Points - Valve, Water/Air Temperatures
+
+//////////////////////////////////////////////////////////////////////////
+// Preheat valve
+//////////////////////////////////////////////////////////////////////////
+
+// Preheat valve position command (%)
+UtahPhVlvPos: UtahPreheatCoil & UtahValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "PhVlvPos"
+  navNameLong: Str "Preheat Valve Position Command"
+  hot
+  water
+  navName: "PhVlvPos"
+}
+
+// Preheat valve position feedback
+UtahPhVlvPosSts: UtahPreheatCoil & UtahValvePosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "PhVlvPosSts"
+  navNameLong: Str "Preheat Valve Position Feedback"
+  hot
+  water
+  navName: "PhVlvPosSts"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Preheat coil temperatures
+//////////////////////////////////////////////////////////////////////////
+
+// Preheat coil water entering temperature
+UtahPhCWETemp: UtahPreheatCoil & UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "PhCWETemp"
+  navNameLong: Str "Preheat Coil Entering Water Temperature"
+  hot
+  water
+  navName: "PhCWETemp"
+}
+
+// Preheat coil water leaving temperature
+UtahPhCWLTemp: UtahPreheatCoil & UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "PhCWLTemp"
+  navNameLong: Str "Preheat Coil Leaving Water Temperature"
+  hot
+  water
+  navName: "PhCWLTemp"
+}
+
+// Preheat coil air leaving temperature
+UtahPhCALTemp: UtahPreheatCoil & UtahAirTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "PhCALTemp"
+  navNameLong: Str "Preheat Coil Leaving Air Temperature"
+  hot
+  water
+  navName: "PhCALTemp"
+}

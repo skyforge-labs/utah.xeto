@@ -1,0 +1,75 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   05 Jan 2026   Paul Quinn   Creation
+//
+// General Chiller Points - Enable, Command, Energy
+
+//////////////////////////////////////////////////////////////////////////
+// General Chiller Points
+//////////////////////////////////////////////////////////////////////////
+
+// Chiller Enabled
+UtahChlrEnab: UtahChlr & EnableCmd & UtahHisCov {
+  navNameShort: Str "ChlrEnab"
+  navNameLong: Str "Chiller Enable Command"
+  navName: "ChlrEnab"
+}
+
+// Chiller Run Cmd
+UtahChlrCmd: UtahChlr & RunCmd & UtahHisCov {
+  navNameShort: Str "ChlrCmd"
+  navNameLong: Str "Chiller Command"
+  navName: "ChlrCmd"
+}
+
+// Chiller Run Status
+UtahChlrCmdSts: UtahChlr & RunSensor & UtahHisCov {
+  navNameShort: Str "ChlrCmdSts"
+  navNameLong: Str "Chiller Status"
+  navName: "ChlrCmdSts"
+}
+
+// Emergency kill switch for Chiller shutdown
+UtahChlrKillSwitch: UtahChlr & RunCmd & UtahHisCov {
+  navNameShort: Str "ChlrKillSwitch"
+  navNameLong: Str "Chiller Kill Switch Command"
+  killSwitch
+  navName: "ChlrKillSwitch"
+}
+
+// Chiller Load
+UtahChlrLoad: UtahChlr & UtahLoadSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChlrLoad"
+  navNameLong: Str "Chiller Load"
+  navName: "ChlrLoad"
+  unit: Unit <invariant> "%"
+}
+
+//  Chiller Tons
+UtahChlrTons: UtahChlr & UtahTonsSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChlrTons"
+  navNameLong: Str "Chiller Tons"
+  navName: "ChlrTons"
+  unit: Unit <quantity:"power"> "tonref"
+}
+
+// Chiller Power
+UtahChlrPower: UtahChlr & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChlrPower"
+  navNameLong: Str "Chiller Power"
+  power
+  navName: "ChlrPower"
+  unit: Unit <quantity:"power"> "kW"
+}
+
+// Chiller Energy
+UtahChlrEnergy: UtahChlr & NumberPoint & SensorPoint & UtahHisConsumptionMajorEquip {
+  navNameShort: Str "ChlrEnergy"
+  navNameLong: Str "Chiller Energy"
+  energy
+  navName: "ChlrEnergy"
+  unit: Unit <quantity:"energy"> "kWh"
+}

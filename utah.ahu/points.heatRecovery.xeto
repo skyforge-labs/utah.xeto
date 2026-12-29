@@ -1,0 +1,114 @@
+//
+// Copyright (c) 2025, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   24 Nov 2025   James Gessel   Creation
+//
+// Heat Recovery Water System Points - Temperatures, Flow, Power, Energy
+
+//////////////////////////////////////////////////////////////////////////
+// Heat Recovery Circ Pump
+//////////////////////////////////////////////////////////////////////////
+
+// Heat recovery water circ pump command
+UtahHRWCPCmd: UtahHeatRecovery & UtahCPCmd & UtahHisCov {
+  navNameShort: Str "HRWCPCmd"
+  navNameLong: Str "Heat Recovery Water Circulation Pump Command"
+  navName: "HRWCPCmd"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Heat Recovery Coil Temperatures
+//////////////////////////////////////////////////////////////////////////
+
+// Heat recovery water entering temperature
+UtahHRCWETemp: UtahHeatRecovery & UtahHeatRecoveryCoil & UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "HRCWETemp"
+  navNameLong: Str "Heat Recovery Coil Entering Water Temperature"
+  navName: "HRCWETemp"
+}
+
+// Heat recovery water leaving temperature
+UtahHRCWLTemp:  UtahHeatRecovery & UtahHeatRecoveryCoil & UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "HRCWLTemp"
+  navNameLong: Str "Heat Recovery Coil Leaving Water Temperature"
+  navName: "HRCWLTemp"
+}
+
+// Heat recovery coil air leaving temperature
+UtahHRCALTemp: UtahHeatRecovery & UtahHeatRecoveryCoil & UtahAirTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "HRCALTemp"
+  navNameLong: Str "Heat Recovery Coil Leaving Air Temperature"
+  navName: "HRCALTemp"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Heat recovery valve
+//////////////////////////////////////////////////////////////////////////
+
+// Heat recovery valve position command (%)
+UtahHRVlvPos: UtahHeatRecovery & UtahValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "HRVlvPos"
+  navNameLong: Str "Heat Recovery Valve Position Command"
+  navName: "HRVlvPos"
+}
+
+// Heat recovery valve position feedback
+UtahHRVlvPosSts: UtahHeatRecovery & UtahValvePosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "HRVlvPosSts"
+  navNameLong: Str "Heat Recovery Valve Position Feedback"
+  navName: "HRVlvPosSts"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Heat recovery water flow
+//////////////////////////////////////////////////////////////////////////
+
+UtahHRWFlow: UtahHeatRecovery & WaterFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HRWFlow"
+  navNameLong: Str "Heat Recovery Water Flow"
+  navName: "HRWFlow"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Heat recovery water volumetric flow
+//////////////////////////////////////////////////////////////////////////
+
+UtahHRWVolFlow: UtahHeatRecovery & WaterVolumeSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HRWVolFlow"
+  navNameLong: Str "Heat Recovery Water Volumetric Flow"
+  navName: "HRWVolFlow"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Heat recovery water mass flow
+//////////////////////////////////////////////////////////////////////////
+
+UtahHRWMassFlow: UtahHeatRecovery & UtahWaterMassFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HRWMassFlow"
+  navNameLong: Str "Heat Recovery Water Mass Flow"
+  massFlow
+  navName: "HRWMassFlow"
+  unit: "lb/min"
+}
+
+//////////////////////////////////////////////////////////////////////////
+// Heat recovery water power
+/////////////////////////////////////////////// ///////////////////////////
+
+UtahHRWPower:UtahHeatRecovery & UtahWaterPowerSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HRWPower"
+  navNameLong: Str "Heat Recovery Water Power"
+  navName: "HRWPower"
+}
+//////////////////////////////////////////////////////////////////////////
+// Heat recovery water energy
+//////////////////////////////////////////////////////////////////////////
+
+UtahHRWEnergy: UtahHeatRecovery & UtahWaterEnergySensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HRWEnergy"
+  navNameLong: Str "Heat Recovery Water Energy"
+  navName: "HRWEnergy"
+  unit: Unit <quantity:"energy"> "kWh"
+}
