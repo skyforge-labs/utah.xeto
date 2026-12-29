@@ -13,5 +13,7 @@
 
 // Cooling Tower Enabled
 UtahCTEnab: UtahClgTower & EnableCmd & UtahHisCov {
+  navNameShort: Str "CTEnab"
+  navNameLong: Str "Cooling Tower Enable Command"
   navName: "CTEnab"
 }

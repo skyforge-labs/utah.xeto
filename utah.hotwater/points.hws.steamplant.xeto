@@ -9,32 +9,44 @@
 
 // Steam leaving temp
 UtahStmLTemp: UtahSteamTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmLTemp"
+  navNameLong: Str "Steam Leaving Temperature"
   navName: "StmLTemp"
 }
 
 // Steam leaving temp setpoint
 UtahStmLTempSp: UtahSteamTempSp & UtahHisCov {
+  navNameShort: Str "StmLTempSp"
+  navNameLong: Str "Steam Leaving Temperature Setpoint"
   leaving
   navName: "StmLTempSp"
 }
 
 // Steam leaving pressure
 UtahStmLPress: UtahSteamPressureLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmLPress"
+  navNameLong: Str "Steam Leaving Pressure"
   navName: "StmLPress"
 }
 
 // Steam leaving flow
 UtahStmLFlow: UtahSteamFlowLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmLFlow"
+  navNameLong: Str "Steam Leaving Flow"
   navName: "StmLFlow"
 }
 
 // Steam power / load
 UtahStmPower: UtahSteamPowerSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmPower"
+  navNameLong: Str "Steam Power"
   navName: "StmPower"
 }
 
 // Condensate entering temp
 UtahCondensateETemp: UtahCondensate & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "CondensateETemp"
+  navNameLong: Str "Condensate Entering Temperature"
   temp
   entering
   unit: Unit <quantity:"temperature"> "°F"
@@ -43,6 +55,8 @@ UtahCondensateETemp: UtahCondensate & NumberPoint & SensorPoint & UtahHisSampled
 
 // Condensate flow
 UtahCondensateFlow: UtahCondensate & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "CondensateFlow"
+  navNameLong: Str "Condensate Flow"
   flow
   unit: Unit <quantity:"volumetricFlow"> "gal/min"
   navName: "CondensateFlow"
@@ -50,6 +64,8 @@ UtahCondensateFlow: UtahCondensate & NumberPoint & SensorPoint & UtahHisSampledM
 
 // Flue / stack temp
 UtahFlueTemp: UtahFlue & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "FlueTemp"
+  navNameLong: Str "Flue Temperature"
   temp
   unit: Unit <quantity:"temperature"> "°F"
   navName: "FlueTemp"
@@ -57,6 +73,8 @@ UtahFlueTemp: UtahFlue & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
 
 // Makeup water flow
 UtahStmMkupWFlow: UtahWaterFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "StmMkupWFlow"
+  navNameLong: Str "Steam Makeup Water Flow"
   makeup
   water
   navName: "StmMkupWFlow"
@@ -64,6 +82,8 @@ UtahStmMkupWFlow: UtahWaterFlowSensor & UtahHisSampledMajorEquip {
 
 // Makeup water volume
 UtahStmMkupWVol: UtahWaterVolumeSensor & UtahHisConsumptionMajorEquip {
+  navNameShort: Str "StmMkupWVol"
+  navNameLong: Str "Steam Makeup Water Volume"
   makeup
   water
   navName: "StmMkupWVol"

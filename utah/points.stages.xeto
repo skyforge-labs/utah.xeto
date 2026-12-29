@@ -36,7 +36,7 @@ UtahDxStageCmd: UtahStageCmd & CmdPoint <abstract>{
     }
 
 // Dx feedback status sensor
-UtahDxStageCmdSts: UtahStageCmd & SensorPoint <abstract>{
+UtahDxStageCmdSts: UtahStageCmdSts <abstract>{
     run
     }
 

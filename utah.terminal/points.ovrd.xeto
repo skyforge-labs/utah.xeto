@@ -11,18 +11,24 @@ UtahOverridePoint: Point <abstract> {
 }
 
 UtahDischargeAirFlowOvrd: DischargeAirFlowSp & UtahOverridePoint {
+  navNameShort: Str "DaFlowOvrd"
+  navNameLong: Str "Discharge Air Flow Override"
   navName: "DaFlowOvrd"
   hisMode: "sampled"
   hisCollectInterval: Number "10min"
 }
 
 UtahDischargeAirFlowPercentOvrd: DischargeAirFlowSp & UtahOverridePoint {
+  navNameShort: Str "DaFlowPctOvrd"
+  navNameLong: Str "Discharge Air Flow Percent Override"
   navName: "DaFlowPctOvrd"
   hisMode: "sampled"
   hisCollectInterval: Number "10min"
 }
 
 UtahDischargeAirFlowOvrdState: DischargeAirFlowSp & UtahOverridePoint {
+  navNameShort: Str "DaFlowOvrdState"
+  navNameLong: Str "Discharge Air Flow Override State"
   overrideState
   navName: "DaFlowOvrdState"
   hisMode: "sampled"
@@ -30,12 +36,16 @@ UtahDischargeAirFlowOvrdState: DischargeAirFlowSp & UtahOverridePoint {
 }
 
 UtahDmprPosOvrd: DischargeDamperCmd & UtahOverridePoint {
+  navNameShort: Str "DmprPosOvrd"
+  navNameLong: Str "Damper Position Override"
   navName: "DmprPosOvrd"
   hisMode: "sampled"
   hisCollectInterval: Number "10min"
 }
 
 UtahSpcTempOvrd: ZoneAirTempSp & UtahOverridePoint {
+  navNameShort: Str "SpcTempOvrd"
+  navNameLong: Str "Space Temperature Override"
   navName: "SpcTempOvrd"
   hisMode: "sampled"
   hisCollectInterval: Number "10min"

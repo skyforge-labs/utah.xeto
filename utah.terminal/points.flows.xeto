@@ -14,17 +14,23 @@
 ///////////////////////////////////////////
 
 UtahZoneDaFlowSpCov: UtahZone & UtahDischarge & UtahAirFlowSp & UtahHisCov {
+  navNameShort: Str "DaFlowSpCov"
+  navNameLong: Str "Zone Discharge Air Flow Setpoint with Change of Value History"
     navName: "DaFlowSp"
     color: Str? "green"
     strokeDasharray: Str? "2,2"
 }
 
 UtahZoneDaFlowSpMax: UtahZoneDaFlowSpCov & UtahHisCov {
+  navNameShort: Str "DaFlowSpMax"
+  navNameLong: Str "Zone Discharge Air Maximum Flow Setpoint"
     max
     navName: "DaFlowSpMax"
 }
 
 UtahZoneDaFlowSpMin: UtahZoneDaFlowSpCov & UtahHisCov {
+  navNameShort: Str "DaFlowSpMin"
+  navNameLong: Str "Zone Discharge Air Minimum Flow Setpoint"
     min
     navName: "DaFlowSpMin"
 }
@@ -34,16 +40,22 @@ UtahZoneDaFlowSpMin: UtahZoneDaFlowSpCov & UtahHisCov {
 ///////////////////////////////////////////
 
 UtahZoneDaFlowSpClgCov: UtahZone & UtahDischarge & UtahAirFlowSpClg & UtahHisCov {
+  navNameShort: Str "DaFlowSpClgMax"
+  navNameLong: Str "Zone Discharge Air Cooling Maximum Flow Setpoint"
     max
     navName: "DaFlowSpClgMax"
 }
 
 UtahZoneDaFlowSpClgMax: UtahZoneDaFlowSpClgCov & UtahHisCov {
+  navNameShort: Str "DaFlowSpClgMax"
+  navNameLong: Str "Zone Discharge Air Cooling Maximum Flow Setpoint"
     max
     navName: "DaFlowSpClgMax"
 }
 
 UtahZoneDaFlowSpClgMin:  UtahZoneDaFlowSpClgCov & UtahHisCov {
+  navNameShort: Str "DaFlowSpClgMin"
+  navNameLong: Str "Zone Discharge Air Cooling Minimum Flow Setpoint"
     min
     navName: "DaFlowSpClgMin"
 }
@@ -53,16 +65,22 @@ UtahZoneDaFlowSpClgMin:  UtahZoneDaFlowSpClgCov & UtahHisCov {
 ///////////////////////////////////////////
 
 UtahZoneDaFlowSpHtgCov: UtahZone & UtahDischarge & UtahAirFlowSpHtg & UtahHisCov {
+  navNameShort: Str "DaFlowSpHtgMax"
+  navNameLong: Str "Zone Discharge Air Heating Maximum Flow Setpoint"
     max
     navName: "DaFlowSPHtgMax"
 }
 
 UtahZoneDaFlowSpHtgMax: UtahZoneDaFlowSpHtgCov & UtahHisCov {
+  navNameShort: Str "DaFlowSpHtgMax"
+  navNameLong: Str "Zone Discharge Air Heating Maximum Flow Setpoint"
     max
     navName: "DaFlowSPHtgMax"
 }
 
 UtahZoneDaFlowSpHtgMin: UtahZoneDaFlowSpHtgCov & UtahHisCov {
+  navNameShort: Str "DaFlowSpHtgMin"
+  navNameLong: Str "Zone Discharge Air Heating Minimum Flow Setpoint"
     min
     navName: "DaFlowSpHtgMin"
 }
@@ -72,15 +90,21 @@ UtahZoneDaFlowSpHtgMin: UtahZoneDaFlowSpHtgCov & UtahHisCov {
 ///////////////////////////////////////////
 
 UtahZoneDaFlowSpRH: UtahZone & UtahReheat & UtahDischarge & UtahAirFlowSp & UtahHisCov {
+  navNameShort: Str "DaFlowSpRH"
+  navNameLong: Str "Zone Discharge Air Reheat Flow Setpoint"
     navName: "DaFlowSpRH"
 }
 
 UtahZoneDaFlowSpRHMax: UtahZoneDaFlowSpRH & UtahHisCov {
+  navNameShort: Str "DaFlowSpRHMax"
+  navNameLong: Str "Zone Discharge Air Reheat Maximum Flow Setpoint"
     max
     navName: "DaFlowSpRHMax"
 }
 
 UtahZoneDaFlowSpRHMin: UtahZoneDaFlowSpRH & UtahHisCov {
+  navNameShort: Str "DaFlowSpRHMin"
+  navNameLong: Str "Zone Discharge Air Reheat Minimum Flow Setpoint"
     min
     navName: "DaFlowSpRHMin"
 }
@@ -90,21 +114,29 @@ UtahZoneDaFlowSpRHMin: UtahZoneDaFlowSpRH & UtahHisCov {
 ///////////////////////////////////////////
 
 UtahZoneDaFlowSpClgUnoccMax: UtahZone & UtahDischarge & UtahAirFlowSpClg & UtahUnoccupied & UtahHisCov {
+  navNameShort: Str "DaFlowSpClgUnoccMax"
+  navNameLong: Str "Zone Discharge Air Unoccupied Cooling Maximum Flow Setpoint"
     max
     navName: "DaFlowSpClgUnoccMax"
 }
 
 UtahZoneDaFlowSpClgUnoccMin: UtahZone & UtahDischarge & UtahAirFlowSpClg & UtahUnoccupied & UtahHisCov {
+  navNameShort: Str "DaFlowSpClgUnoccMin"
+  navNameLong: Str "Zone Discharge Air Unoccupied Cooling Minimum Flow Setpoint"
     min
     navName: "DaFlowSpClgUnoccMin"
 }
 
 UtahZoneDaFlowSpHtgUnoccMax: UtahZone & UtahDischarge & UtahAirFlowSpHtg & UtahUnoccupied & UtahHisCov {
+  navNameShort: Str "DaFlowSpHtgUnoccMax"
+  navNameLong: Str "Zone Discharge Air Unoccupied Heating Maximum Flow Setpoint"
     max
     navName: "DaFlowSpHtgUnoccMax"
 }
 
 UtahZoneDaFlowSpHtgUnoccMin: UtahZone & UtahDischarge & UtahAirFlowSpHtg & UtahUnoccupied & UtahHisCov {
+  navNameShort: Str "DaFlowSpHtgUnoccMin"
+  navNameLong: Str "Zone Discharge Air Unoccupied Heating Minimum Flow Setpoint"
     min
     navName: "DaFlowSpHtgUnoccMin"
 }
@@ -114,5 +146,7 @@ UtahZoneDaFlowSpHtgUnoccMin: UtahZone & UtahDischarge & UtahAirFlowSpHtg & UtahU
 ///////////////////////////////////////////
 
 UtahZoneDaFlowSpStandby: UtahZone & UtahDischarge & UtahAirFlowSp & UtahStandby & UtahHisCov {
+  navNameShort: Str "DaFlowSpStandby"
+  navNameLong: Str "Zone Discharge Air Standby Flow Setpoint"
     navName: "DaFlowSpStandby"
 }

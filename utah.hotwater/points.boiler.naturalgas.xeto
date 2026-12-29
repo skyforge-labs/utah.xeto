@@ -12,24 +12,32 @@
 
 // Boiler Natural Flow
 UtahBlrNatGasFlow: UtahBlr & UtahNatGasFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "BlrNatGasFlow"
+  navNameLong: Str "Boiler Natural Gas Flow"
   navName: "BlrNatGasPower"
 //  unit: "ccf/h"  // Could not find a standard unit Ccf/h
 }
 
 // Boiler Natural Volume
 UtahBlrNatGasVolume: UtahBlr & UtahNatGasVolumeSensor & UtahHisConsumptionMajorEquip {
+  navNameShort: Str "BlrNatGasVolume"
+  navNameLong: Str "Boiler Natural Gas Volume"
   navName: "BlrNatGasPower"
   unit: Unit <quantity:"volume"> "Ccf"
 }
 
 // Boiler Natural Gas Energy
 UtahBlrNatGasEnergy: UtahBlr & UtahNatGasEnergySensor & UtahHisConsumptionMajorEquip {
+  navNameShort: Str "BlrNatGasEnergy"
+  navNameLong: Str "Boiler Natural Gas Energy"
   navName: "BlrNatGasEnergy"
   unit: Unit <quantity:"energy"> "MMBTU"
 }
 
 // Boiler Natural Gas Power
 UtahBlrNatGasPower: UtahBlr & UtahNatGasPowerSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "BlrNatGasPower"
+  navNameLong: Str "Boiler Natural Gas Power"
   navName: "BlrNatGasPower"
   unit: Unit <quantity:"power"> "MMBTU/h"
 }

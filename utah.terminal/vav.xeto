@@ -79,10 +79,16 @@ UtahVav: Vav {
     zonePressSp: UtahZoneAirPressSp?
 
    // Commissioning Points
-    coolFlowSp: UtahZoneDaFlowSpClgCov?
+    coolFlowSp: UtahZoneDaFlowSpClgCov? {
+      navNameShort: Str "DaFlowSpClg"
+      navNameLong: Str "Zone Discharge Air Cooling Flow Setpoint"
+    }
     coolMaxFlow: UtahZoneDaFlowSpClgMax?
     coolMinFlow: UtahZoneDaFlowSpClgMin?
-    heatFlowSp: UtahZoneDaFlowSpHtgCov?
+    heatFlowSp: UtahZoneDaFlowSpHtgCov? {
+      navNameShort: Str "DaFlowSpHtg"
+      navNameLong: Str "Zone Discharge Air Heating Flow Setpoint"
+    }
     heatMaxFlow: UtahZoneDaFlowSpHtgMax?
     heatMinFlow: UtahZoneDaFlowSpHtgMin?
     reheatFlowSp: UtahZoneDaFlowSpRH?

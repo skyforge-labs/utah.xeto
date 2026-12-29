@@ -13,6 +13,8 @@
 
 // Preheat valve position command (%)
 UtahPhVlvPos: UtahPreheatCoil & UtahValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "PhVlvPos"
+  navNameLong: Str "Preheat Valve Position Command"
   hot
   water
   navName: "PhVlvPos"
@@ -20,6 +22,8 @@ UtahPhVlvPos: UtahPreheatCoil & UtahValvePos & UtahHisSampledMajorEquip {
 
 // Preheat valve position feedback
 UtahPhVlvPosSts: UtahPreheatCoil & UtahValvePosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "PhVlvPosSts"
+  navNameLong: Str "Preheat Valve Position Feedback"
   hot
   water
   navName: "PhVlvPosSts"
@@ -31,6 +35,8 @@ UtahPhVlvPosSts: UtahPreheatCoil & UtahValvePosSts & UtahHisSampledMajorEquip {
 
 // Preheat coil water entering temperature
 UtahPhCWETemp: UtahPreheatCoil & UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "PhCWETemp"
+  navNameLong: Str "Preheat Coil Entering Water Temperature"
   hot
   water
   navName: "PhCWETemp"
@@ -38,6 +44,8 @@ UtahPhCWETemp: UtahPreheatCoil & UtahWaterTempEntering & UtahHisSampledMajorEqui
 
 // Preheat coil water leaving temperature
 UtahPhCWLTemp: UtahPreheatCoil & UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "PhCWLTemp"
+  navNameLong: Str "Preheat Coil Leaving Water Temperature"
   hot
   water
   navName: "PhCWLTemp"
@@ -45,6 +53,8 @@ UtahPhCWLTemp: UtahPreheatCoil & UtahWaterTempLeaving & UtahHisSampledMajorEquip
 
 // Preheat coil air leaving temperature
 UtahPhCALTemp: UtahPreheatCoil & UtahAirTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "PhCALTemp"
+  navNameLong: Str "Preheat Coil Leaving Air Temperature"
   hot
   water
   navName: "PhCALTemp"

@@ -13,14 +13,20 @@
 
 // Sump Temperature Sensor
 UtahSumpTemp: UtahSump & UtahWaterTempSensor <abstract>{
+  navNameShort: Str "SumpTemp"
+  navNameLong: Str "Sump Temperature"
     }
 
 // Sump Heater Cmd
 UtahSumpHtrCmd: UtahSump & CmdPoint <abstract> {
+  navNameShort: Str "SumpHtrCmd"
+  navNameLong: Str "Sump Heater Command"
     heating
     }
 
 // Sump Heater Cmd Status
 UtahSumpHtrCmdSts: UtahSump & SensorPoint <abstract> {
+  navNameShort: Str "SumpHtrCmdSts"
+  navNameLong: Str "Sump Heater Status"
     heating
     }

@@ -13,33 +13,45 @@
 
 // Occupancy command for AHU operation scheduling
 UtahOccCmd: UtahOccupiedCmdPoint & UtahHisCov {
+  navNameShort: Str "OccCmd"
+  navNameLong: Str "Occupancy Command"
   navName: "OccCmd"
 }
 
 // Current occupancy mode status
 UtahOccMode: UtahOccupiedModePoint & UtahHisCov {
+  navNameShort: Str "OccMode"
+  navNameLong: Str "Occupancy Mode Command"
   navName: "OccMode"
 }
 
 // Building pressure sensor for pressurization control
 UtahBldgPress: UtahBuilding & UtahAirPressureSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "BldgPress"
+  navNameLong: Str "Building Pressure"
   val: Number?
   navName: "BldgPress"
 }
 
 // Building pressure setpoint
 UtahBldgPressSp: UtahBuilding & UtahAirPressureSp & UtahHisCov {
+  navNameShort: Str "BldgPressSp"
+  navNameLong: Str "Building Pressure Setpoint"
   navName: "BldgPressSp"
 }
 
 // Freeze protection status sensor
 UtahFrzStat: UtahAirTemp & BoolPoint & SensorPoint & UtahHisCov {
+  navNameShort: Str "FrzStat"
+  navNameLong: Str "Freeze Protection Status"
   freeze
   navName: "FrzStat"
 }
 
 // Fire alarm shutdown signal
 UtahFireAlrmShutdwn: AlarmSensor & UtahHisCov {
+  navNameShort: Str "FireAlrmShutdwn"
+  navNameLong: Str "Fire Alarm Shutdown"
   fire
   shutdown
   navName: "FireAlrmShutdwn"
@@ -47,12 +59,16 @@ UtahFireAlrmShutdwn: AlarmSensor & UtahHisCov {
 
 // Emergency kill switch for AHU shutdown
 UtahKillSwitch: RunCmd & UtahHisCov {
+  navNameShort: Str "KillSwitch"
+  navNameLong: Str "Kill Switch Command"
   killSwitch
   navName: "KillSwitch"
 }
 
 // Water alarm sensor for flood detection
 UtahWtrAlrm: AlarmSensor & UtahHisCov {
+  navNameShort: Str "WtrAlrm"
+  navNameLong: Str "Water Alarm"
   water
   navName: "WtrAlrm"
 }
@@ -62,10 +78,14 @@ UtahWtrAlrm: AlarmSensor & UtahHisCov {
 //////////////////////////////////////////////////////////////////////////
 
 UtahIsoDmprCmd: UtahIsolation & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "IsoDmprCmd"
+  navNameLong: Str "Isolation Damper Command"
   navName: "IsoDmprCmd"
 }
 
 UtahIsoDmprCmdSts: UtahIsolation & UtahDamperCmdSts & UtahHisCov {
+  navNameShort: Str "IsoDmprSts"
+  navNameLong: Str "Isolation Damper Status"
   navName: "IsoDmprSts"
 }
 
@@ -74,9 +94,13 @@ UtahIsoDmprCmdSts: UtahIsolation & UtahDamperCmdSts & UtahHisCov {
 //////////////////////////////////////////////////////////////////////////
 
 UtahHrCmd: UtahHeatRecovery & RunCmd & UtahHisCov {
+  navNameShort: Str "HrCmd"
+  navNameLong: Str "Heat Recovery Command"
   navName: "HrCmd"
 }
 
 UtahHrCmdSts: UtahHeatRecovery & RunSensor & UtahHisCov {
+  navNameShort: Str "HrSts"
+  navNameLong: Str "Heat Recovery Status"
   navName: "HrSts"
 }

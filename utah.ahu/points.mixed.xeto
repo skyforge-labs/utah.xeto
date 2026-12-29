@@ -15,36 +15,50 @@
 
 // Mixed air temperature setpoint
 UtahMaTempSp: UtahMixed & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "MaTempSp"
+  navNameLong: Str "Mixed Air Temperature Setpoint"
   navName: "MaTempSp"
 }
 
 // Mixed air damper open/close command
 UtahMaDmprCmd: UtahMixed & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "MaDmprCmd"
+  navNameLong: Str "Mixed Air Damper Command"
   navName: "MaDmprCmd"
 }
 
 // Mixed air damper position command (%)
 UtahMaDmprPos: UtahMixed & UtahDamperPos & UtahHisSampledMajorEquip {
+  navNameShort: Str "MaDmprPos"
+  navNameLong: Str "Mixed Air Damper Position Command"
   navName: "MaDmprPos"
 }
 
 // Mixed air damper position feedback
 UtahMaDmprPosSts: UtahMixed & UtahDamperPosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "MaDmprPosSts"
+  navNameLong: Str "Mixed Air Damper Position Feedback"
   navName: "MaDmprPosSts"
 }
 
 // Mixed air damper minimum position setpoint
 UtahMaDmprPosMin: UtahMixed & UtahDamperPos & UtahHisCov {
+  navNameShort: Str "MaDmprPosMin"
+  navNameLong: Str "Mixed Air Damper Minimum Position Command"
   min
   navName: "MaDmprPosMin"
 }
 
 // Mixed air flow
 UtahMaFlow: UtahMixed & UtahAirFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "MaFlow"
+  navNameLong: Str "Mixed Air Flow"
   navName: "MaFlow"
 }
 
 // Mixed air humidity
 UtahMaHum: UtahMixed & UtahAirHumiditySensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "MaHum"
+  navNameLong: Str "Mixed Air Humidity"
   navName: "MaHum"
 }

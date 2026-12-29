@@ -80,3 +80,36 @@ Compiled files are no longer checked into `main`. Each release is built from
 its tagged commit, tested on Windows and Linux, and includes checksums.
 The source layout is flat so this checkout can serve directly as `src/xeto/`
 inside a SkySpark work directory; the portable build stages that layout itself.
+
+## Point display names
+
+Concrete points now provide required `navNameShort` and `navNameLong` string
+defaults. Equipment slots specialize names for repeated stages, compressors,
+and generic measurements. Existing `navName` values and equipment slot names
+are unchanged. Some new short names correct copied stage, medium, quantity, or
+role mistakes in the legacy names; do not assume the two short tags are identical.
+
+Existing records are not automatically updated. Strict conformance checks against
+the new specs require these tags; plan a reviewed backfill before adopting the
+updated requirements in an existing project. See [POINT-NAMING.md](POINT-NAMING.md).
+
+## 0.0.5 preview checks
+
+Before upgrading a copy of an existing project, export IDs, equipment references,
+specs and affected tags. Match records by equipment and qualified point type.
+Legacy chiller stages 2 and 3 can both be named `ChlrStg1Cmd`. Boiler flow,
+volume and power can all be named `BlrNatGasPower`. Treat matches by legacy
+name alone as ambiguous. Keep legacy names for existing integrations and
+preview the new display tags against each equipment slot.
+
+Review chilled and hot water energy, power, tons and thermal meter records
+for numeric values and compatible units. DX command feedback should carry
+`sensor` without `cmd`. Check any bindings that previously selected both.
+Do not issue commands while validating. Compare sampled histories and site
+and equipment references before and after. Roll back the library files and
+project snapshot together if any binding or unit changes unexpectedly.
+
+The experimental 4.0.7 build lowercases the initial letter of uppercase query
+slots, uses typed references and integer stages, and creates named point
+subtypes for inline display overrides. Compare downstream queries and spec
+references before testing that model. Keep its binaries separate from 4.0.6.

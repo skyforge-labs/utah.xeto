@@ -12,29 +12,53 @@
 ////////////////////////////////////////////////////
 
 // Total imported active power from an electric meter.
-UtahElecPower: ElecAcTotalImportActivePowerSensor {}
+UtahElecPower: ElecAcTotalImportActivePowerSensor {
+  navNameShort: Str "ElecPower"
+  navNameLong: Str "Electric Total Imported Active Power"
+}
 
 // Total imported reactive power from an electric meter.
-UtahElecReactivePower: ElecAcTotalImportReactivePowerSensor {}
+UtahElecReactivePower: ElecAcTotalImportReactivePowerSensor {
+  navNameShort: Str "ElecReactivePower"
+  navNameLong: Str "Electric Total Imported Reactive Power"
+}
 
 // Total imported apparent power from an electric meter.
-UtahElecApparentPower: ElecAcTotalImportApparentPowerSensor {}
+UtahElecApparentPower: ElecAcTotalImportApparentPowerSensor {
+  navNameShort: Str "ElecApparentPower"
+  navNameLong: Str "Electric Total Imported Apparent Power"
+}
 
 // Total AC power factor from an electric meter.
-UtahElecPowerFactor: ElecAcTotalPfSensor {}
+UtahElecPowerFactor: ElecAcTotalPfSensor {
+  navNameShort: Str "ElecPowerFactor"
+  navNameLong: Str "Electric Total Power Factor"
+}
 
 // AC frequency from an electric meter.
-UtahElecFrequency: ElecAcFreqSensor {}
+UtahElecFrequency: ElecAcFreqSensor {
+  navNameShort: Str "ElecFrequency"
+  navNameLong: Str "Electric Frequency"
+}
 
 // Average line current, useful when individual phases are not modeled.
-UtahElecAvgCurrent: ElecAcLAvgUnsignedRmsCurrentSensor {}
+UtahElecAvgCurrent: ElecAcLAvgUnsignedRmsCurrentSensor {
+  navNameShort: Str "ElecAvgCurrent"
+  navNameLong: Str "Electric Average Line Current"
+}
 
 // Average line voltage, useful when individual phases are not modeled.
-UtahElecAvgVoltage: ElecAcLAvgRmsVoltageSensor {}
+UtahElecAvgVoltage: ElecAcLAvgRmsVoltageSensor {
+  navNameShort: Str "ElecAvgVoltage"
+  navNameLong: Str "Electric Average Line Voltage"
+}
 
 ////////////////////////////////////////////////////
 // Electric Energy
 ////////////////////////////////////////////////////
 
 // Total imported active energy from an electric meter.
-UtahElecEnergy: ElecAcTotalImportActiveEnergySensor {}
+UtahElecEnergy: ElecAcTotalImportActiveEnergySensor {
+  navNameShort: Str "ElecEnergy"
+  navNameLong: Str "Electric Total Imported Active Energy"
+}

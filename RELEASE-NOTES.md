@@ -1,6 +1,21 @@
-# Utah Xeto 0.0.4 — SkySpark 4
+# Utah Xeto 0.0.5 preview — SkySpark 4.0.6
 
-First public release of the consolidated SkySpark 4 libraries. Requires the
+- Fixed the DX cooling status point so it inherits only the sensor role.
+- Set a numeric kind on 13 water energy, power and cooling capacity points.
+- Added an experimental Haxall 4.0.7 source check. The ZIP targets 4.0.6.
+- Added `navNameShort` and `navNameLong` defaults to all concrete points, with
+  equipment-specific names for repeated components and generic measurements.
+- Preserved legacy `navName` values while correcting copied names in the new
+  short-name tags.
+- Added compiled-library checks for naming coverage, instantiation, formatting,
+  and uniqueness within equipment models.
+
+Existing records are not automatically backfilled. The new name slots are
+required for strict conformance; see `MIGRATION.md` and `POINT-NAMING.md`.
+
+## Earlier development version 0.0.4
+
+Initial consolidation of the consolidated SkySpark 4 libraries. Requires the
 4.0.6 baseline and sys/ph 5.0.x; these artifacts are not compatible with SkySpark 3.
 
 - Six libraries: `utah`, `utah.ahu`, `utah.terminal`, `utah.hotwater`,

@@ -12,6 +12,8 @@
 //////////////////////////////////////////////////////////////////////////
 
 UtahChlrOilTemp: UtahChlrOil & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChlrOilTemp"
+  navNameLong: Str "Chiller Oil Temperature"
   temp
   unit: Unit <quantity:"temperature"> "°F"
   navName: "ChlrOilTemp"
@@ -19,10 +21,14 @@ UtahChlrOilTemp: UtahChlrOil & NumberPoint & SensorPoint & UtahHisSampledMajorEq
 
 // ph 5.0: HeatCmd → HeatRunCmd
 UtahChlrOilHeatCmd: UtahChlrOil & HeatRunCmd & UtahHisCov {
+  navNameShort: Str "ChlrOilHeatCmd"
+  navNameLong: Str "Chiller Oil Heat Command"
   navName: "ChlrOilHeatCmd"
 }
 
 // ph 5.0: HeatCmd status → HeatRunSensor
 UtahChlrOilHeatCmdSts: UtahChlrOil & HeatRunSensor & UtahHisCov {
+  navNameShort: Str "ChlrOilHeatCmdSts"
+  navNameLong: Str "Chiller Oil Heat Status"
   navName: "ChlrOilHeatCmdSts"
 }

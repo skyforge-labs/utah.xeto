@@ -8,11 +8,15 @@
 // VAV reheat valves and commands
 
 UtahReheatValvePos: UtahZone & UtahReheat & UtahValvePos & UtahHisSampledDefault {
+  navNameShort: Str "ReheatVlvPos"
+  navNameLong: Str "Reheat Valve Position Command"
     navName: "ReheatVlvPos"
     color: Str? "red"
 }
 
 UtahReheatValveCmd: UtahZone & UtahReheat & UtahValveCmd & UtahHisCov {
+  navNameShort: Str "ReheatVlvCmd"
+  navNameLong: Str "Reheat Valve Command"
     navName: "ReheatVlvCmd"
     color: Str? "red"
     strokeDasharray: Str? "2,2"

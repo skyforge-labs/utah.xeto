@@ -76,27 +76,39 @@ UtahFanModeCmd: UtahFanModePoint & CmdPoint <abstract>{
 //////////////////////////////////////////
 
 UtahZoneFanCmd: UtahZone & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "FanCmd"
+  navNameLong: Str "Zone Fan Command"
     navName: "FanCmd"
 }
 
 UtahZoneFanCmdSts: UtahZone & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "FanSts"
+  navNameLong: Str "Zone Fan Status"
     navName: "FanSts"
 }
 
 // Zone / FPB fan enable
 UtahZoneFanEnab: UtahZone & UtahFanEnabCmd & UtahHisCov {
+  navNameShort: Str "FanEnab"
+  navNameLong: Str "Zone Fan Enable Command"
     navName: "FanEnab"
 }
 
 UtahZoneFanModeCmd: UtahZone & UtahFanModeCmd & UtahHisCov {
+  navNameShort: Str "FanMode"
+  navNameLong: Str "Zone Fan Mode Command"
     navName: "FanMode"
 }
 
 UtahZoneFanSpd: UtahZone & UtahFanSpd & UtahHisCov {
+  navNameShort: Str "FanSpd"
+  navNameLong: Str "Zone Fan Speed Command"
     navName: "FanSpd"
 }
 
 UtahZoneFanSpdSts: UtahZone & UtahFanSpdSts & UtahHisSampledDefault {
+  navNameShort: Str "FanSpdSts"
+  navNameLong: Str "Zone Fan Speed Feedback"
     navName: "FanSpdSts"
 }
 

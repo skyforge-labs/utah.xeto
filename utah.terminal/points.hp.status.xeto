@@ -9,65 +9,93 @@
 // Heat pump status points that do not have shared Utah point specs yet.
 
 UtahHeatPumpCompressorSts: UtahHeatPumpCompressor & RunSensor & UtahHisCov {
+  navNameShort: Str "CompressorSts"
+  navNameLong: Str "Heat Pump Compressor Status"
   navName: "CompressorSts"
 }
 
 UtahHeatPumpReversingValveSts: UtahHeatPumpReversingValve & UtahValveCmdSts & UtahHisCov {
+  navNameShort: Str "ReversingValveSts"
+  navNameLong: Str "Heat Pump Reversing Valve Status"
   navName: "ReversingValveSts"
 }
 
 // Reversing valve position feedback (0-100%)
 UtahHeatPumpReversingValvePos: UtahHeatPumpReversingValve & UtahValvePosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "ReversingValvePos"
+  navNameLong: Str "Heat Pump Reversing Valve Position Feedback"
   navName: "ReversingValvePos"
 }
 
 UtahHeatPumpHeatingSts: BoolPoint & SensorPoint & UtahHisCov {
+  navNameShort: Str "HeatingSts"
+  navNameLong: Str "Heat Pump Heating Status"
   heating
   run
   navName: "HeatingSts"
 }
 
 UtahHeatPumpCoolingSts: BoolPoint & SensorPoint & UtahHisCov {
+  navNameShort: Str "CoolingSts"
+  navNameLong: Str "Heat Pump Cooling Status"
   cooling
   run
   navName: "CoolingSts"
 }
 
 UtahHeatPumpDefrostSts: UtahHeatPumpDefrost & BoolPoint & SensorPoint & UtahHisCov {
+  navNameShort: Str "DefrostSts"
+  navNameLong: Str "Heat Pump Defrost Status"
   navName: "DefrostSts"
 }
 
 UtahHeatPumpAuxHeatSts: UtahHeatPumpAuxHeat & RunSensor & UtahHisCov {
+  navNameShort: Str "AuxHeatSts"
+  navNameLong: Str "Heat Pump Auxiliary Heat Status"
   navName: "AuxHeatSts"
 }
 
 UtahHeatPumpEmergencyHeatSts: UtahHeatPumpEmergencyHeat & RunSensor & UtahHisCov {
+  navNameShort: Str "EmergencyHeatSts"
+  navNameLong: Str "Heat Pump Emergency Heat Status"
   navName: "EmergencyHeatSts"
 }
 
 UtahEconomizerSts: UtahEconomizer & RunSensor & UtahHisCov {
+  navNameShort: Str "EconomizerSts"
+  navNameLong: Str "Economizer Status"
   navName: "EconomizerSts"
 }
 
 UtahCoolingStage: UtahDxClgStageCmdSts {
+  navNameShort: Str "CoolingStage"
+  navNameLong: Str "Cooling Stage Status"
   navName: "CoolingStage"
 }
 
 UtahHeatingStage: UtahStageCmdSts & UtahHisCov {
+  navNameShort: Str "HeatingStage"
+  navNameLong: Str "Heating Stage Status"
   heating
   navName: "HeatingStage"
 }
 
 UtahHeatPumpFaultAlrm: AlarmSensor & UtahHisCov {
+  navNameShort: Str "FaultAlrm"
+  navNameLong: Str "Heat Pump Fault Alarm"
   fault
   navName: "FaultAlrm"
 }
 
 UtahHeatPumpLockoutAlrm: AlarmSensor & UtahHisCov {
+  navNameShort: Str "LockoutAlrm"
+  navNameLong: Str "Heat Pump Lockout Alarm"
   lockout
   navName: "LockoutAlrm"
 }
 
 UtahHeatPumpFilterAlrm: UtahAirFilter & AlarmSensor & UtahHisCov {
+  navNameShort: Str "FilterAlrm"
+  navNameLong: Str "Heat Pump Filter Alarm"
   navName: "FilterAlrm"
 }

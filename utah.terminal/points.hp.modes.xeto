@@ -13,14 +13,20 @@ UtahHeatPumpModePoint: EnumPoint <abstract> {
 }
 
 UtahHeatPumpCurrentMode: UtahHeatPumpModePoint & SensorPoint & UtahHisCov {
+  navNameShort: Str "CurrentMode"
+  navNameLong: Str "Heat Pump Current Operating Mode"
   navName: "CurrentMode"
 }
 
 UtahHeatPumpOperatingState: EnumPoint & SensorPoint & UtahHisCov {
+  navNameShort: Str "OperatingState"
+  navNameLong: Str "Heat Pump Operating State"
   operatingState
   navName: "OperatingState"
 }
 
 UtahHeatPumpDefrostMode: UtahHeatPumpDefrost & EnumPoint & SensorPoint & UtahHisCov {
+  navNameShort: Str "DefrostMode"
+  navNameLong: Str "Heat Pump Defrost Mode"
   navName: "DefrostMode"
 }

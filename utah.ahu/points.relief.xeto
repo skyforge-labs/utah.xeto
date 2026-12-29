@@ -15,36 +15,50 @@
 
 // Relief fan command
 UtahRlfFanCmd: UtahRelief & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "RlfFanCmd"
+  navNameLong: Str "Relief Air Fan Command"
   navName: "RlfFanCmd"
 }
 
 // Relief fan status
 UtahRlfFanCmdSts: UtahRelief & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "RlfFanSts"
+  navNameLong: Str "Relief Air Fan Status"
   navName: "RlfFanSts"
 }
 
 // Relief fan speed
 UtahRlfFanSpd: UtahRelief & UtahFanSpd & UtahHisSampledMajorEquip {
+  navNameShort: Str "RlfFanSpd"
+  navNameLong: Str "Relief Air Fan Speed Command"
   navName: "RlfFanSpd"
 }
 
 // Relief fan speed status
 UtahRlfFanSpdSts: UtahRelief & UtahFanSpdSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "RlfFanSpdSts"
+  navNameLong: Str "Relief Air Fan Speed Feedback"
   navName: "RlfFanSpdSts"
 }
 
 // Relief fan enable
 UtahRlfFanEnab: UtahRelief & UtahFanEnabCmd & UtahHisCov {
+  navNameShort: Str "RlfFanEnab"
+  navNameLong: Str "Relief Air Fan Enable Command"
   navName: "RlfFanEnab"
 }
 
 // Relief fan frequency
 UtahRlfFanFreq: UtahRelief & UtahFanFreqSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "RlfFanFreq"
+  navNameLong: Str "Relief Air Fan Frequency"
   navName: "RlfFanFreq"
 }
 
 // Relief fan electrical power (AHU-scoped; distinct from exhaustfan UtahRFanPower)
 UtahRlfFanPower: UtahRelief & UtahFanPowerPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "RlfFanPower"
+  navNameLong: Str "Relief Air Fan Power"
   navName: "RlfFanPower"
 }
 
@@ -54,21 +68,29 @@ UtahRlfFanPower: UtahRelief & UtahFanPowerPoint & UtahHisSampledMajorEquip {
 
 // Relief Damper Position
 UtahRlfDmprPos: UtahRelief & UtahDamperPos & UtahHisSampledMajorEquip {
+  navNameShort: Str "RlfDmprPos"
+  navNameLong: Str "Relief Air Damper Position Command"
   navName: "RlfDmprPos"
 }
 
 // Relief Damper Position status
 UtahRlfDmprPosSts: UtahRelief & UtahDamperPosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "RlfDmprPosSts"
+  navNameLong: Str "Relief Air Damper Position Feedback"
   navName: "RlfDmprPosSts"
 }
 
 // Relief damper command
 UtahRlfDmprCmd: UtahRelief & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "RlfDmprCmd"
+  navNameLong: Str "Relief Air Damper Command"
   navName: "RlfDmprCmd"
 }
 
 // Relief damper command status
 UtahRlfDmprCmdSts: UtahRelief & UtahDamperCmdSts & UtahHisCov {
+  navNameShort: Str "RlfDmprCmdSts"
+  navNameLong: Str "Relief Air Damper Status"
   navName: "RlfDmprCmdSts"
 }
 
@@ -79,12 +101,16 @@ UtahRlfDmprCmdSts: UtahRelief & UtahDamperCmdSts & UtahHisCov {
 
 // Relief Air Flow
 UtahRlfAirFlow: UtahRelief & UtahAirFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "RlfAirFlow"
+  navNameLong: Str "Relief Air Flow"
   navName: "RlfAirFlow"
 }
 
 
 // Relief Air Flow setpoint
 UtahRlfAirFlowSp: UtahRelief & UtahAirFlowSp & UtahHisSampledMajorEquip {
+  navNameShort: Str "RlfAirFlowSp"
+  navNameLong: Str "Relief Air Flow Setpoint"
   navName: "RlfAirFlowSp"
 }
 
@@ -93,17 +119,25 @@ UtahRlfAirFlowSp: UtahRelief & UtahAirFlowSp & UtahHisSampledMajorEquip {
 //////////////////////////////////////////////////////////////////////////
 
 UtahRlfTemp: UtahRelief & UtahAirTempSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "RlfTemp"
+  navNameLong: Str "Relief Air Temperature"
   navName: "RlfTemp"
 }
 
 UtahRlfHum: UtahRelief & UtahAirHumiditySensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "RlfHum"
+  navNameLong: Str "Relief Air Humidity"
   navName: "RlfHum"
 }
 
 UtahRlfCO2: UtahRelief & UtahAirCo2Sensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "RlfCO2"
+  navNameLong: Str "Relief Air Carbon Dioxide"
   navName: "RlfCO2"
 }
 
 UtahRlfCO2Sp: UtahRelief & UtahAirCo2Sp & UtahHisCov {
+  navNameShort: Str "RlfCO2Sp"
+  navNameLong: Str "Relief Air Carbon Dioxide Setpoint"
   navName: "RlfCO2Sp"
 }

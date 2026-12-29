@@ -13,6 +13,8 @@
 
 // Chilled water isolation valve position
 UtahChWIsoVlvPos: UtahIsoValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWIsoVlvPos"
+  navNameLong: Str "Chilled Water Isolation Valve Position Command"
   chilled
   water
   isolation
@@ -21,6 +23,8 @@ UtahChWIsoVlvPos: UtahIsoValvePos & UtahHisSampledMajorEquip {
 
 // Chilled water isolation valve position status
 UtahChWIsoVlvPosSts: UtahIsoValvePosSts & UtahHisCov {
+  navNameShort: Str "ChWIsoVlvPosSts"
+  navNameLong: Str "Chilled Water Isolation Valve Position Feedback"
   chilled
   water
   isolation
@@ -33,6 +37,8 @@ UtahChWIsoVlvPosSts: UtahIsoValvePosSts & UtahHisCov {
 
 // Chilled water entering temperature
 UtahChWETemp: UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWETemp"
+  navNameLong: Str "Chilled Water Entering Temperature"
   chilled
   water
   navName: "ChWETemp"
@@ -40,6 +46,8 @@ UtahChWETemp: UtahWaterTempEntering & UtahHisSampledMajorEquip {
 
 // Chilled water leaving temperature
 UtahChWLTemp: UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWLTemp"
+  navNameLong: Str "Chilled Water Leaving Temperature"
   chilled
   water
   navName: "ChWLTemp"
@@ -47,6 +55,8 @@ UtahChWLTemp: UtahWaterTempLeaving & UtahHisSampledMajorEquip {
 
 // Chilled water leaving temperature setpoint
 UtahChWLTempSp: UtahWaterTempLeavingSp & UtahHisCov {
+  navNameShort: Str "ChWLTempSp"
+  navNameLong: Str "Chilled Water Leaving Temperature Setpoint"
   chilled
   water
   navName: "ChWLTempSp"
@@ -58,6 +68,8 @@ UtahChWLTempSp: UtahWaterTempLeavingSp & UtahHisCov {
 
 // Chilled Water Diff Pressure
 UtahChWDP: UtahWaterDPSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWDP"
+  navNameLong: Str "Chilled Water Differential Pressure"
   chilled
   water
   navName: "ChWDP"

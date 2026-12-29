@@ -16,6 +16,8 @@
 ///////////////////////////////////////
 
 UtahOaHum: UtahOutside & UtahAirHumiditySensor & UtahHisSampledMajorEquip  {
+  navNameShort: Str "OaHum"
+  navNameLong: Str "Outside Air Humidity"
   navName: "OaHum"
 }
 
@@ -24,30 +26,44 @@ UtahOaHum: UtahOutside & UtahAirHumiditySensor & UtahHisSampledMajorEquip  {
 ///////////////////////////////////////
 
 UtahOaFanCmd: UtahOutside & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "OaFanCmd"
+  navNameLong: Str "Outside Air Fan Command"
   navName: "OaFanCmd"
 }
 
 UtahOaFanCmdSts: UtahOutside & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "OaFanSts"
+  navNameLong: Str "Outside Air Fan Status"
   navName: "OaFanSts"
 }
 
 UtahOaFanEnab: UtahOutside & UtahFanEnabCmd & UtahHisCov {
+  navNameShort: Str "OaFanEnab"
+  navNameLong: Str "Outside Air Fan Enable Command"
   navName: "OaFanEnab"
 }
 
 UtahOaFanSpd: UtahOutside & UtahFanSpd & UtahHisSampledMajorEquip {
+  navNameShort: Str "OaFanSpd"
+  navNameLong: Str "Outside Air Fan Speed Command"
   navName: "OaFanSpd"
 }
 
 UtahOaFanSpdSts: UtahOutside & UtahFanSpdSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "OaFanSpdSts"
+  navNameLong: Str "Outside Air Fan Speed Feedback"
   navName: "OaFanSpdSts"
 }
 
 UtahOaFanFreq: UtahOutside & UtahFanFreqSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "OaFanFreq"
+  navNameLong: Str "Outside Air Fan Frequency"
   navName: "OaFanFreq"
 }
 
 UtahOaFanPower: UtahOutside & UtahFanPowerPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "OaFanPower"
+  navNameLong: Str "Outside Air Fan Power"
   navName: "OaFanPower"
 }
 
@@ -59,22 +75,30 @@ UtahOaFanPower: UtahOutside & UtahFanPowerPoint & UtahHisSampledMajorEquip {
 
 // Outside air damper position status
 UtahOaDmprPosSts: UtahOutside & UtahDamperPosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "OaDmprPosSts"
+  navNameLong: Str "Outside Air Damper Position Feedback"
   navName: "OaDmprPosSts"
 }
 
 // Outside air damper status
 UtahOaDmprCmdSts: UtahOutside & UtahDamperCmdSts & UtahHisCov {
+  navNameShort: Str "OaDmprCmdSts"
+  navNameLong: Str "Outside Air Damper Status"
   navName: "OaDmprCmdSts"
 }
 
 // Outside air minimum damper position
 UtahOaMinDmprPos: UtahOutside & UtahDamperPos & UtahHisCov {
+  navNameShort: Str "OaMinDmprPos"
+  navNameLong: Str "Outside Air Minimum Damper Position Command"
   min
   navName: "OaMinDmprPos"
 }
 
 // Outside air minimum damper open/close command
 UtahOaMinDmprCmd: UtahOutside & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "OaMinDmprCmd"
+  navNameLong: Str "Outside Air Minimum Damper Command"
   min
   navName: "OaMinDmprCmd"
 }
@@ -84,16 +108,22 @@ UtahOaMinDmprCmd: UtahOutside & UtahDamperCmd & UtahHisCov {
 ///////////////////////////////////////
 
 UtahOaFlow: UtahOutside & UtahAirFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "OaFlow"
+  navNameLong: Str "Outside Air Flow"
   navName: "OaFlow"
 }
 
 // Outside air flow setpoint
 UtahOaFlowSp: UtahOutside & UtahAirFlowSp & UtahHisSampledMajorEquip {
+  navNameShort: Str "OaFlowSp"
+  navNameLong: Str "Outside Air Flow Setpoint"
   navName: "OaFlowSp"
 }
 
 // Outside air minimum flow setpoint
 UtahOaFlowSpMin: UtahOutside & UtahAirFlowSp & UtahHisCov {
+  navNameShort: Str "OaFlowSpMin"
+  navNameLong: Str "Outside Air Minimum Flow Setpoint"
   min
   navName: "OaFlowSpMin"
 }
@@ -103,10 +133,14 @@ UtahOaFlowSpMin: UtahOutside & UtahAirFlowSp & UtahHisCov {
 ///////////////////////////////////////
 
 UtahOaPress: UtahOutside & UtahAirPressureSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "OaPress"
+  navNameLong: Str "Outside Air Pressure"
   navName: "OaPress"
 }
 
 // Outside air pressure setpoint
 UtahOaPressSp: UtahOutside & UtahAirPressureSp & UtahHisCov {
+  navNameShort: Str "OaPressSp"
+  navNameLong: Str "Outside Air Pressure Setpoint"
   navName: "OaPressSp"
 }

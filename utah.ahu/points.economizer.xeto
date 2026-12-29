@@ -13,6 +13,8 @@
 
 // Economizer mode
 UtahEconModeEnum: UtahEconomizer & EnumPoint & CmdPoint & UtahHisCov {
+  navNameShort: Str "EconModeEnum"
+  navNameLong: Str "Economizer Mode Command"
   run
   navName: "EconModeEnum"
 }

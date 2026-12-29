@@ -8,9 +8,13 @@
 //  Zone Damper points
 
 UtahDaDamperPos: UtahDischarge & UtahDamperPos & UtahHisSampledDefault {
+  navNameShort: Str "DmprPos"
+  navNameLong: Str "Discharge Air Damper Position Command"
     navName: "DmprPos"
 }
 
 UtahDaDamperCmd: UtahDischarge & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "DmprCmd"
+  navNameLong: Str "Discharge Air Damper Command"
     navName: "DmprCmd"
 }

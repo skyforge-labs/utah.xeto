@@ -7,6 +7,8 @@
 //
 
 UtahHvacLoad: UtahLoadSensor & UtahHisCov {
+  navNameShort: Str "HVACLoad"
+  navNameLong: Str "Heating Ventilation and Air Conditioning Load"
     hvacLoad
     navName: "HVACLoad"
 }
@@ -17,12 +19,16 @@ UtahBypassTimePoint: UtahBypass & NumberPoint & SensorPoint <abstract> {
 }
 
 UtahBypassTime: UtahBypassTimePoint & UtahHisSampledDefault{
+  navNameShort: Str "BypTime"
+  navNameLong: Str "Occupancy Bypass Time Setpoint"
     bypassTime
     navName: "BypTime"
 }
 
 
 UtahZoneAirHvacModeSp: ZoneAirHvacModeSp & EnumPoint & UtahHisCov {
+  navNameShort: Str "HvacMode"
+  navNameLong: Str "Zone Heating Ventilation and Air Conditioning Mode Setpoint"
     navName: "HvacMode"
     hisCollectInterval: Number? "24hr"
     enum: Str? "Auto,Cool,Heat,Standby,Off"

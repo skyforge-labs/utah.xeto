@@ -1,7 +1,11 @@
 UtahZoneAirPress: AirPressureSensor {
+  navNameShort: Str "ZoneAirPress"
+  navNameLong: Str "Zone Air Pressure"
   zone
 }
 
 UtahZoneAirPressSp: AirPressureSp {
+  navNameShort: Str "ZoneAirPressSp"
+  navNameLong: Str "Zone Air Pressure Setpoint"
   zone
 }

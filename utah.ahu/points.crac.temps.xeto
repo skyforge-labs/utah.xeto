@@ -13,12 +13,16 @@
 
 // Hot Aisle temperature
 UtahHotAisleTemp: UtahCrac & UtahAirTempSensor & UtahHisSampledDefault {
+  navNameShort: Str "HotAisleTemp"
+  navNameLong: Str "Hot Aisle Temperature"
   hotAisle
   navName: "HotAisleTemp"
 }
 
 // Hot Aisle temperature
 UtahColdAisleTemp: UtahCrac & UtahAirTempSensor & UtahHisSampledDefault {
+  navNameShort: Str "ColdAisleTemp"
+  navNameLong: Str "Cold Aisle Temperature"
     coldAisle
   navName: "ColdAisleTemp"
 }

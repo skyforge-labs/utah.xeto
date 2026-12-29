@@ -8,49 +8,73 @@
 //  Exhaust Damper points
 
 UtahEFDamperCmd: UtahExhaust & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "EFDmprCmd"
+  navNameLong: Str "Exhaust Fan Damper Command"
     navName: "EFDmprCmd"
 }
 
 UtahEFDamperPos: UtahExhaust & UtahDamperPos & UtahHisSampledDefault {
+  navNameShort: Str "EFDmprPos"
+  navNameLong: Str "Exhaust Fan Damper Position Command"
     navName: "EFDmprPos"
 }
 
 UtahEFDamperPosSts: UtahExhaust & UtahDamperPosSts & UtahHisSampledDefault {
+  navNameShort: Str "EFDmprPosSts"
+  navNameLong: Str "Exhaust Fan Damper Position Feedback"
     navName: "EFDmprPosSts"
 }
 
 UtahRFDamperCmd: UtahRelief & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "RFDmprCmd"
+  navNameLong: Str "Relief Fan Damper Command"
   navName: "RFDmprCmd"
 }
 
 UtahRFDamperPos: UtahRelief & UtahDamperPos & UtahHisSampledDefault {
+  navNameShort: Str "RFDmprPos"
+  navNameLong: Str "Relief Fan Damper Position Command"
   navName: "RFDmprPos"
 }
 
 UtahRFDamperPosSts: UtahRelief & UtahDamperPosSts & UtahHisSampledDefault {
+  navNameShort: Str "RFDmprPosSts"
+  navNameLong: Str "Relief Fan Damper Position Feedback"
   navName: "RFDmprPosSts"
 }
 
 UtahSFDamperCmd: UtahSupply & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "SFDmprCmd"
+  navNameLong: Str "Supply Fan Damper Command"
   navName: "SFDmprCmd"
 }
 
 UtahSFDamperPos: UtahSupply & UtahDamperPos & UtahHisSampledDefault {
+  navNameShort: Str "SFDmprPos"
+  navNameLong: Str "Supply Fan Damper Position Command"
   navName: "SFDmprPos"
 }
 
 UtahSFDamperPosSts: UtahSupply & UtahDamperPosSts & UtahHisSampledDefault {
+  navNameShort: Str "SFDmprPosSts"
+  navNameLong: Str "Supply Fan Damper Position Feedback"
   navName: "SFDmprPosSts"
 }
 
 UtahTFDamperCmd: UtahTransfer & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "TFDmprCmd"
+  navNameLong: Str "Transfer Fan Damper Command"
   navName: "TFDmprCmd"
 }
 
 UtahTFDamperPos: UtahTransfer & UtahDamperPos & UtahHisSampledDefault {
+  navNameShort: Str "TFDmprPos"
+  navNameLong: Str "Transfer Fan Damper Position Command"
   navName: "TFDmprPos"
 }
 
 UtahTFDamperPosSts: UtahTransfer & UtahDamperPosSts & UtahHisSampledDefault {
+  navNameShort: Str "TFDmprPosSts"
+  navNameLong: Str "Transfer Fan Damper Position Feedback"
   navName: "TFDmprPosSts"
 }

@@ -207,7 +207,7 @@ UtahWaterPower: PhEntity <abstract> {
 }
 
 // Water Power Sensor Point
-UtahWaterPowerSensor: UtahWaterPower & SensorPoint <abstract>{
+UtahWaterPowerSensor: UtahWaterPower & NumberPoint & SensorPoint <abstract>{
   unit: Unit <quantity:"power"> "kW"
     }
 
@@ -222,7 +222,7 @@ UtahWaterEnergy: PhEntity <abstract> {
 }
 
 // Water Energy Sensor Point
-UtahWaterEnergySensor: UtahWaterEnergy & SensorPoint <abstract>{
+UtahWaterEnergySensor: UtahWaterEnergy & NumberPoint & SensorPoint <abstract>{
 
     }
 
@@ -234,6 +234,8 @@ UtahWaterEnergySensor: UtahWaterEnergy & SensorPoint <abstract>{
 
 // Chilled water isolation valve command
 UtahChWIsoVlvCmd: UtahIsoValveCmd & UtahHisCov {
+  navNameShort: Str "ChWIsoVlvCmd"
+  navNameLong: Str "Chilled Water Isolation Valve Command"
   chilled
   water
   navName: "ChWIsoVlvCmd"
@@ -241,6 +243,8 @@ UtahChWIsoVlvCmd: UtahIsoValveCmd & UtahHisCov {
 
 // Chilled water circulation pump command
 UtahChWCPCmd: UtahCPCmd & UtahHisCov {
+  navNameShort: Str "ChWCPCmd"
+  navNameLong: Str "Chilled Water Circulation Pump Command"
   chilled
   water
   navName: "ChWCPCmd"
@@ -248,6 +252,8 @@ UtahChWCPCmd: UtahCPCmd & UtahHisCov {
 
 // Chilled water circulation pump command status
 UtahChWCPCmdSts: UtahCPCmdSts & UtahHisCov {
+  navNameShort: Str "ChWCPCmdSts"
+  navNameLong: Str "Chilled Water Circulation Pump Status"
   chilled
   water
   navName: "ChWCPCmdSts"
@@ -255,6 +261,8 @@ UtahChWCPCmdSts: UtahCPCmdSts & UtahHisCov {
 
 // Chilled water flow
 UtahChWFlow: UtahWaterFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWFlow"
+  navNameLong: Str "Chilled Water Flow"
   chilled
   water
   navName: "ChWFlow"
@@ -268,6 +276,8 @@ UtahChWFlow: UtahWaterFlowSensor & UtahHisSampledMajorEquip {
 
 // Hot water isolation valve command
 UtahHWIsoVlvCmd: UtahIsoValveCmd & UtahHisCov {
+  navNameShort: Str "HWIsoVlvCmd"
+  navNameLong: Str "Hot Water Isolation Valve Command"
   hot
   water
   navName: "HWIsoVlvCmd"
@@ -275,6 +285,8 @@ UtahHWIsoVlvCmd: UtahIsoValveCmd & UtahHisCov {
 
 // Hot water isolation valve position
 UtahHWIsoVlvPos: UtahIsoValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWIsoVlvPos"
+  navNameLong: Str "Hot Water Isolation Valve Position Command"
   hot
   water
   isolation
@@ -283,6 +295,8 @@ UtahHWIsoVlvPos: UtahIsoValvePos & UtahHisSampledMajorEquip {
 
 // Hot water circulation pump command
 UtahHWCPCmd: UtahCPCmd & UtahHisCov {
+  navNameShort: Str "HWCPCmd"
+  navNameLong: Str "Hot Water Circulation Pump Command"
   hot
   water
   navName: "HWCPCmd"
@@ -290,6 +304,8 @@ UtahHWCPCmd: UtahCPCmd & UtahHisCov {
 
 // Hot water circulation pump speed
 UtahHWCPSpeed: UtahCPSpd & UtahHisCov {
+  navNameShort: Str "HWCPSpeed"
+  navNameLong: Str "Hot Water Circulation Pump Speed Command"
   hot
   water
   navName: "HWCPSpeed"
@@ -297,6 +313,8 @@ UtahHWCPSpeed: UtahCPSpd & UtahHisCov {
 
 // Hot water energy
 UtahHWEnergy: UtahWaterEnergySensor & UtahHisConsumptionMajorEquip {
+  navNameShort: Str "HWEnergy"
+  navNameLong: Str "Hot Water Energy"
   hot
   water
   navName: "HWEnergy"
@@ -305,6 +323,8 @@ UtahHWEnergy: UtahWaterEnergySensor & UtahHisConsumptionMajorEquip {
 
 // Hot water power
 UtahHWPower: UtahWaterPowerSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWPower"
+  navNameLong: Str "Hot Water Power"
   hot
   water
   navName: "HWPower"

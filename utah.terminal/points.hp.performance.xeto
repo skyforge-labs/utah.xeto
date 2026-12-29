@@ -9,6 +9,8 @@
 // Heat pump performance points not covered by generic electric or runtime specs.
 
 UtahHeatPumpCurrentDraw: NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "CurrentDraw"
+  navNameLong: Str "Heat Pump Current Draw"
   elec
   current
   unit: Unit <quantity:"electricCurrent"> "A"
@@ -16,22 +18,30 @@ UtahHeatPumpCurrentDraw: NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
 }
 
 UtahHeatPumpFilterHoursSp: UtahHoursPoint & SpPoint & UtahHisCov {
+  navNameShort: Str "FilterHoursSp"
+  navNameLong: Str "Heat Pump Filter Hours Setpoint"
   unit: Unit <quantity:"time"> "hr"
   navName: "FilterHoursSp"
 }
 
 // Zone discharge fan runtime hours
 UtahHeatPumpFanRuntime: UtahZone & UtahFan & UtahHoursSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "FanRuntime"
+  navNameLong: Str "Heat Pump Fan Runtime"
   navName: "FanRuntime"
 }
 
 // Compressor runtime hours
 UtahHeatPumpCompressorRuntime: UtahHeatPumpCompressor & UtahHoursSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "CompressorRuntime"
+  navNameLong: Str "Heat Pump Compressor Runtime"
   navName: "CompressorRuntime"
 }
 
 // Filter runtime hours (WSHP)
 UtahHeatPumpFilterHours: UtahAirFilter & UtahHoursSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "FilterHours"
+  navNameLong: Str "Heat Pump Filter Hours"
   navName: "FilterHours"
 }
 
@@ -40,15 +50,21 @@ UtahHeatPumpPercentPoint: NumberPoint <abstract> {
 }
 
 UtahHeatPumpCompressorPct: UtahHeatPumpCompressor & UtahHeatPumpPercentPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "CompressorPct"
+  navNameLong: Str "Heat Pump Compressor Load Percentage"
   navName: "CompressorPct"
 }
 
 UtahCapacity: UtahHeatPumpPercentPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "Capacity"
+  navNameLong: Str "Heat Pump Capacity"
   capacity
   navName: "Capacity"
 }
 
 UtahHeatPumpCop: NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "COP"
+  navNameLong: Str "Heat Pump Coefficient of Performance"
   efficiency
   unit: Unit <invariant> "COP"
   navName: "COP"
@@ -60,11 +76,15 @@ UtahHeatPumpRefrigerantTempPoint: UtahHeatPumpRefrigerant & NumberPoint & Sensor
 }
 
 UtahHeatPumpSuctionTemp: UtahHeatPumpRefrigerantTempPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "SuctionTemp"
+  navNameLong: Str "Heat Pump Refrigerant Suction Temperature"
   suction
   navName: "SuctionTemp"
 }
 
 UtahHeatPumpDischargeTemp: UtahHeatPumpRefrigerantTempPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "DischargeTemp"
+  navNameLong: Str "Heat Pump Refrigerant Discharge Temperature"
   discharge
   navName: "DischargeTemp"
 }
@@ -75,68 +95,94 @@ UtahHeatPumpRefrigerantPressPoint: UtahHeatPumpRefrigerant & NumberPoint & Senso
 }
 
 UtahHeatPumpSuctionPress: UtahHeatPumpRefrigerantPressPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "SuctionPress"
+  navNameLong: Str "Heat Pump Refrigerant Suction Pressure"
   suction
   navName: "SuctionPress"
 }
 
 UtahHeatPumpDischargePress: UtahHeatPumpRefrigerantPressPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "DischargePress"
+  navNameLong: Str "Heat Pump Refrigerant Discharge Pressure"
   discharge
   navName: "DischargePress"
 }
 
 UtahVanePos: UtahHeatPumpVane & UtahHeatPumpPercentPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "VanePos"
+  navNameLong: Str "Heat Pump Vane Position Feedback"
   navName: "VanePos"
 }
 
 UtahExpansionValvePos: UtahHeatPumpExpansionValve & UtahValvePosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "ExpansionValvePos"
+  navNameLong: Str "Heat Pump Expansion Valve Position Feedback"
   navName: "ExpansionValvePos"
 }
 
 UtahSaTemp: UtahSupply & UtahAirTempSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "SaTemp"
+  navNameLong: Str "Supply Air Temperature"
   navName: "SaTemp"
 }
 
 UtahEaTemp: UtahExhaust & UtahAirTempSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "EaTemp"
+  navNameLong: Str "Exhaust Air Temperature"
   navName: "EaTemp"
 }
 
 UtahChwSupplyTemp: UtahWaterTempSupply & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChwSupplyTemp"
+  navNameLong: Str "Chilled Water Supply Temperature"
   chilled
   water
   navName: "ChwSupplyTemp"
 }
 
 UtahChwReturnTemp: UtahWaterTempReturn & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChwReturnTemp"
+  navNameLong: Str "Chilled Water Return Temperature"
   chilled
   water
   navName: "ChwReturnTemp"
 }
 
 UtahChwSupplyTempSp: UtahWaterTempSupplySp & UtahHisCov {
+  navNameShort: Str "ChwSupplyTempSp"
+  navNameLong: Str "Chilled Water Supply Temperature Setpoint"
   chilled
   water
   navName: "ChwSupplyTempSp"
 }
 
 UtahHhwSupplyTemp: UtahWaterTempSupply & UtahHisSampledMajorEquip {
+  navNameShort: Str "HhwSupplyTemp"
+  navNameLong: Str "Heating Hot Water Supply Temperature"
   hot
   water
   navName: "HhwSupplyTemp"
 }
 
 UtahHhwReturnTemp: UtahWaterTempReturn & UtahHisSampledMajorEquip {
+  navNameShort: Str "HhwReturnTemp"
+  navNameLong: Str "Heating Hot Water Return Temperature"
   hot
   water
   navName: "HhwReturnTemp"
 }
 
 UtahHhwSupplyTempSp: UtahWaterTempSupplySp & UtahHisCov {
+  navNameShort: Str "HhwSupplyTempSp"
+  navNameLong: Str "Heating Hot Water Supply Temperature Setpoint"
   hot
   water
   navName: "HhwSupplyTempSp"
 }
 
 UtahHhwFlow: UtahWaterFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HhwFlow"
+  navNameLong: Str "Heating Hot Water Flow"
   hot
   water
   navName: "HhwFlow"

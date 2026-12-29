@@ -13,27 +13,37 @@
 
 // Boiler Enabled
 UtahBlrEnab: UtahBlr & EnableCmd & UtahHisCov {
+  navNameShort: Str "BlrEnab"
+  navNameLong: Str "Boiler Enable Command"
   navName: "BlrEnab"
 }
 
 // Boiler Run Cmd
 UtahBlrCmd: UtahBlr & RunCmd & UtahHisCov {
+  navNameShort: Str "BlrCmd"
+  navNameLong: Str "Boiler Command"
   navName: "BlrCmd"
 }
 
 // Boiler Run Status
 UtahBlrCmdSts: UtahBlr & RunSensor & UtahHisCov {
+  navNameShort: Str "BlrCmdSts"
+  navNameLong: Str "Boiler Status"
   navName: "BlrCmdSts"
 }
 
 // Emergency kill switch for Boiler shutdown
 UtahBlrKillSwitch: UtahBlr & RunCmd & UtahHisCov {
+  navNameShort: Str "BlrKillSwitch"
+  navNameLong: Str "Boiler Kill Switch Command"
   killSwitch
   navName: "BlrKillSwitch"
 }
 
 // Boiler Firing Rate
 UtahBlrFiringRate: UtahBlr & UtahHisSampledMajorEquip & SensorPoint & NumberPoint {
+  navNameShort: Str "BlrFiringRate"
+  navNameLong: Str "Boiler Firing Rate"
   firingRate
   unit: Unit <quantity:"temperature"> "°F"
   navName: "BlrFiringRate"

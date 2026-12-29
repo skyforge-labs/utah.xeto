@@ -13,6 +13,8 @@
 
 // Hot water isolation valve position status
 UtahHWIsoVlvPosSts: UtahIsoValvePosSts & UtahHisCov {
+  navNameShort: Str "HWIsoVlvPosSts"
+  navNameLong: Str "Hot Water Isolation Valve Position Feedback"
   hot
   water
   isolation
@@ -25,6 +27,8 @@ UtahHWIsoVlvPosSts: UtahIsoValvePosSts & UtahHisCov {
 
 // Hot water entering temperature
 UtahHWETemp: UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWETemp"
+  navNameLong: Str "Hot Water Entering Temperature"
   hot
   water
   navName: "HWETemp"
@@ -32,6 +36,8 @@ UtahHWETemp: UtahWaterTempEntering & UtahHisSampledMajorEquip {
 
 // Hot water leaving temperature
 UtahHWLTemp: UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWLTemp"
+  navNameLong: Str "Hot Water Leaving Temperature"
   hot
   water
   navName: "HWLTemp"
@@ -39,6 +45,8 @@ UtahHWLTemp: UtahWaterTempLeaving & UtahHisSampledMajorEquip {
 
 // Hot water leaving temperature setpoint
 UtahHWLTempSp: UtahWaterTempLeavingSp & UtahHisCov {
+  navNameShort: Str "HWLTempSp"
+  navNameLong: Str "Hot Water Leaving Temperature Setpoint"
   hot
   water
   navName: "HWLTempSp"
@@ -50,6 +58,8 @@ UtahHWLTempSp: UtahWaterTempLeavingSp & UtahHisCov {
 
 // Hot water circulation pump command status
 UtahHWCPCmdSts: UtahCPCmdSts & UtahHisCov {
+  navNameShort: Str "HWCPCmdSts"
+  navNameLong: Str "Hot Water Circulation Pump Status"
   hot
   water
   navName: "HWCPCmdSts"
@@ -61,6 +71,8 @@ UtahHWCPCmdSts: UtahCPCmdSts & UtahHisCov {
 
 // Hot water flow
 UtahHWFlow: UtahWaterFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWFlow"
+  navNameLong: Str "Hot Water Flow"
   hot
   water
   navName: "HWFlow"
@@ -72,6 +84,8 @@ UtahHWFlow: UtahWaterFlowSensor & UtahHisSampledMajorEquip {
 
 // Hot water volume
 UtahHWVolume: UtahWaterVolumeSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWVolume"
+  navNameLong: Str "Hot Water Volume"
   hot
   water
   navName: "HWVolume"
@@ -83,6 +97,8 @@ UtahHWVolume: UtahWaterVolumeSensor & UtahHisSampledMajorEquip {
 
 // Hot Water Diff Pressure
 UtahHWDP: UtahWaterDPSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWDP"
+  navNameLong: Str "Hot Water Differential Pressure"
   hot
   water
   navName: "HWDP"
@@ -91,6 +107,8 @@ UtahHWDP: UtahWaterDPSensor & UtahHisSampledMajorEquip {
 
 // Hot Water Diff Pressure Setpoint
 UtahHWDPSp: UtahWaterDPSp & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWDPSp"
+  navNameLong: Str "Hot Water Differential Pressure Setpoint"
   hot
   water
   navName: "HWDP"

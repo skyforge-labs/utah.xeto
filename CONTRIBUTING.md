@@ -25,6 +25,10 @@ Forge extensions are required. CI runs on Windows and Linux.
 - Distinguish command, feedback, enable, override, and effective setpoint roles.
 - Provide a useful description and canonical `navName`; preserve units and
   history policy when changing inheritance.
+- Give every concrete point explicit `navNameShort` and `navNameLong` string
+  defaults. Name generic points and repeated components at their equipment
+  slots where needed. Follow [POINT-NAMING.md](POINT-NAMING.md); the build checks
+  effective names, instantiation, and collisions across equipment point queries.
 - Make optional points optional. Require points only when the equipment model
   actually guarantees them. Exercise changes with representative site data.
 - Update the library README and migration notes for public namespace, type,

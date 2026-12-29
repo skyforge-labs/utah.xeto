@@ -13,26 +13,36 @@
 
 // Cooling Tower Enabled
 UtahCTFanEnab: UtahClgTower & UtahFanEnabCmd & UtahHisCov {
+  navNameShort: Str "CTFanEnab"
+  navNameLong: Str "Cooling Tower Fan Enable Command"
   navName: "CTFanEnab"
 }
 
 // Cooling Tower fan command
 UtahCTFanCmd: UtahClgTower & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "CTFanCmd"
+  navNameLong: Str "Cooling Tower Fan Command"
   navName: "CTFanCmd"
 }
 
 // Cooling Tower fan command status
 UtahCTFanCmdSts: UtahClgTower & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "CTFanCmdSts"
+  navNameLong: Str "Cooling Tower Fan Status"
   navName: "CTFanCmdSts"
 }
 
 // Cooling Tower fan speed
 UtahCTFanSpd: UtahClgTower & UtahFanSpd & UtahHisCov {
+  navNameShort: Str "CTFanSpd"
+  navNameLong: Str "Cooling Tower Fan Speed Command"
   navName: "CTFanSpd"
 }
 
 // Cooling Tower fan speed status
 UtahCTFanSpdSts: UtahClgTower & UtahFanSpdSts & UtahHisCov {
+  navNameShort: Str "CTFanSpdSts"
+  navNameLong: Str "Cooling Tower Fan Speed Feedback"
   navName: "CTFanSpdSts"
 }
 
@@ -42,6 +52,8 @@ UtahCTFanSpdSts: UtahClgTower & UtahFanSpdSts & UtahHisCov {
 
 // Fan Frequency. Typically from VRF
 UtahCTFanFreq: UtahClgTower & UtahFanFreqSensor & UtahHisSampledMajorEquip <abstract>{
+  navNameShort: Str "CTFanFreq"
+  navNameLong: Str "Cooling Tower Fan Frequency"
     }
 
 //////////////////////////////////////////////
@@ -50,6 +62,8 @@ UtahCTFanFreq: UtahClgTower & UtahFanFreqSensor & UtahHisSampledMajorEquip <abst
 
 // Fan Power
 UtahCTFanPower: UtahClgTower & UtahFanPowerPoint & UtahHisSampledMajorEquip <abstract>{
+  navNameShort: Str "CTFanPower"
+  navNameLong: Str "Cooling Tower Fan Power"
     }
 
 //////////////////////////////////////////////
@@ -58,4 +72,6 @@ UtahCTFanPower: UtahClgTower & UtahFanPowerPoint & UtahHisSampledMajorEquip <abs
 
 // Fan Energy
 UtahCTFanEnergy: UtahClgTower & UtahFanEnergyPoint & UtahHisSampledMajorEquip <abstract>{
+  navNameShort: Str "CTFanEnergy"
+  navNameLong: Str "Cooling Tower Fan Energy"
     }

@@ -12,6 +12,8 @@
 
 // Pump Enab
 UtahPumpEnab: UtahPump & BoolPoint & RunCmd <abstract>{
+  navNameShort: Str "PumpEnab"
+  navNameLong: Str "Pump Enable Command"
     enable
     }
 
@@ -21,10 +23,14 @@ UtahPumpCmdPoint: UtahPump & BoolPoint <abstract>{
 
 // Pump Cmd
 UtahPumpCmd: UtahPump & UtahPumpCmdPoint & RunCmd <abstract>{
+  navNameShort: Str "PumpCmd"
+  navNameLong: Str "Pump Command"
     }
 
 // Pump Cmd status
 UtahPumpCmdSts: UtahPump & UtahPumpCmdPoint & RunSensor <abstract>{
+  navNameShort: Str "PumpCmdSts"
+  navNameLong: Str "Pump Status"
     }
 
 //////////////////////////////////////////
@@ -39,11 +45,15 @@ UtahPumpSpdPoint: UtahPump & NumberPoint <abstract>{
 
 // 0-100% pump speed
 UtahPumpSpd: UtahPumpSpdPoint & CmdPoint <abstract>{
+  navNameShort: Str "PumpSpd"
+  navNameLong: Str "Pump Speed Command"
 
     }
 
 // 0-100% pump speed feedback status sensor
 UtahPumpSpdSts: UtahPumpSpdPoint & SensorPoint <abstract>{
+  navNameShort: Str "PumpSpdSts"
+  navNameLong: Str "Pump Speed Feedback"
     run
     }
 
@@ -63,6 +73,8 @@ UtahPumpFreqPoint: UtahPumpFreq & NumberPoint <abstract>{
 
 // Pump Frequency Sensor
 UtahPumpFreqSensor: UtahPumpFreqPoint & SensorPoint <abstract>{
+  navNameShort: Str "PumpFreqSensor"
+  navNameLong: Str "Pump Frequency"
     }
 
 //////////////////////////////////////////
@@ -71,6 +83,8 @@ UtahPumpFreqSensor: UtahPumpFreqPoint & SensorPoint <abstract>{
 
 // Pump Power. Typically from VRF
 UtahPumpPowerPoint: UtahPump & NumberPoint & SensorPoint <abstract> {
+  navNameShort: Str "PumpPowerPoint"
+  navNameLong: Str "Pump Power"
   power
   unit: Unit <quantity:"power"> "kW"
 }
@@ -81,6 +95,8 @@ UtahPumpPowerPoint: UtahPump & NumberPoint & SensorPoint <abstract> {
 
 // Pump Energy. Typically from VRF
 UtahPumpEnergyPoint: UtahPump & NumberPoint & SensorPoint <abstract> {
+  navNameShort: Str "PumpEnergyPoint"
+  navNameLong: Str "Pump Energy"
   energy
   unit: Unit <quantity:"energy"> "kWh"
 }

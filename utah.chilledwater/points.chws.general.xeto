@@ -13,6 +13,8 @@
 
 // Makeup Water Valve
 UtahChWMkupWVlvCmd: UtahMakeupValveCmd & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWMkupWVlvCmd"
+  navNameLong: Str "Chilled Water Makeup Water Valve Command"
   chilled
   water
   navName: "ChWMkupWVlvCmd"
@@ -20,6 +22,8 @@ UtahChWMkupWVlvCmd: UtahMakeupValveCmd & UtahHisSampledMajorEquip {
 
 // Building Max Chilled Water Valve Position
 UtahBldgChWVlvPosMax: UtahValvePos & UtahHisCov {
+  navNameShort: Str "BldgChWVlvPosMax"
+  navNameLong: Str "Building Chilled Water Valve Maximum Position Command"
   chilled
   water
   building
@@ -29,6 +33,8 @@ UtahBldgChWVlvPosMax: UtahValvePos & UtahHisCov {
 
 // Secondary-loop bypass valve command
 UtahChWBypVlvCmd: UtahBypassValveCmd & UtahHisCov {
+  navNameShort: Str "ChWBypVlvCmd"
+  navNameLong: Str "Chilled Water Bypass Valve Command"
   chilled
   water
   navName: "ChWBypVlvCmd"
@@ -36,6 +42,8 @@ UtahChWBypVlvCmd: UtahBypassValveCmd & UtahHisCov {
 
 // Secondary-loop bypass valve position
 UtahChWBypVlvPos: UtahBypassValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWBypVlvPos"
+  navNameLong: Str "Chilled Water Bypass Valve Position Command"
   chilled
   water
   navName: "ChWBypVlvPos"

@@ -13,10 +13,14 @@
 
 // Condenser water entering temperature
 UtahCTCWETemp: UtahClgTower & UtahCW & UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "CTCWETemp"
+  navNameLong: Str "Cooling Tower Condenser Water Entering Temperature"
   navName: "CTCWETemp"
 }
 
 // Condenser water leaving temperature
 UtahCTCWLTemp: UtahClgTower & UtahCW & UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "CTCWLTemp"
+  navNameLong: Str "Cooling Tower Condenser Water Leaving Temperature"
   navName: "CTCWLTemp"
 }

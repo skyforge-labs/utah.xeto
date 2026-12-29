@@ -14,12 +14,16 @@
 //////////////////////////////////////////////////////////////////////////
 
 UtahSpcCO2: UtahZone & Co2Sensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "SpcCo2"
+  navNameLong: Str "Space Carbon Dioxide"
   navName: "SpcCo2"
   color: Str? "gray"
 }
 
 // Space CO2 concentration setpoint
 UtahSpcCO2Sp: UtahZone & Co2Sp & UtahHisCov {
+  navNameShort: Str "SpcCo2Sp"
+  navNameLong: Str "Space Carbon Dioxide Setpoint"
   navName: "SpcCo2Sp"
   color: Str? "green"
 }
@@ -29,6 +33,8 @@ UtahSpcCO2Sp: UtahZone & Co2Sp & UtahHisCov {
 //////////////////////////////////////////////////////////////////////////
 
 UtahSpcHum: UtahZone & UtahAirHumiditySensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "SpcHum"
+  navNameLong: Str "Space Humidity"
   navName: "SpcHum"
   color: Str? "gray"
 }
@@ -38,12 +44,16 @@ UtahSpcHum: UtahZone & UtahAirHumiditySensor & UtahHisSampledMajorEquip {
 //////////////////////////////////////////////////////////////////////////
 
 UtahSpcPress: UtahZone & UtahAirPressureSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "SpcPress"
+  navNameLong: Str "Space Pressure"
   navName: "SpcPress"
   color: Str? "gray"
 }
 
 // Space pressure setpoint
 UtahSpcPressSp: UtahZone & UtahAirPressureSp & UtahHisCov {
+  navNameShort: Str "SpcPressSp"
+  navNameLong: Str "Space Pressure Setpoint"
   navName: "SpcPressSp"
   color: Str? "green"
 }

@@ -47,14 +47,38 @@ UtahCRAC: Crac <abstract> {
     ChWCALHum:    UtahChWCALHum?
 
   //  DX Cooling Stages
-    ClgStg1Cmd:      UtahDxClgStageCmd?
-    ClgStg1CmdSts:   UtahDxClgStageCmdSts?
-    ClgStg2Cmd:      UtahDxClgStageCmd?
-    ClgStg2CmdSts:   UtahDxClgStageCmdSts?
-    ClgStg3Cmd:      UtahDxClgStageCmd?
-    ClgStg3CmdSts:   UtahDxClgStageCmdSts?
-    ClgStg4Cmd:      UtahDxClgStageCmd?
-    ClgStg4CmdSts:   UtahDxClgStageCmdSts?
+    ClgStg1Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg1Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 1 Command"
+    }
+    ClgStg1CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg1Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 1 Status"
+    }
+    ClgStg2Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg2Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 2 Command"
+    }
+    ClgStg2CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg2Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 2 Status"
+    }
+    ClgStg3Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg3Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 3 Command"
+    }
+    ClgStg3CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg3Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 3 Status"
+    }
+    ClgStg4Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg4Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 4 Command"
+    }
+    ClgStg4CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg4Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 4 Status"
+    }
 
   //  Economize Mode
     EconMode:        UtahEconModeEnum?

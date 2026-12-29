@@ -17,15 +17,21 @@ UtahDxHtgPoint: UtahStagePoint <abstract> {
 }
 
 UtahDxHtgStageCmd: UtahDxHtgPoint & UtahDxStageCmd & UtahHisCov {
+  navNameShort: Str "DxHtgStageCmd"
+  navNameLong: Str "Direct Expansion Heating Stage Command"
   navName: "DxHtgStageCmd"
 }
 
 UtahDxHtgStageCmdSts: UtahDxHtgPoint & UtahDxStageCmdSts & UtahHisCov {
+  navNameShort: Str "DxHtgStageSts"
+  navNameLong: Str "Direct Expansion Heating Stage Status"
   navName: "DxHtgStageSts"
 }
 
 // Heating stage feedback (generic stage sensor)
 UtahHtgStageSts: UtahStageCmdSts & UtahHisCov {
+  navNameShort: Str "HtgStageSts"
+  navNameLong: Str "Heating Stage Status"
   heating
   navName: "HtgStageSts"
 }
@@ -35,6 +41,8 @@ UtahHtgStageSts: UtahStageCmdSts & UtahHisCov {
 //////////////////////////////////////////////////////////////////////////
 
 UtahDxCALTemp: UtahDischarge & UtahAirTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "DxCALTemp"
+  navNameLong: Str "Direct Expansion Coil Leaving Air Temperature"
   cooling
   navName: "DxCALTemp"
 }
@@ -44,14 +52,20 @@ UtahDxCALTemp: UtahDischarge & UtahAirTempLeaving & UtahHisSampledMajorEquip {
 //////////////////////////////////////////////////////////////////////////
 
 UtahDxCompCmd: UtahCompressor & RunCmd & UtahHisCov {
+  navNameShort: Str "DxCompCmd"
+  navNameLong: Str "Direct Expansion Compressor Command"
   navName: "DxCompCmd"
 }
 
 UtahDxCompCmdSts: UtahCompressor & RunSensor & UtahHisCov {
+  navNameShort: Str "DxCompSts"
+  navNameLong: Str "Direct Expansion Compressor Status"
   navName: "DxCompSts"
 }
 
 UtahDxCompCurrent: UtahCompressor & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "DxCompCurrent"
+  navNameLong: Str "Direct Expansion Compressor Current"
   elec
   unit: Unit <quantity:"electricCurrent"> "A"
   navName: "DxCompCurrent"
@@ -62,10 +76,14 @@ UtahDxCompCurrent: UtahCompressor & NumberPoint & SensorPoint & UtahHisSampledMa
 //////////////////////////////////////////////////////////////////////////
 
 UtahDxRevVlvCmd: UtahReversingValve & UtahValveCmd & UtahHisCov {
+  navNameShort: Str "DxRevVlvCmd"
+  navNameLong: Str "Direct Expansion Reversing Valve Command"
   navName: "DxRevVlvCmd"
 }
 
 UtahDxRevVlvCmdSts: UtahReversingValve & UtahValveCmdSts & UtahHisCov {
+  navNameShort: Str "DxRevVlvSts"
+  navNameLong: Str "Direct Expansion Reversing Valve Status"
   navName: "DxRevVlvSts"
 }
 
@@ -74,14 +92,20 @@ UtahDxRevVlvCmdSts: UtahReversingValve & UtahValveCmdSts & UtahHisCov {
 //////////////////////////////////////////////////////////////////////////
 
 UtahCondFanCmd: UtahCondenser & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "CondFanCmd"
+  navNameLong: Str "Condenser Fan Command"
   navName: "CondFanCmd"
 }
 
 UtahCondFanCmdSts: UtahCondenser & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "CondFanSts"
+  navNameLong: Str "Condenser Fan Status"
   navName: "CondFanSts"
 }
 
 UtahCondFanCurrent: UtahCondenser & NumberPoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "CondFanCurrent"
+  navNameLong: Str "Condenser Fan Current"
   elec
   unit: Unit <quantity:"electricCurrent"> "A"
   navName: "CondFanCurrent"
@@ -92,9 +116,13 @@ UtahCondFanCurrent: UtahCondenser & NumberPoint & SensorPoint & UtahHisSampledMa
 //////////////////////////////////////////////////////////////////////////
 
 UtahCWETemp: UtahCW & UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "CWETemp"
+  navNameLong: Str "Condenser Water Entering Temperature"
   navName: "CWETemp"
 }
 
 UtahCWLTemp: UtahCW & UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "CWLTemp"
+  navNameLong: Str "Condenser Water Leaving Temperature"
   navName: "CWLTemp"
 }

@@ -13,6 +13,8 @@
 
 // Heat Exchanger Enabled
 UtahHxChWEnab: UtahHxChW & EnableCmd & UtahHisCov {
+  navNameShort: Str "HxChWEnab"
+  navNameLong: Str "Chilled Water Heat Exchanger Enable Command"
   chilled
   water
   navName: "HxChWEnab"
@@ -20,6 +22,8 @@ UtahHxChWEnab: UtahHxChW & EnableCmd & UtahHisCov {
 
 // Heat Exchanger Cmd
 UtahHxChWCmd: UtahHxChW & RunCmd & UtahHisCov {
+  navNameShort: Str "HxChWCmd"
+  navNameLong: Str "Chilled Water Heat Exchanger Command"
   chilled
   water
   navName: "HxChWCmd"
@@ -27,6 +31,8 @@ UtahHxChWCmd: UtahHxChW & RunCmd & UtahHisCov {
 
 // Heat Exchanger Runtime hours
 UtahHxChWHours: UtahHxChW & UtahHoursSensor & UtahHisCov {
+  navNameShort: Str "HxChWHours"
+  navNameLong: Str "Chilled Water Heat Exchanger Runtime"
   chilled
   water
   navName: "HxChWHours"
@@ -39,6 +45,8 @@ UtahHxChWHours: UtahHxChW & UtahHoursSensor & UtahHisCov {
 
 // Condensor water return temperature
 UtahPriCWRetTemp: UtahHxChW & UtahPrimary & UtahWaterTempReturn & UtahHisSampledMajorEquip {
+  navNameShort: Str "PriCWRetTemp"
+  navNameLong: Str "Primary Condenser Water Return Temperature"
   condenser
   water
   navName: "PriCWRetTemp"
@@ -46,6 +54,8 @@ UtahPriCWRetTemp: UtahHxChW & UtahPrimary & UtahWaterTempReturn & UtahHisSampled
 
 // Condenser water supply temperature
 UtahPriCWSupTemp: UtahHxChW & UtahPrimary & UtahWaterTempSupply & UtahHisSampledMajorEquip {
+  navNameShort: Str "PriCWSupTemp"
+  navNameLong: Str "Primary Condenser Water Supply Temperature"
   condenser
   water
   navName: "PriCWSupTemp"
@@ -53,6 +63,8 @@ UtahPriCWSupTemp: UtahHxChW & UtahPrimary & UtahWaterTempSupply & UtahHisSampled
 
 // Condenser water supply temperature setpoint
 UtahPriCWSupTempSp: UtahHxChW & UtahPrimary & UtahWaterTempSupplySp & UtahHisSampledMajorEquip {
+  navNameShort: Str "PriCWSupTempSp"
+  navNameLong: Str "Primary Condenser Water Supply Temperature Setpoint"
   condenser
   water
   navName: "PriCWSupTempSp"
@@ -63,6 +75,8 @@ UtahPriCWSupTempSp: UtahHxChW & UtahPrimary & UtahWaterTempSupplySp & UtahHisSam
 
 // Chilled water return temperature
 UtahHxChWRetTemp: UtahHxChW & UtahWaterTempReturn & UtahHisSampledMajorEquip {
+  navNameShort: Str "HxChWRetTemp"
+  navNameLong: Str "Heat Exchanger Chilled Water Return Temperature"
   chilled
   water
   navName: "HxChWRetTemp"
@@ -70,6 +84,8 @@ UtahHxChWRetTemp: UtahHxChW & UtahWaterTempReturn & UtahHisSampledMajorEquip {
 
 // Chilled water supply temperature
 UtahHxChWSupTemp: UtahHxChW & UtahWaterTempSupply & UtahHisSampledMajorEquip {
+  navNameShort: Str "HxChWSupTemp"
+  navNameLong: Str "Heat Exchanger Chilled Water Supply Temperature"
   chilled
   water
   navName: "HxChWSupTemp"
@@ -77,6 +93,8 @@ UtahHxChWSupTemp: UtahHxChW & UtahWaterTempSupply & UtahHisSampledMajorEquip {
 
 // Chilled water supply temperature setpoint
 UtahHxChWSupTempSp: UtahHxChW & UtahWaterTempSupplySp & UtahHisCov {
+  navNameShort: Str "HxChWSupTempSp"
+  navNameLong: Str "Heat Exchanger Chilled Water Supply Temperature Setpoint"
   chilled
   water
   navName: "HxChWSupTempSp"
@@ -88,6 +106,8 @@ UtahHxChWSupTempSp: UtahHxChW & UtahWaterTempSupplySp & UtahHisCov {
 
 //  Chilled water isolation valve command
 UtahHxChWIsoVlvCmd: UtahHxChW & UtahIsoValveCmd & UtahHisCov {
+  navNameShort: Str "HxChWIsoVlvCmd"
+  navNameLong: Str "Heat Exchanger Chilled Water Isolation Valve Command"
   chilled
   water
   navName: "HxChWIsoVlvCmd"
@@ -95,6 +115,8 @@ UtahHxChWIsoVlvCmd: UtahHxChW & UtahIsoValveCmd & UtahHisCov {
 
 //  Condenser water isolation valve command
 UtahHxCWIsoVlvCmd: UtahHxChW & UtahIsoValveCmd & UtahHisCov {
+  navNameShort: Str "HxCWIsoVlvCmd"
+  navNameLong: Str "Heat Exchanger Condenser Water Isolation Valve Command"
   condenser
   water
   navName: "HxCWIsoVlvCmd"
@@ -105,6 +127,8 @@ UtahHxCWIsoVlvCmd: UtahHxChW & UtahIsoValveCmd & UtahHisCov {
 
 // Chilled water circulation pump command
 UtahHxChWCPCmd: UtahHxChW & UtahCPCmd & UtahHisCov {
+  navNameShort: Str "HxChWCPCmd"
+  navNameLong: Str "Heat Exchanger Chilled Water Circulation Pump Command"
   chilled
   water
   navName: "HxChWCPCmd"
@@ -112,6 +136,8 @@ UtahHxChWCPCmd: UtahHxChW & UtahCPCmd & UtahHisCov {
 
 // Chilled water circulation pump command status
 UtahHxChWCPCmdSts: UtahHxChW & UtahCPCmdSts & UtahHisCov {
+  navNameShort: Str "HxChWCPCmdSts"
+  navNameLong: Str "Heat Exchanger Chilled Water Circulation Pump Status"
   chilled
   water
   navName: "HxChWCPCmdSts"
@@ -119,6 +145,8 @@ UtahHxChWCPCmdSts: UtahHxChW & UtahCPCmdSts & UtahHisCov {
 
 // Condenser water circulation pump command
 UtahHxCWCPCmd: UtahHxChW & UtahCPCmd & UtahHisCov {
+  navNameShort: Str "HxCWCPCmd"
+  navNameLong: Str "Heat Exchanger Condenser Water Circulation Pump Command"
   condenser
   water
   navName: "HxCWCPCmd"
@@ -126,6 +154,8 @@ UtahHxCWCPCmd: UtahHxChW & UtahCPCmd & UtahHisCov {
 
 // Condenser water circulation pump command status
 UtahHxCWCPCmdSts: UtahHxChW & UtahCPCmdSts & UtahHisCov {
+  navNameShort: Str "HxCWCPCmdSts"
+  navNameLong: Str "Heat Exchanger Condenser Water Circulation Pump Status"
   condenser
   water
   navName: "HxCWCPCmdSts"

@@ -36,17 +36,23 @@ UtahAirTempSp: UtahAirTempPoint & SpPoint <abstract>{
 ///////////////////////////////////////
 
 UtahOaTemp: UtahOutside & UtahAirTempSensor & UtahHisSampledDefault  {
+  navNameShort: Str "OaTemp"
+  navNameLong: Str "Outside Air Temperature"
     navName: "OaTemp"
     color: Str? "lightblue"
 }
 
 UtahOaWetBulbTemp: UtahOutside & UtahAirTempSensor & UtahHisSampledDefault {
+  navNameShort: Str "OaWBTemp"
+  navNameLong: Str "Outside Air Wet Bulb Temperature"
     wetBulb
     navName: "OaWBTemp"
     color: Str? "royalblue"
 }
 
 UtahOaDewPointTemp: UtahOutside & UtahAirTempSensor & UtahHisSampledDefault {
+  navNameShort: Str "OaDewPTemp"
+  navNameLong: Str "Outside Air Dew Point Temperature"
     dewPoint
     navName: "OaDewPTemp"
     color: Str? "navy"
@@ -58,12 +64,16 @@ UtahOaDewPointTemp: UtahOutside & UtahAirTempSensor & UtahHisSampledDefault {
 
 //  Zone Temperature
 UtahZoneTemp: UtahZone & UtahAirTempSensor & UtahHisSampledDefault {
+  navNameShort: Str "ZoneTemp"
+  navNameLong: Str "Zone Temperature"
     navName: "ZoneTemp"
     color: Str? "gray"
 }
 
 // Zone temperature setpoint
 UtahZoneTempSp: UtahZone & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "ZoneTempSp"
+  navNameLong: Str "Zone Temperature Setpoint"
     navName: "ZoneTempSp"
     color: Str? "darkGreen"
     strokeDasharray: Str? "2,2"
@@ -71,6 +81,8 @@ UtahZoneTempSp: UtahZone & UtahAirTempSp & UtahHisCov {
 
 // Zone temperature effective setpoint
 UtahZoneTempSpEff: UtahZoneTempSp & UtahHisCov {
+  navNameShort: Str "ZoneTempSpEff"
+  navNameLong: Str "Zone Effective Temperature Setpoint"
     effective
     navName: "ZoneTempSp"
     color: Str? "green"
@@ -79,6 +91,8 @@ UtahZoneTempSpEff: UtahZoneTempSp & UtahHisCov {
 
 // Zone temperature effective setpoint
 UtahZoneTempSpEffClg: UtahZoneTempSp & UtahHisCov {
+  navNameShort: Str "ZoneTempSpEffClg"
+  navNameLong: Str "Zone Effective Cooling Temperature Setpoint"
     effective
     cooling
     navName: "ZoneTempSpClg"
@@ -88,6 +102,8 @@ UtahZoneTempSpEffClg: UtahZoneTempSp & UtahHisCov {
 
 // Zone temperature effective setpoint
 UtahZoneTempSpEffHtg: UtahZoneTempSp & UtahHisCov {
+  navNameShort: Str "ZoneTempSpEffHtg"
+  navNameLong: Str "Zone Effective Heating Temperature Setpoint"
     effective
     heating
     navName: "ZoneTempSpHtg"
@@ -97,6 +113,8 @@ UtahZoneTempSpEffHtg: UtahZoneTempSp & UtahHisCov {
 
 // Zone Occupied cooling setpoint
 UtahOccCoolSp: UtahZoneTempSp & UtahOccupied & UtahHisCov {
+  navNameShort: Str "OccCoolSp"
+  navNameLong: Str "Zone Occupied Cooling Temperature Setpoint"
     cooling
     navName: "OccCoolSp"
     color: Str? "Green"
@@ -104,6 +122,8 @@ UtahOccCoolSp: UtahZoneTempSp & UtahOccupied & UtahHisCov {
 
 // Zone Occupied heating setpoint
 UtahOccHeatSp: UtahZoneTempSp & UtahOccupied & UtahHisCov {
+  navNameShort: Str "OccHeatSp"
+  navNameLong: Str "Zone Occupied Heating Temperature Setpoint"
     heating
     navName: "OccHeatSp"
     color: Str? "LightGreen"
@@ -111,6 +131,8 @@ UtahOccHeatSp: UtahZoneTempSp & UtahOccupied & UtahHisCov {
 
 // Zone Unoccupied cooling setpoint
 UtahUnoccCoolSp: UtahZoneTempSp & UtahUnoccupied &  UtahHisCov {
+  navNameShort: Str "UnoccCoolSp"
+  navNameLong: Str "Zone Unoccupied Cooling Temperature Setpoint"
     cooling
     navName: "UnoccCoolSp"
     color: Str? "olive"
@@ -118,6 +140,8 @@ UtahUnoccCoolSp: UtahZoneTempSp & UtahUnoccupied &  UtahHisCov {
 
 // Zone Unoccupied heating setpoint
 UtahUnoccHeatSp: UtahZoneTempSp & UtahUnoccupied & UtahHisCov {
+  navNameShort: Str "UnoccHeatSp"
+  navNameLong: Str "Zone Unoccupied Heating Temperature Setpoint"
     heating
     navName: "UnoccHeatSp"
     color: Str? "DarkGreen"
@@ -125,12 +149,16 @@ UtahUnoccHeatSp: UtahZoneTempSp & UtahUnoccupied & UtahHisCov {
 
 // Zone Standby Cooling setpoint
 UtahStandbyCoolingSp: UtahZoneTempSp & UtahStandby & UtahHisCov {
+  navNameShort: Str "StbyCoolSp"
+  navNameLong: Str "Zone Standby Cooling Temperature Setpoint"
     cooling
     navName: "StbyCoolSp"
 }
 
 // Zone Standby Heating setpoint
 UtahStandbyHeatingSp: UtahZoneTempSp & UtahStandby & UtahHisCov {
+  navNameShort: Str "StbyHeatSp"
+  navNameLong: Str "Zone Standby Heating Temperature Setpoint"
     heating
     navName: "StbyHeatSp"
 }
@@ -141,21 +169,29 @@ UtahStandbyHeatingSp: UtahZoneTempSp & UtahStandby & UtahHisCov {
 
 // Zone DAT — VAV / HP terminal / FCU / etc.
 UtahZoneDaTemp: UtahZone & UtahDischarge & UtahAirTempSensor & UtahHisSampledDefault {
+  navNameShort: Str "DaTemp"
+  navNameLong: Str "Zone Discharge Air Temperature"
     navName: "DaTemp"
     color: Str? "purple"
 }
 
 UtahZoneDaTempSp: UtahZone & UtahDischarge & UtahAirTempSp & UtahHisCov {
+  navNameShort: Str "DaTempSp"
+  navNameLong: Str "Zone Discharge Air Temperature Setpoint"
     navName: "DaTempSp"
     color: Str? "purple"
 }
 
 UtahZoneDaFlow: UtahZone & UtahDischarge & UtahAirFlowSensor & UtahHisSampledDefault {
+  navNameShort: Str "DaFlow"
+  navNameLong: Str "Zone Discharge Air Flow"
     navName: "DaFlow"
     color: Str? "purple"
 }
 
 UtahZoneDaFlowSp: UtahZone & UtahDischarge & UtahAirFlowSp & UtahHisSampledDefault {
+  navNameShort: Str "DaFlowSp"
+  navNameLong: Str "Zone Discharge Air Flow Setpoint"
     navName: "DaFlowSp"
     color: Str? "green"
     strokeDasharray: Str? "2,2"
@@ -166,22 +202,32 @@ UtahZoneDaFlowSp: UtahZone & UtahDischarge & UtahAirFlowSp & UtahHisSampledDefau
 /////////////////////////////////////////
 
 UtahZoneAirHumiditySensor: UtahZone & UtahAirHumiditySensor & UtahHisSampledDefault {
+  navNameShort: Str "SpcHum"
+  navNameLong: Str "Zone Air Humidity"
     navName: "SpcHum"
 }
 
 UtahZoneAirHumidifySp: UtahZone & UtahAirHumidifySp & UtahHisCov {
+  navNameShort: Str "ZoneAirHumidifySp"
+  navNameLong: Str "Zone Air Humidification Setpoint"
     hisMode: "cov"
 }
 
 UtahZoneAirDehumidifySp: UtahZone & UtahAirDehumidifySp & UtahHisCov {
+  navNameShort: Str "ZoneAirDehumidifySp"
+  navNameLong: Str "Zone Air Dehumidification Setpoint"
     hisMode: "cov"
 }
 
 UtahZoneCo2Sensor: UtahZone & UtahAirCo2Sensor & UtahHisSampledDefault {
+  navNameShort: Str "SpcCO2"
+  navNameLong: Str "Zone Carbon Dioxide"
     navName: "SpcCO2"
 }
 
 UtahZoneCo2Sp: UtahZone & UtahAirCo2Sp & UtahHisSampledDefault {
+  navNameShort: Str "SpcCO2Sp"
+  navNameLong: Str "Zone Carbon Dioxide Setpoint"
     navName: "SpcCO2Sp"
 }
 
@@ -352,6 +398,8 @@ UtahAirDiffPressurePoint: UtahAirDiffPressure & NumberPoint & SensorPoint <abstr
 
 // Overall filter differential pressure (shared; not AHU-only)
 UtahFilterDP: UtahAirFilter & UtahAirDiffPressurePoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "FilterDP"
+  navNameLong: Str "Filter Differential Pressure"
   navName: "FilterDP"
 }
 

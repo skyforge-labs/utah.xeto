@@ -32,14 +32,20 @@ UtahOccupiedSensorPoint:  UtahOccupied & BoolPoint & SensorPoint <abstract>{
 /////////////////////////////////////////
 
 UtahZoneOccupiedCmd: UtahZone & UtahOccupiedCmdPoint & UtahHisCov {
+  navNameShort: Str "OccCmd"
+  navNameLong: Str "Zone Occupancy Command"
     navName: "OccCmd"
 }
 
 UtahZoneOccupiedMode: UtahZone & UtahOccupiedModePoint & UtahHisCov {
+  navNameShort: Str "OccMode"
+  navNameLong: Str "Zone Occupancy Mode Command"
     navName: "OccMode"
     enum: Str? "Occupied,Unoccupied,Standby,Bypass"
 }
 
 UtahZoneOccupiedSensor: UtahZone & UtahOccupiedSensorPoint & UtahHisCov {
+  navNameShort: Str "SpaceOccupied"
+  navNameLong: Str "Zone Occupancy Status"
     navName: "SpaceOccupied"
 }

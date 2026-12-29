@@ -84,8 +84,14 @@ UtahWaterSourceHeatPump: UtahHeatPump {
 
   points: {
     // Water loop
-    enteringWaterTemp: UtahWaterTempEntering
-    leavingWaterTemp: UtahWaterTempLeaving
+    enteringWaterTemp: UtahWaterTempEntering {
+      navNameShort: Str "EnteringWaterTemp"
+      navNameLong: Str "Entering Water Temperature"
+    }
+    leavingWaterTemp: UtahWaterTempLeaving {
+      navNameShort: Str "LeavingWaterTemp"
+      navNameLong: Str "Leaving Water Temperature"
+    }
     waterValveCmd: UtahHeatPumpValveCmd?
     waterValvePos: UtahHeatPumpValvePosCmd?
 
@@ -146,8 +152,14 @@ UtahRooftopHeatPump: UtahAirSourceHeatPump {
     // Supply air / fan — plant-scale RTU (not zone terminal DAT/fan specs)
     saTemp: UtahSaTemp?
     daTemp: UtahDaTemp?
-    fanSts: UtahFanCmdSts
-    fanSpdSts: UtahFanSpdSts?
+    fanSts: UtahFanCmdSts {
+      navNameShort: Str "FanSts"
+      navNameLong: Str "Fan Status"
+    }
+    fanSpdSts: UtahFanSpdSts? {
+      navNameShort: Str "FanSpdSts"
+      navNameLong: Str "Fan Speed Feedback"
+    }
 
     // Duct / airflow
     ductStaticPressure: UtahDaPress?
@@ -163,8 +175,14 @@ UtahRooftopHeatPump: UtahAirSourceHeatPump {
     // Heating / cooling stages
     coolingStage: UtahCoolingStage?
     heatingStage: UtahHeatingStage?
-    compressor1Sts: UtahHeatPumpCompressorSts?
-    compressor2Sts: UtahHeatPumpCompressorSts?
+    compressor1Sts: UtahHeatPumpCompressorSts? {
+      navNameShort: Str "Compressor1Sts"
+      navNameLong: Str "Heat Pump Compressor 1 Status"
+    }
+    compressor2Sts: UtahHeatPumpCompressorSts? {
+      navNameShort: Str "Compressor2Sts"
+      navNameLong: Str "Heat Pump Compressor 2 Status"
+    }
   }
 }
 
@@ -293,10 +311,22 @@ UtahGroundSourceHeatPump: UtahWaterSourceHeatPump {
 
   points: {
     // Ground loop
-    enteringWaterTemp: UtahWaterTempEntering
-    leavingWaterTemp: UtahWaterTempLeaving
-    groundLoopFlow: UtahWaterFlowSensor?
-    groundLoopPumpSts: UtahPumpCmdSts?
+    enteringWaterTemp: UtahWaterTempEntering {
+      navNameShort: Str "EnteringWaterTemp"
+      navNameLong: Str "Entering Water Temperature"
+    }
+    leavingWaterTemp: UtahWaterTempLeaving {
+      navNameShort: Str "LeavingWaterTemp"
+      navNameLong: Str "Leaving Water Temperature"
+    }
+    groundLoopFlow: UtahWaterFlowSensor? {
+      navNameShort: Str "GroundLoopFlow"
+      navNameLong: Str "Ground Loop Water Flow"
+    }
+    groundLoopPumpSts: UtahPumpCmdSts? {
+      navNameShort: Str "GroundLoopPumpSts"
+      navNameLong: Str "Ground Loop Pump Status"
+    }
 
     // Performance
     cop: UtahHeatPumpCop?
@@ -326,18 +356,30 @@ UtahHeatPumpChiller: UtahEquip {
     chwReturnTemp: UtahChwReturnTemp
     chwSupplyTempSp: UtahChwSupplyTempSp?
     chwFlow: UtahChWFlow?
-    chwPumpSts: UtahPumpCmdSts?
+    chwPumpSts: UtahPumpCmdSts? {
+      navNameShort: Str "ChwPumpSts"
+      navNameLong: Str "Chilled Water Pump Status"
+    }
 
     // Heating hot water side
     hhwSupplyTemp: UtahHhwSupplyTemp
     hhwReturnTemp: UtahHhwReturnTemp
     hhwSupplyTempSp: UtahHhwSupplyTempSp?
     hhwFlow: UtahHhwFlow?
-    hhwPumpSts: UtahPumpCmdSts?
+    hhwPumpSts: UtahPumpCmdSts? {
+      navNameShort: Str "HhwPumpSts"
+      navNameLong: Str "Heating Hot Water Pump Status"
+    }
 
     // Source side
-    sourceEnteringTemp: UtahWaterTempEntering?
-    sourceLeavingTemp: UtahWaterTempLeaving?
+    sourceEnteringTemp: UtahWaterTempEntering? {
+      navNameShort: Str "SourceEnteringTemp"
+      navNameLong: Str "Source Entering Water Temperature"
+    }
+    sourceLeavingTemp: UtahWaterTempLeaving? {
+      navNameShort: Str "SourceLeavingTemp"
+      navNameLong: Str "Source Leaving Water Temperature"
+    }
     oaTemp: UtahOaTemp?
 
     // Compressor / capacity
@@ -376,10 +418,22 @@ UtahExhaustAirHeatPump: UtahHeatPump {
     raTemp: UtahRaTemp?
 
     // Fans
-    supplyFanSts: UtahFanCmdSts?
-    exhaustFanSts: UtahFanCmdSts?
-    supplyFanSpeed: UtahFanSpd?
-    exhaustFanSpeed: UtahFanSpd?
+    supplyFanSts: UtahFanCmdSts? {
+      navNameShort: Str "SaFanSts"
+      navNameLong: Str "Supply Air Fan Status"
+    }
+    exhaustFanSts: UtahFanCmdSts? {
+      navNameShort: Str "EaFanSts"
+      navNameLong: Str "Exhaust Air Fan Status"
+    }
+    supplyFanSpeed: UtahFanSpd? {
+      navNameShort: Str "SaFanSpd"
+      navNameLong: Str "Supply Air Fan Speed Command"
+    }
+    exhaustFanSpeed: UtahFanSpd? {
+      navNameShort: Str "EaFanSpd"
+      navNameLong: Str "Exhaust Air Fan Speed Command"
+    }
 
     // Heat pump
     compressorSts: UtahHeatPumpCompressorSts?
@@ -389,6 +443,9 @@ UtahExhaustAirHeatPump: UtahHeatPump {
 
     // Ventilation control
     oaDmprPos: UtahOaDmprPos?
-    co2: UtahAirCo2Sensor?
+    co2: UtahAirCo2Sensor? {
+      navNameShort: Str "AirCO2"
+      navNameLong: Str "Air Carbon Dioxide"
+    }
   }
 }

@@ -13,6 +13,8 @@
 
 // Makeup Water Valve
 UtahHWMkupWVlvCmd: UtahMakeupValveCmd & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWMkupWVlvCmd"
+  navNameLong: Str "Hot Water Makeup Water Valve Command"
   hot
   water
   navName: "HWMkupWVlvCmd"
@@ -20,6 +22,8 @@ UtahHWMkupWVlvCmd: UtahMakeupValveCmd & UtahHisSampledMajorEquip {
 
 // Bypass Water Valve command
 UtahHWBypVlvCmd: UtahBypassValveCmd & UtahHisCov {
+  navNameShort: Str "HWBypVlvCmd"
+  navNameLong: Str "Hot Water Bypass Valve Command"
   hot
   water
   navName: "HWBypVlvCmd"
@@ -27,6 +31,8 @@ UtahHWBypVlvCmd: UtahBypassValveCmd & UtahHisCov {
 
 // Bypass Water Valve
 UtahHWBypVlvPos: UtahBypassValvePos & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWBypVlvPos"
+  navNameLong: Str "Hot Water Bypass Valve Position Command"
   hot
   water
   navName: "HWBypVlvPos"
@@ -34,6 +40,8 @@ UtahHWBypVlvPos: UtahBypassValvePos & UtahHisSampledMajorEquip {
 
 // Bypass Water Valve status
 UtahHWBypVlvPosSts: UtahBypassValvePosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWBypVlvPosSts"
+  navNameLong: Str "Hot Water Bypass Valve Position Feedback"
   hot
   water
   navName: "HWBypVlvPosSts"
@@ -41,6 +49,8 @@ UtahHWBypVlvPosSts: UtahBypassValvePosSts & UtahHisSampledMajorEquip {
 
 // Hot water isolation valve command status (secondary loop SEC)
 UtahHWIsoVlvCmdSts: UtahIsoValveCmdSts & UtahHisCov {
+  navNameShort: Str "HWIsoVlvCmdSts"
+  navNameLong: Str "Hot Water Isolation Valve Status"
   hot
   water
   navName: "HWIsoVlvCmdSts"
@@ -48,6 +58,8 @@ UtahHWIsoVlvCmdSts: UtahIsoValveCmdSts & UtahHisCov {
 
 // Secondary hot water entering temp setpoint
 UtahSecHWETempSp: UtahSecondary & UtahWaterTempSp & UtahHisCov {
+  navNameShort: Str "SecHWETempSp"
+  navNameLong: Str "Secondary Hot Water Entering Temperature Setpoint"
   hot
   water
   entering
@@ -55,6 +67,8 @@ UtahSecHWETempSp: UtahSecondary & UtahWaterTempSp & UtahHisCov {
 }
 // Building Max Hot Water Valve Position
 UtahBldgHWVlvPosMax: UtahValvePos & UtahHisCov {
+  navNameShort: Str "BldgHWVlvPosMax"
+  navNameLong: Str "Building Hot Water Valve Maximum Position Command"
   hot
   water
   building

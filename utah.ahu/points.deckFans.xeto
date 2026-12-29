@@ -12,30 +12,44 @@
 //////////////////////////////////////////////////////////////////////////
 
 UtahCDFanCmd: UtahColdDeck & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "CDFanCmd"
+  navNameLong: Str "Cold Deck Fan Command"
   navName: "CDFanCmd"
 }
 
 UtahCDFanCmdSts: UtahColdDeck & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "CDFanSts"
+  navNameLong: Str "Cold Deck Fan Status"
   navName: "CDFanSts"
 }
 
 UtahCDFanEnab: UtahColdDeck & UtahFanEnabCmd & UtahHisCov {
+  navNameShort: Str "CDFanEnab"
+  navNameLong: Str "Cold Deck Fan Enable Command"
   navName: "CDFanEnab"
 }
 
 UtahCDFanSpd: UtahColdDeck & UtahFanSpd & UtahHisSampledMajorEquip {
+  navNameShort: Str "CDFanSpd"
+  navNameLong: Str "Cold Deck Fan Speed Command"
   navName: "CDFanSpd"
 }
 
 UtahCDFanSpdSts: UtahColdDeck & UtahFanSpdSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "CDFanSpdSts"
+  navNameLong: Str "Cold Deck Fan Speed Feedback"
   navName: "CDFanSpdSts"
 }
 
 UtahCDFanFreq: UtahColdDeck & UtahFanFreqSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "CDFanFreq"
+  navNameLong: Str "Cold Deck Fan Frequency"
   navName: "CDFanFreq"
 }
 
 UtahCDFanPower: UtahColdDeck & UtahFanPowerPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "CDFanPower"
+  navNameLong: Str "Cold Deck Fan Power"
   navName: "CDFanPower"
 }
 
@@ -44,29 +58,43 @@ UtahCDFanPower: UtahColdDeck & UtahFanPowerPoint & UtahHisSampledMajorEquip {
 //////////////////////////////////////////////////////////////////////////
 
 UtahHDFanCmd: UtahHotDeck & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "HDFanCmd"
+  navNameLong: Str "Hot Deck Fan Command"
   navName: "HDFanCmd"
 }
 
 UtahHDFanCmdSts: UtahHotDeck & UtahFanCmdSts & UtahHisCov {
+  navNameShort: Str "HDFanSts"
+  navNameLong: Str "Hot Deck Fan Status"
   navName: "HDFanSts"
 }
 
 UtahHDFanEnab: UtahHotDeck & UtahFanEnabCmd & UtahHisCov {
+  navNameShort: Str "HDFanEnab"
+  navNameLong: Str "Hot Deck Fan Enable Command"
   navName: "HDFanEnab"
 }
 
 UtahHDFanSpd: UtahHotDeck & UtahFanSpd & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDFanSpd"
+  navNameLong: Str "Hot Deck Fan Speed Command"
   navName: "HDFanSpd"
 }
 
 UtahHDFanSpdSts: UtahHotDeck & UtahFanSpdSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDFanSpdSts"
+  navNameLong: Str "Hot Deck Fan Speed Feedback"
   navName: "HDFanSpdSts"
 }
 
 UtahHDFanFreq: UtahHotDeck & UtahFanFreqSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDFanFreq"
+  navNameLong: Str "Hot Deck Fan Frequency"
   navName: "HDFanFreq"
 }
 
 UtahHDFanPower: UtahHotDeck & UtahFanPowerPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "HDFanPower"
+  navNameLong: Str "Hot Deck Fan Power"
   navName: "HDFanPower"
 }

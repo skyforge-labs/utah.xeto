@@ -13,35 +13,49 @@
 
 // Makeup Water Valve
 UtahCTMkupWVlvCmd: UtahClgTower & UtahMakeupValveCmd & UtahHisSampledMajorEquip {
+  navNameShort: Str "CTMkupWVlvCmd"
+  navNameLong: Str "Cooling Tower Makeup Water Valve Command"
   navName: "CTMkupWVlvCmd"
 }
 
 // Isolation Valve Cmd
 UtahCTIsoVlvCmd: UtahClgTower & UtahIsoValveCmd & UtahHisCov {
+  navNameShort: Str "CTIsoVlvCmd"
+  navNameLong: Str "Cooling Tower Isolation Valve Command"
   navName: "CTIsoVlvCmd"
 }
 
 // Isolation Valve Cmd Sts
 UtahCTIsoVlvCmdSts: UtahClgTower & UtahIsoValveCmdSts & UtahHisCov {
+  navNameShort: Str "CTIsoVlvCmdSts"
+  navNameLong: Str "Cooling Tower Isolation Valve Status"
   navName: "CTIsoVlvCmdSts"
 }
 
 // Bypas Valve Cmd
 UtahCTBypVlvCmd: UtahClgTower & UtahBypassValveCmd & UtahHisCov {
+  navNameShort: Str "CTBypVlvCmd"
+  navNameLong: Str "Cooling Tower Bypass Valve Command"
   navName: "CTIBypVlvCmd"
 }
 
 // Bypas Valve Cmd status
 UtahCTBypVlvCmdSts: UtahClgTower & UtahBypassValveCmdSts & UtahHisCov {
+  navNameShort: Str "CTBypVlvCmdSts"
+  navNameLong: Str "Cooling Tower Bypass Valve Status"
   navName: "CTIBypVlvCmdSts"
 }
 
 // Bypas Valve Position
 UtahCTBypVlvPos: UtahClgTower & UtahBypassValvePos & UtahHisCov {
+  navNameShort: Str "CTBypVlvPos"
+  navNameLong: Str "Cooling Tower Bypass Valve Position Command"
   navName: "CTIBypVlvPos"
 }
 
 // Bypas Valve Position status
 UtahCTBypVlvPosSts: UtahClgTower & UtahBypassValvePosSts & UtahHisCov {
+  navNameShort: Str "CTBypVlvPosSts"
+  navNameLong: Str "Cooling Tower Bypass Valve Position Feedback"
   navName: "CTIBypVlvPosSts"
 }

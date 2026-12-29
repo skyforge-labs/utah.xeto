@@ -15,6 +15,8 @@
 
 // Chilled water coil water entering temperature
 UtahChWCWETemp: UtahCoolingCoil & UtahWaterTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWCWETemp"
+  navNameLong: Str "Chilled Water Coil Entering Water Temperature"
   chilled
   water
   navName: "ChWCWETemp"
@@ -22,6 +24,8 @@ UtahChWCWETemp: UtahCoolingCoil & UtahWaterTempEntering & UtahHisSampledMajorEqu
 
 // Chilled water coil water leaving temperature
 UtahChWCWLTemp: UtahCoolingCoil & UtahWaterTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWCWLTemp"
+  navNameLong: Str "Chilled Water Coil Leaving Water Temperature"
   chilled
   water
   navName: "ChWCWLTemp"
@@ -29,6 +33,8 @@ UtahChWCWLTemp: UtahCoolingCoil & UtahWaterTempLeaving & UtahHisSampledMajorEqui
 
 // Chilled water coil air entering temperature
 UtahChWCAETemp: UtahCoolingCoil & UtahAirTempEntering & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWCAETemp"
+  navNameLong: Str "Chilled Water Coil Entering Air Temperature"
   chilled
   water
   navName: "ChWCAETemp"
@@ -36,6 +42,8 @@ UtahChWCAETemp: UtahCoolingCoil & UtahAirTempEntering & UtahHisSampledMajorEquip
 
 // Chilled water coil air leaving temperature
 UtahChWCALTemp: UtahCoolingCoil & UtahAirTempLeaving & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWCALTemp"
+  navNameLong: Str "Chilled Water Coil Leaving Air Temperature"
   chilled
   water
   navName: "ChWCALTemp"
@@ -43,6 +51,8 @@ UtahChWCALTemp: UtahCoolingCoil & UtahAirTempLeaving & UtahHisSampledMajorEquip 
 
 // Chilled water coil air leaving temperature setpoint
 UtahChWCALTempSp:  UtahCoolingCoil & UtahAirTempLeavingSp & UtahHisCov {
+  navNameShort: Str "ChWCALTempSp"
+  navNameLong: Str "Chilled Water Coil Leaving Air Temperature Setpoint"
   chilled
   water
   navName: "ChWCALTempSp"
@@ -54,6 +64,8 @@ UtahChWCALTempSp:  UtahCoolingCoil & UtahAirTempLeavingSp & UtahHisCov {
 
 // Chilled water coil air leaving humidity
 UtahChWCALHum: UtahCoolingCoil & UtahAirHumidityLeavinging & UtahHisSampledMajorEquip {
+  navNameShort: Str "CCALHum"
+  navNameLong: Str "Chilled Water Coil Leaving Air Humidity"
   chilled
   water
   navName: "CCALHum"
@@ -64,24 +76,32 @@ UtahChWCALHum: UtahCoolingCoil & UtahAirHumidityLeavinging & UtahHisSampledMajor
 //////////////////////////////////////////////////////////////////////////
 
 UtahChWCFlow: UtahCoolingCoil & UtahWaterFlowSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWCFlow"
+  navNameLong: Str "Chilled Water Coil Flow"
   chilled
   water
   navName: "ChWCFlow"
 }
 
 UtahChWCDP: UtahCoolingCoil & UtahWaterDPSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWCDP"
+  navNameLong: Str "Chilled Water Coil Differential Pressure"
   chilled
   water
   navName: "ChWCDP"
 }
 
 UtahChWCPower: UtahCoolingCoil & UtahWaterPowerSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "ChWCPower"
+  navNameLong: Str "Chilled Water Coil Power"
   chilled
   water
   navName: "ChWCPower"
 }
 
 UtahChWCEnergy: UtahCoolingCoil & UtahWaterEnergySensor & UtahHisConsumptionMajorEquip {
+  navNameShort: Str "ChWCEnergy"
+  navNameLong: Str "Chilled Water Coil Energy"
   chilled
   water
   navName: "ChWCEnergy"

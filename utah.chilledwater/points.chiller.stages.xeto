@@ -11,39 +11,53 @@
 
 // Chiller stage 1
 UtahChlrStg1Cmd: UtahChlr & UtahStageCmd & UtahHisCov{
+  navNameShort: Str "ChlrStg1Cmd"
+  navNameLong: Str "Chiller Stage 1 Command"
   navName: "ChlrStg1Cmd"
   stage: 1
 }
 
 UtahChlrStg1CmdSts: UtahChlr & UtahStageCmdSts & UtahHisCov{
+  navNameShort: Str "ChlrStg1CmdSts"
+  navNameLong: Str "Chiller Stage 1 Status"
   navName: "ChlrStg1CmdSts"
   stage: 1
 }
 
 // Chiller stage 2
 UtahChlrStg2Cmd: UtahChlr & UtahStageCmd & UtahHisCov{
+  navNameShort: Str "ChlrStg2Cmd"
+  navNameLong: Str "Chiller Stage 2 Command"
   navName: "ChlrStg1Cmd"
   stage: 2
 }
 
 UtahChlrStg2CmdSts: UtahChlr & UtahStageCmdSts & UtahHisCov{
+  navNameShort: Str "ChlrStg2CmdSts"
+  navNameLong: Str "Chiller Stage 2 Status"
   navName: "ChlrStg2CmdSts"
   stage: 2
 }
 
 // Chiller stage 3
 UtahChlrStg3Cmd: UtahChlr & UtahStageCmd & UtahHisCov{
+  navNameShort: Str "ChlrStg3Cmd"
+  navNameLong: Str "Chiller Stage 3 Command"
   navName: "ChlrStg1Cmd"
   stage: 3
 }
 
 UtahChlrStg3CmdSts: UtahChlr & UtahStageCmdSts & UtahHisCov{
+  navNameShort: Str "ChlrStg3CmdSts"
+  navNameLong: Str "Chiller Stage 3 Status"
   navName: "ChlrStg1CmdSts"
   stage: 3
 }
 
 // Chiller stage setpoint
 UtahChlrStgSp: UtahChlr & UtahStageSp & UtahHisCov{
+  navNameShort: Str "ChlrStgSp"
+  navNameLong: Str "Chiller Stage Setpoint"
   navName: "ChlrStgSp"
 
 }

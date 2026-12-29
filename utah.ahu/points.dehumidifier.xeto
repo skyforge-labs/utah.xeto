@@ -13,11 +13,15 @@
 
 // Dehumidifier mode
 UtahDehumidifyMode: UtahDehumidify & EnumPoint & CmdPoint & UtahHisCov {
+  navNameShort: Str "DehumidifyMode"
+  navNameLong: Str "Dehumidification Mode Command"
   run
   navName: "DehumidifyMode"
 }
 
 // Dehumidifier setpoint
 UtahDehumidSp: UtahAirDehumidifySp & UtahHisSampledMajorEquip {
+  navNameShort: Str "DehumidifySp"
+  navNameLong: Str "Dehumidification Setpoint"
   navName: "DehumidifySp"
 }

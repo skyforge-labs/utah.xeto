@@ -1,7 +1,8 @@
 # Utah Xeto libraries
 
-Reusable equipment and point models implementing Utah DFCM Haystack tagging
-conventions. **SkySpark 4 is the maintained development line.** This project is
+Equipment and point models for projects using Utah DFCM Haystack tagging
+conventions. Version 0.0.5 is a preview under review. See the
+[validation report](VALIDATION.md) for coverage and known gaps. **SkySpark 4 is the maintained development line.** This project is
 under active development; review migration notes before upgrading.
 
 [Releases](https://github.com/skyforge-labs/utah.xeto/releases) ·
@@ -14,7 +15,7 @@ under active development; review migration notes before upgrading.
 - Later runtime versions need their own validation; SkySpark 3 is incompatible
   with these artifacts. Its preserved source is on
   [`legacy/skyspark3`](https://github.com/skyforge-labs/utah.xeto/tree/legacy/skyspark3).
-- The libraries are open source under **AFL-3.0**. SkySpark itself is a separate product.
+- The distribution license is **AFL-3.0**. SkySpark is a separate product.
 
 ## Libraries
 
@@ -29,6 +30,17 @@ under active development; review migration notes before upgrading.
 
 Every domain library depends on `utah` and the standard libraries, not another
 Utah domain. Shared definitions belong in `utah`.
+
+Points provide compact `navNameShort` and descriptive `navNameLong` defaults.
+See [Point naming](POINT-NAMING.md) for the convention, equipment-specific names,
+and validation. Existing `navName` values remain available.
+
+| Runtime | Preview validation | Distribution |
+| --- | --- | --- |
+| SkySpark 4.0.6 | Compiled and loaded from binaries | Baseline |
+| Haxall 4.0.6 | Compiled and loaded from binaries | Baseline |
+| Haxall 4.0.7 | Experimental source adaptation via `python scripts/build.py --haxall 4.0.7` | Validation only |
+| SkySpark 4.0.7 | Untested | Unsupported |
 
 ## Install a release
 
@@ -56,7 +68,7 @@ See [MIGRATION.md](MIGRATION.md) for renamed library namespaces.
 git clone https://github.com/skyforge-labs/utah.xeto.git
 cd utah.xeto
 python scripts/build.py
-python scripts/build.py --package
+python scripts/build.py --haxall 4.0.7
 ```
 
 The first build downloads the [public Haxall 4.0.6 runtime](https://github.com/haxall/haxall/releases/tag/v4.0.6)

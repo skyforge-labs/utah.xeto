@@ -24,3 +24,22 @@ class CompilerFailures(unittest.TestCase):
         run.return_value = subprocess.CompletedProcess([], 1, "Cannot boot\n")
         with self.assertRaises(RuntimeError):
             build.run_xeto(Path("runtime"), Path("work"), "dump", "utah")
+
+
+class ReleaseChecks(unittest.TestCase):
+    def test_commercial_notice_blocks_package(self):
+        with build.tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "utah.terminal/attrs.flows.xeto"
+            path.parent.mkdir()
+            path.write_text("// Commercial\n")
+            with self.assertRaisesRegex(RuntimeError, "attrs.flows"):
+                build.check_notices(root)
+
+    def test_preview_metadata(self):
+        root = build.ROOT
+        for lib in build.LIBS:
+            text = (root / lib / "lib.xeto").read_text(encoding="utf-8")
+            self.assertIn('version: BuildVar "utah.version"', text)
+            self.assertIn('license: BuildVar "utah.license"', text)
+        self.assertTrue((root / "POINT-NAMING.md").is_file())

@@ -5,12 +5,16 @@
 // Hot-water plant tank points (domain-specific)
 
 UtahHWTankTemp: UtahTank & UtahWaterTempSensor & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWTankTemp"
+  navNameLong: Str "Hot Water Tank Temperature"
   hot
   water
   navName: "HWTankTemp"
 }
 
 UtahHWTankTempSp: UtahTank & UtahWaterTempSp & UtahHisSampledMajorEquip {
+  navNameShort: Str "HWTankTempSp"
+  navNameLong: Str "Hot Water Tank Temperature Setpoint"
   hot
   water
   navName: "HWTankTempSp"

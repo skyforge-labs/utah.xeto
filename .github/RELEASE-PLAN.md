@@ -4,10 +4,10 @@
 `utah.version`; checked-in binaries and `versions.json` are no longer used.
 
 1. Update the version, migration notes, and `RELEASE-NOTES.md` in a pull request.
-2. Require successful Windows and Linux CI, plus review of semantic changes.
+2. Resolve conflicting source notices with the copyright holder. Require successful Windows and Linux CI, plus review of semantic changes.
 3. Merge the pull request. Tag the merged commit `v<utah.version>` and push it.
 4. The tag workflow verifies the version and rebuilds. Only after both platforms
-   pass does it create a GitHub release from the Linux build artifacts.
+   pass does it create a GitHub prerelease from the Linux build artifacts.
 
 The release includes six `.xetolib` files, a ZIP with a `lib/xeto/` layout,
 license, installation/migration docs, a commit manifest, and SHA-256 checksums.

@@ -13,21 +13,29 @@
 
 // Filter alarm indicating maintenance required
 UtahFilterAlrm: UtahAirFilter & BoolPoint & AlarmSensor & UtahHisCov {
+  navNameShort: Str "FilterAlrm"
+  navNameLong: Str "Filter Alarm"
   navName: "FilterAlrm"
 }
 
 // Current filter status (clean/dirty)
 UtahFilterSts: UtahAirFilter & BoolPoint & RunSensor & UtahHisCov {
+  navNameShort: Str "FilterSts"
+  navNameLong: Str "Filter Status"
   navName: "FilterSts"
 }
 
 // Pre-filter differential pressure
 UtahPreFilterDP: UtahAirFilter & UtahAirDiffPressurePoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "PreFilterDP"
+  navNameLong: Str "Prefilter Differential Pressure"
   preliminary
   navName: "PreFilterDP"
 }
 
 // Final filter differential pressure
 UtahFinalFilterDP: UtahAirFilter & UtahAirDiffPressurePoint & SensorPoint & UtahHisSampledMajorEquip {
+  navNameShort: Str "FinalFilterDP"
+  navNameLong: Str "Final Filter Differential Pressure"
   navName: "FinalFilterDP"
 }

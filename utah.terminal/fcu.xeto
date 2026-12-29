@@ -58,13 +58,37 @@ UtahFCU: Fcu {
     fltrDp: UtahFilterDP?
 
     // DX Cooling Stages
-    clgStg1Cmd:      UtahDxClgStageCmd?
-    clgStg1CmdSts:   UtahDxClgStageCmdSts?
-    clgStg2Cmd:      UtahDxClgStageCmd?
-    clgStg2CmdSts:   UtahDxClgStageCmdSts?
-    clgStg3Cmd:      UtahDxClgStageCmd?
-    clgStg3CmdSts:   UtahDxClgStageCmdSts?
-    clgStg4Cmd:      UtahDxClgStageCmd?
-    clgStg4CmdSts:   UtahDxClgStageCmdSts?
+    clgStg1Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg1Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 1 Command"
+    }
+    clgStg1CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg1Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 1 Status"
+    }
+    clgStg2Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg2Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 2 Command"
+    }
+    clgStg2CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg2Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 2 Status"
+    }
+    clgStg3Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg3Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 3 Command"
+    }
+    clgStg3CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg3Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 3 Status"
+    }
+    clgStg4Cmd:      UtahDxClgStageCmd? {
+      navNameShort: Str "DxClgStg4Cmd"
+      navNameLong: Str "Direct Expansion Cooling Stage 4 Command"
+    }
+    clgStg4CmdSts:   UtahDxClgStageCmdSts? {
+      navNameShort: Str "DxClgStg4Sts"
+      navNameLong: Str "Direct Expansion Cooling Stage 4 Status"
+    }
   }
 }

@@ -17,21 +17,29 @@ UtahCoolingBypass: UtahCoolingCoil {
 
 // Cooling bypass damper command
 UtahCoolingBypDmprCmd: UtahCoolingBypass & UtahDamperCmd & UtahHisCov {
+  navNameShort: Str "CCBypDmprCmd"
+  navNameLong: Str "Cooling Bypass Damper Command"
   navName: "CCBypDmprCmd"
 }
 
 // Cooling bypass damper command status
 UtahCoolingBypDmprCmdSts: UtahCoolingBypass & UtahDamperCmdSts & UtahHisCov {
+  navNameShort: Str "CCBypDmprCmdSts"
+  navNameLong: Str "Cooling Bypass Damper Status"
   navName: "CCBypDmprCmdSts"
 }
 
 // Cooling bypass damper position
 UtahCoolingBypDmprPos: UtahCoolingBypass & UtahDamperPos & UtahHisSampledMajorEquip {
+  navNameShort: Str "CCBypDmprPos"
+  navNameLong: Str "Cooling Bypass Damper Position Command"
   navName: "CCBypDmprPos"
 }
 
 // Cooling bypass damper position status
 UtahCoolingBypDmprPosSts: UtahCoolingBypass & UtahDamperPosSts & UtahHisSampledMajorEquip {
+  navNameShort: Str "CCBypDmprPosSts"
+  navNameLong: Str "Cooling Bypass Damper Position Feedback"
   navName: "CCBypDmprPosSts"
 }
 
@@ -41,6 +49,8 @@ UtahCoolingBypDmprPosSts: UtahCoolingBypass & UtahDamperPosSts & UtahHisSampledM
 
 // Cooling bypass discharge air temperature
 UtahCoolingBypDaTemp: UtahCoolingBypass & UtahAirTempSensor & UtahDischarge & UtahHisSampledMajorEquip {
+  navNameShort: Str "CCBypDaTemp"
+  navNameLong: Str "Cooling Bypass Discharge Air Temperature"
   navName: "CCBypDaTemp"
 }
 
@@ -50,5 +60,7 @@ UtahCoolingBypDaTemp: UtahCoolingBypass & UtahAirTempSensor & UtahDischarge & Ut
 
 // Cooling bypass fan command
 UtahCoolingBypFanCmd: UtahCoolingBypass  & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "CCBypDaFanCmd"
+  navNameLong: Str "Cooling Bypass Fan Command"
   navName: "CCBypDaFanCmd"
 }

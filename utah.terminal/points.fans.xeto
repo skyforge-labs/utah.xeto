@@ -10,16 +10,22 @@
 // UtahZoneFanCmd / FanModeCmd / FanSpd / FanSts live in utah (shared terminals).
 
 UtahFanSpdHighCmd: UtahZone & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "FanSpdHigh"
+  navNameLong: Str "Fan High Speed Command"
     high
     navName: "FanSpdHigh"
 }
 
 UtahFanSpdMedCmd: UtahZone & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "FanSpdMed"
+  navNameLong: Str "Fan Medium Speed Command"
     med
     navName: "FanSpdMed"
 }
 
 UtahFanSpdLowCmd: UtahZone & UtahFanCmd & UtahHisCov {
+  navNameShort: Str "FanSpdLow"
+  navNameLong: Str "Fan Low Speed Command"
     low
     navName: "FanSpdLow"
 }

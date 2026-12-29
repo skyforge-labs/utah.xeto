@@ -13,11 +13,15 @@
 
 // Cooling Tower water circ pump commEnableand
 UtahCTCPEnab: UtahClgTower & UtahCPEnab & UtahHisCov {
+  navNameShort: Str "CTCPEnab"
+  navNameLong: Str "Cooling Tower Circulation Pump Enable Command"
   navName: "CTCPEnab"
 }
 
 // Cooling Tower water circ pump command
 UtahCTCPCmd: UtahClgTower & UtahCPCmd & UtahHisCov {
+  navNameShort: Str "CTCPCmd"
+  navNameLong: Str "Cooling Tower Circulation Pump Command"
   condenser
   water
   navName: "CTCPCmd"
@@ -25,6 +29,8 @@ UtahCTCPCmd: UtahClgTower & UtahCPCmd & UtahHisCov {
 
 // Cooling Tower water circ pump command status
 UtahCTCPCmdSts: UtahClgTower & UtahCPCmdSts & UtahHisCov {
+  navNameShort: Str "CTCPCmdSts"
+  navNameLong: Str "Cooling Tower Circulation Pump Status"
   condenser
   water
   navName: "CTCPCmdSts"
@@ -32,6 +38,8 @@ UtahCTCPCmdSts: UtahClgTower & UtahCPCmdSts & UtahHisCov {
 
 // Cooling Tower water circ pump speed
 UtahCTCPSpd: UtahClgTower & UtahCPSpd & UtahHisCov {
+  navNameShort: Str "CTCPSpd"
+  navNameLong: Str "Cooling Tower Circulation Pump Speed Command"
   condenser
   water
   navName: "CTCPSpd"
@@ -39,6 +47,8 @@ UtahCTCPSpd: UtahClgTower & UtahCPSpd & UtahHisCov {
 
 // Cooling Tower water circ pump speed status
 UtahCTCPSpdSts: UtahClgTower & UtahCPSpdSts & UtahHisCov {
+  navNameShort: Str "CTCPSpdSts"
+  navNameLong: Str "Cooling Tower Circulation Pump Speed Feedback"
   condenser
   water
   navName: "CTCPSpdSts"
@@ -50,6 +60,8 @@ UtahCTCPSpdSts: UtahClgTower & UtahCPSpdSts & UtahHisCov {
 
 // Pump Frequency. Typically from VRF
 UtahCTCPFreq: UtahClgTower & UtahCircPump & UtahPumpFreqSensor & UtahHisSampledMajorEquip <abstract>{
+  navNameShort: Str "CTCPFreq"
+  navNameLong: Str "Cooling Tower Circulation Pump Frequency"
     }
 
 //////////////////////////////////////////
@@ -58,6 +70,8 @@ UtahCTCPFreq: UtahClgTower & UtahCircPump & UtahPumpFreqSensor & UtahHisSampledM
 
 // Pump Power
 UtahCTCPPower: UtahClgTower & UtahCircPump & UtahPumpPowerPoint <abstract>{
+  navNameShort: Str "CTCPPower"
+  navNameLong: Str "Cooling Tower Circulation Pump Power"
     }
 
 //////////////////////////////////////////
@@ -66,4 +80,6 @@ UtahCTCPPower: UtahClgTower & UtahCircPump & UtahPumpPowerPoint <abstract>{
 
 // Pump Energy. Typically from VRF
 UtahCTCPEnergy: UtahClgTower & UtahCircPump & UtahPumpEnergyPoint <abstract>{
+  navNameShort: Str "CTCPEnergy"
+  navNameLong: Str "Cooling Tower Circulation Pump Energy"
     }
