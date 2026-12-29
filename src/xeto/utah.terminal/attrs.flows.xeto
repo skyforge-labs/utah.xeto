@@ -1,0 +1,23 @@
+// Copyright (c) 2025, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   24 Nov 2025   James Gessel   Creation
+//
+
+
+DesignFlowAttr: NumberAttr <abstract> {
+  equipRef: sys.refs::ContainedByRef <of:Vav>
+  val: Number <unit:"cfm", quantity:"volumetricFlow">
+  design
+  flow
+}
+
+DesignMinFlowAttr: DesignFlowAttr { min }
+DesignMaxFlowAttr: DesignFlowAttr { max }
+
+DesignMaxFlowCoolingAttr: DesignFlowAttr { max, cooling }
+DesignMinFlowCoolingAttr: DesignFlowAttr { min, cooling }
+
+DesignMaxFlowHeatingAttr: DesignFlowAttr { max, heating }
+DesignMinFlowHeatingAttr: DesignFlowAttr { min, heating }

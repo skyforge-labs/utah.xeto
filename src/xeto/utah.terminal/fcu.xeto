@@ -1,0 +1,110 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   14 Jan 2026   Paul Quinn   Creation
+//   09 Jul 2026   SkyForge   Align terminal keys/specs (occ, zone DAT, fans)
+//
+// Abstract Base FCU with all possible points (optional)
+
+UtahFCU: Fcu {
+    terminalUnit
+    chilledWaterPlantRef: Ref?
+    hotWaterPlantRef: Ref?
+
+  points: {
+    // Occupancy (terminal convention)
+    occ: UtahZoneOccupiedSensor?
+    occCmd: UtahZoneOccupiedCmd?
+    occMode: UtahZoneOccupiedMode?
+
+    // Zone temperature / setpoints
+    spcTemp:    UtahZoneTemp
+    spcTempSp:  UtahZoneTempSpEff?
+    coolEffSp: UtahZoneTempSpEffClg?
+    heatEffSp: UtahZoneTempSpEffHtg?
+    occCoolSp: UtahOccCoolSp?
+    occHeatSp: UtahOccHeatSp?
+    unoccCoolSp: UtahUnoccCoolSp?
+    unoccHeatSp: UtahUnoccHeatSp?
+
+    // Zone discharge air
+    daTemp:       UtahZoneDaTemp?
+    daTempSp:     UtahZoneDaTempSp?
+    daFlow:       UtahZoneDaFlow?
+    daFlowSp:     UtahZoneDaFlowSp?
+    spcHum:       UtahZoneAirHumiditySensor?
+
+    // Discharge fan (terminal convention)
+    fanCmd:     UtahZoneFanCmd
+    fanSts:     UtahZoneFanCmdSts?
+    fanModeCmd: UtahZoneFanModeCmd?
+    fanSpd:     UtahZoneFanSpd?
+    fanSpdSts:  UtahZoneFanSpdSts?
+    daFanAlrm:  UtahDaFanAlrm?
+
+    // Chilled Water
+    chWVlvPos:    UtahChWVlvPos?
+    chWVlvPosSts: UtahChWVlvPosSts?
+    clgCmd: UtahClgCmd?
+
+    // Hot Water
+    hWVlvPos:    UtahHWVlvPos?
+    hWVlvPosSts: UtahHWVlvPosSts?
+    htgCmd: UtahHtgCmd?
+
+    // Filter
+    fltrDp: UtahFilterDP?
+
+    // DX Cooling Stages
+    clgStg1Cmd: UtahFCUClgStg1CmdPoint?
+    clgStg1CmdSts: UtahFCUClgStg1CmdStsPoint?
+    clgStg2Cmd: UtahFCUClgStg2CmdPoint?
+    clgStg2CmdSts: UtahFCUClgStg2CmdStsPoint?
+    clgStg3Cmd: UtahFCUClgStg3CmdPoint?
+    clgStg3CmdSts: UtahFCUClgStg3CmdStsPoint?
+    clgStg4Cmd: UtahFCUClgStg4CmdPoint?
+    clgStg4CmdSts: UtahFCUClgStg4CmdStsPoint?
+  }
+}
+
+UtahFCUClgStg1CmdPoint: UtahDxClgStageCmd {
+  navNameShort: Str "DxClgStg1Cmd"
+  navNameLong: Str "Direct Expansion Cooling Stage 1 Command"
+}
+
+UtahFCUClgStg1CmdStsPoint: UtahDxClgStageCmdSts {
+  navNameShort: Str "DxClgStg1Sts"
+  navNameLong: Str "Direct Expansion Cooling Stage 1 Status"
+}
+
+UtahFCUClgStg2CmdPoint: UtahDxClgStageCmd {
+  navNameShort: Str "DxClgStg2Cmd"
+  navNameLong: Str "Direct Expansion Cooling Stage 2 Command"
+}
+
+UtahFCUClgStg2CmdStsPoint: UtahDxClgStageCmdSts {
+  navNameShort: Str "DxClgStg2Sts"
+  navNameLong: Str "Direct Expansion Cooling Stage 2 Status"
+}
+
+UtahFCUClgStg3CmdPoint: UtahDxClgStageCmd {
+  navNameShort: Str "DxClgStg3Cmd"
+  navNameLong: Str "Direct Expansion Cooling Stage 3 Command"
+}
+
+UtahFCUClgStg3CmdStsPoint: UtahDxClgStageCmdSts {
+  navNameShort: Str "DxClgStg3Sts"
+  navNameLong: Str "Direct Expansion Cooling Stage 3 Status"
+}
+
+UtahFCUClgStg4CmdPoint: UtahDxClgStageCmd {
+  navNameShort: Str "DxClgStg4Cmd"
+  navNameLong: Str "Direct Expansion Cooling Stage 4 Command"
+}
+
+UtahFCUClgStg4CmdStsPoint: UtahDxClgStageCmdSts {
+  navNameShort: Str "DxClgStg4Sts"
+  navNameLong: Str "Direct Expansion Cooling Stage 4 Status"
+}

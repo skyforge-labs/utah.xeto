@@ -97,7 +97,7 @@ class CheckPointNames
         fail("$q expected $rule")
       if (!spec.slot("siteRef").isa(ns.spec("sys::Ref"))) fail("$q missing site reference")
     }
-    if (points < 671 || slots < 2114) fail("Unexpected coverage: $points points, $slots slots")
+    if (points < 714 || slots < 2114) fail("Unexpected coverage: $points points, $slots slots")
     if (errors > 0) throw Err("$errors model errors")
     echo("PASS: $points concrete point types and $slots equipment point slots have valid names")
   }

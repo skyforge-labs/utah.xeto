@@ -39,7 +39,25 @@ class ReleaseChecks(unittest.TestCase):
     def test_preview_metadata(self):
         root = build.ROOT
         for lib in build.LIBS:
-            text = (root / lib / "lib.xeto").read_text(encoding="utf-8")
+            text = (build.SRC / lib / "lib.xeto").read_text(encoding="utf-8")
             self.assertIn('version: BuildVar "utah.version"', text)
             self.assertIn('license: BuildVar "utah.license"', text)
         self.assertTrue((root / "POINT-NAMING.md").is_file())
+
+    def test_github_release_tree(self):
+        directories = {p.name for p in build.SRC.iterdir() if p.is_dir()}
+        self.assertEqual(directories, set(build.LIBS))
+        self.assertTrue((build.SRC / "xeto-build.props").is_file())
+        for lib in build.LIBS:
+            files = list((build.SRC / lib).iterdir())
+            self.assertFalse(any(f.is_dir() for f in files), "GitHub fetch reads direct blobs only")
+            if lib != "utah":
+                self.assertIn('lib: "utah", versions: BuildVar "utah.version"',
+                              (build.SRC / lib / "lib.xeto").read_text(encoding="utf-8"))
+
+    def test_preview_version_matches_installer(self):
+        version = (build.ROOT / ".github/preview-version").read_text().strip()
+        if version:
+            self.assertRegex(version, r"^\d+\.\d+\.\d+$")
+            self.assertIn("utah.version=" + version,
+                          (build.SRC / "xeto-build.props").read_text().splitlines())

@@ -1,0 +1,51 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   09 Jan 2026   Paul Quinn   Creation
+//
+// Standalone heat exchanger — CHWS + HWS HX point shapes (same types as plant libs)
+
+UtahHeatExchanger: HeatExchanger {
+
+  points: {
+    // CHWS heat exchanger (chilled + condenser water)
+    hxChWEnab: UtahHxChWEnab?
+    hxChWCmd: UtahHxChWCmd?
+    hxChWHours: UtahHxChWHours?
+
+    priCWRetTemp: UtahPriCWRetTemp?
+    priCWSupTemp: UtahPriCWSupTemp?
+    priCWSupTempSp: UtahPriCWSupTempSp?
+
+    hxChWRetTemp: UtahHxChWRetTemp?
+    hxChWSupTemp: UtahHxChWSupTemp?
+    hxChWSupTempSp: UtahHxChWSupTempSp?
+
+    hxChWIsoVlvCmd: UtahHxChWIsoVlvCmd?
+    hxCWIsoVlvCmd: UtahHxCWIsoVlvCmd?
+
+    hxChWCPCmd: UtahHxChWCPCmd?
+    hxChWCPCmdSts: UtahHxChWCPCmdSts?
+    hxCWCPCmd: UtahHxCWCPCmd?
+    hxCWCPCmdSts: UtahHxCWCPCmdSts?
+
+    // HWS steam heat exchanger
+    hxStmEnab: UtahHxStmEnab?
+    hxStmCmd: UtahHxStmCmd?
+    hxStmHours: UtahHxStmHours?
+
+    hxStmETemp: UtahHxStmETemp?
+    hxStmLTemp: UtahHxStmLTemp?
+    hxStmPress: UtahHxStmPress?
+
+    hxStmHWETemp: UtahHxStmHWETemp?
+    hxStmHWLTemp: UtahHxStmHWLTemp?
+    hxStmHWLTempSp: UtahHxStmHWLTempSp?
+
+    hxStmHWIsoVlvCmd: UtahHxStmHWIsoVlvCmd?
+    hxStmHWCPCmd: UtahHxStmHWCPCmd?
+    hxStmHWCPCmdSts: UtahHxStmHWCPCmdSts?
+  }
+}

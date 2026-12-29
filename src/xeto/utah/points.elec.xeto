@@ -1,0 +1,75 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   30 Apr 2026   SkyForge   Creation
+//
+// Utah electric point specs used by meter equipment definitions.
+
+////////////////////////////////////////////////////
+// Electric Power
+////////////////////////////////////////////////////
+
+// Total imported active power from an electric meter.
+UtahElecPower: ElecAcActivePowerSensor {
+  total
+  import
+  navNameShort: Str "ElecPower"
+  navNameLong: Str "Electric Total Imported Active Power"
+}
+
+// Total imported reactive power from an electric meter.
+UtahElecReactivePower: ElecAcReactivePowerSensor {
+  total
+  import
+  navNameShort: Str "ElecReactivePower"
+  navNameLong: Str "Electric Total Imported Reactive Power"
+}
+
+// Total imported apparent power from an electric meter.
+UtahElecApparentPower: ElecAcApparentPowerSensor {
+  total
+  import
+  navNameShort: Str "ElecApparentPower"
+  navNameLong: Str "Electric Total Imported Apparent Power"
+}
+
+// Total AC power factor from an electric meter.
+UtahElecPowerFactor: ElecAcPfSensor {
+  total
+  navNameShort: Str "ElecPowerFactor"
+  navNameLong: Str "Electric Total Power Factor"
+}
+
+// AC frequency from an electric meter.
+UtahElecFrequency: ElecAcFreqSensor {
+  navNameShort: Str "ElecFrequency"
+  navNameLong: Str "Electric Frequency"
+}
+
+// Average line current, useful when individual phases are not modeled.
+UtahElecAvgCurrent: ElecAcRmsCurrentSensor {
+  elecLineAvg
+  navNameShort: Str "ElecAvgCurrent"
+  navNameLong: Str "Electric Average Line Current"
+}
+
+// Average line voltage, useful when individual phases are not modeled.
+UtahElecAvgVoltage: ElecAcRmsVoltageSensor {
+  elecLineAvg
+  navNameShort: Str "ElecAvgVoltage"
+  navNameLong: Str "Electric Average Line Voltage"
+}
+
+////////////////////////////////////////////////////
+// Electric Energy
+////////////////////////////////////////////////////
+
+// Total imported active energy from an electric meter.
+UtahElecEnergy: ElecAcActiveEnergySensor {
+  total
+  import
+  navNameShort: Str "ElecEnergy"
+  navNameLong: Str "Electric Total Imported Active Energy"
+}

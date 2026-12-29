@@ -1,0 +1,111 @@
+//
+// Copyright (c) 2026, SkyForge Labs
+// Licensed under the Academic Free License version 3.0
+//
+// History:
+//   07 Jan 2026   Paul Quinn   Creation
+//
+// Abstract base computer room air conditioner with all possible points (optional)
+
+UtahCRAC: Crac <abstract> {
+
+  chilledWaterPlantRef: Ref?
+  hotWaterPlantRef: Ref?
+
+  points: {
+    // Temperature Points
+    spcTemp:    UtahZoneTemp?
+    spcTempSp:  UtahZoneTempSp?
+
+    hotAisleTemp: UtahHotAisleTemp?
+    coldAisleTemp: UtahColdAisleTemp?
+
+  //  Discharge Air Points
+    daFanCmd:     UtahDaFanCmd?
+    daFanCmdSts:  UtahDaFanCmdSts?
+    daFanAlrm:    UtahDaFanAlrm?
+    daFanSpd:     UtahDaFanSpd?
+    daFanFreq:    UtahDaFanFreq?
+    daHum:        UtahDaHum?
+    daHumLmtHi:   UtahDaHumLmtHi?
+    daTemp:       UtahDaTemp?
+    daTempSp:     UtahDaTempSp?
+
+  //  Return Air Points
+    raTemp:       UtahRaTemp?
+    raHumidity:   UtahRaHum?
+    raDehumidifySp: UtahRaDehumidifySp?
+
+  //  Chilled Water Points
+    chWVlvPos:    UtahChWVlvPos?
+    chWVlvPosSts: UtahChWVlvPosSts?
+    chWCWETemp:   UtahChWCWETemp?
+    chWCWLTemp:   UtahChWCWLTemp?
+    chWFlow:      UtahChWFlow?
+    chWCAETemp:   UtahChWCAETemp?
+    chWCALTemp:   UtahChWCALTemp?
+    chWCALHum:    UtahChWCALHum?
+
+  //  DX Cooling Stages
+    clgStg1Cmd: UtahCRACClgStg1CmdPoint?
+    clgStg1CmdSts: UtahCRACClgStg1CmdStsPoint?
+    clgStg2Cmd: UtahCRACClgStg2CmdPoint?
+    clgStg2CmdSts: UtahCRACClgStg2CmdStsPoint?
+    clgStg3Cmd: UtahCRACClgStg3CmdPoint?
+    clgStg3CmdSts: UtahCRACClgStg3CmdStsPoint?
+    clgStg4Cmd: UtahCRACClgStg4CmdPoint?
+    clgStg4CmdSts: UtahCRACClgStg4CmdStsPoint?
+
+  //  Economize Mode
+    econMode:        UtahEconModeEnum?
+
+  //  Humidifier Points
+    humidifierEnab:    UtahHumidifierEnab?
+    humidifierCmd:     UtahHumidifierCmd?
+    humidifierVlvPos:  UtahHumidifierStmVlvPos?
+    humidifierFanCmd:  UtahHumidifierFanCmd?
+
+  //  Dehumidifier Points
+    dehumidifyMode:    UtahDehumidifyMode?
+    }
+}
+
+UtahCRACClgStg1CmdPoint: UtahDxClgStageCmd {
+  navNameShort: Str "DxClgStg1Cmd"
+  navNameLong: Str "Direct Expansion Cooling Stage 1 Command"
+}
+
+UtahCRACClgStg1CmdStsPoint: UtahDxClgStageCmdSts {
+  navNameShort: Str "DxClgStg1Sts"
+  navNameLong: Str "Direct Expansion Cooling Stage 1 Status"
+}
+
+UtahCRACClgStg2CmdPoint: UtahDxClgStageCmd {
+  navNameShort: Str "DxClgStg2Cmd"
+  navNameLong: Str "Direct Expansion Cooling Stage 2 Command"
+}
+
+UtahCRACClgStg2CmdStsPoint: UtahDxClgStageCmdSts {
+  navNameShort: Str "DxClgStg2Sts"
+  navNameLong: Str "Direct Expansion Cooling Stage 2 Status"
+}
+
+UtahCRACClgStg3CmdPoint: UtahDxClgStageCmd {
+  navNameShort: Str "DxClgStg3Cmd"
+  navNameLong: Str "Direct Expansion Cooling Stage 3 Command"
+}
+
+UtahCRACClgStg3CmdStsPoint: UtahDxClgStageCmdSts {
+  navNameShort: Str "DxClgStg3Sts"
+  navNameLong: Str "Direct Expansion Cooling Stage 3 Status"
+}
+
+UtahCRACClgStg4CmdPoint: UtahDxClgStageCmd {
+  navNameShort: Str "DxClgStg4Cmd"
+  navNameLong: Str "Direct Expansion Cooling Stage 4 Command"
+}
+
+UtahCRACClgStg4CmdStsPoint: UtahDxClgStageCmdSts {
+  navNameShort: Str "DxClgStg4Sts"
+  navNameLong: Str "Direct Expansion Cooling Stage 4 Status"
+}

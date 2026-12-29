@@ -1,21 +1,40 @@
-# Utah Xeto libraries
+# Utah Xeto for SkySpark 4.0.7
 
-Equipment and point models for projects using Utah DFCM Haystack tagging
-conventions. Version 0.0.5 is a preview under review. See the
-[validation report](VALIDATION.md) for coverage and known gaps. **SkySpark 4 is the maintained development line.** This project is
-under active development; review migration notes before upgrading.
+Version **0.0.6** is a preview of six consolidated equipment and point libraries
+for projects using Utah DFCM Haystack conventions. The [validation report](VALIDATION.md)
+covers the tested models and remaining mapping gaps. Review the
+[migration guide](MIGRATION.md) before changing a project.
 
-[Releases](https://github.com/skyforge-labs/utah.xeto/releases) ·
-[Contributing](CONTRIBUTING.md) · [Migration](MIGRATION.md) · [License](LICENSE)
+## Install from SkySpark
 
-## Compatibility
+1. Use a **SkySpark 4.0.7** test project. Back up any existing project data and libraries.
+2. Configure the GitHub library repository named `utah` with this URL
 
-- Baseline: SkySpark **4.0.6** or Haxall **4.0.6**, with sys/ph **5.0.x**.
-- Java **21+** and Python **3.10+** for the portable build script.
-- Later runtime versions need their own validation; SkySpark 3 is incompatible
-  with these artifacts. Its preserved source is on
-  [`legacy/skyspark3`](https://github.com/skyforge-labs/utah.xeto/tree/legacy/skyspark3).
-- The distribution license is **AFL-3.0**. SkySpark is a separate product.
+   `https://github.com/skyforge-labs/utah.xeto`
+
+   The GitHub adapter uses authenticated GraphQL. Configure credentials through
+   your administrator's repository settings. Keep credentials out of URLs and Git.
+3. In **Install**, choose the `utah` repository. After the
+   [v0.0.6 prerelease](https://github.com/skyforge-labs/utah.xeto/releases)
+   is published, select `utah` and the domains you need at **0.0.6**.
+   All five domains require the matching base version.
+4. Review the plan and verify the selected versions before installing.
+   Load the required libraries in the project and test representative records.
+
+If only 0.0.2 appears, check the release list and runtime version. SkySpark
+reads directories under `src/xeto` on GitHub release tags and caches its index.
+A merge alone does not update that index. Reopen the installer with a fresh
+repository session after publication. Legacy `utah.points` and `utah.equips.*`
+can still appear because earlier releases remain available. Do not mix them
+with the consolidated models. Check the version even if the UI labels it stable.
+
+For a read-only check in Axon, use the configured repository name.
+
+```axon
+libSearch("utah", "utah")
+libVersions("utah", "utah.ahu")
+libInstall("utah", ["utah-0.0.6", "utah.ahu-0.0.6"], {preview})
+```
 
 ## Libraries
 
@@ -35,74 +54,36 @@ Points provide compact `navNameShort` and descriptive `navNameLong` defaults.
 See [Point naming](POINT-NAMING.md) for the convention, equipment-specific names,
 and validation. Existing `navName` values remain available.
 
-| Runtime | Preview validation | Distribution |
-| --- | --- | --- |
-| SkySpark 4.0.6 | Compiled and loaded from binaries | Baseline |
-| Haxall 4.0.6 | Compiled and loaded from binaries | Baseline |
-| Haxall 4.0.7 | Experimental source adaptation via `python scripts/build.py --haxall 4.0.7` | Validation only |
-| SkySpark 4.0.7 | Untested | Unsupported |
+## Offline installation
 
-## Install a release
+Download `utah-xeto-0.0.6-skyspark-4.0.7.zip` and verify its SHA-256 against
+`SHA256SUMS` from the same release. Stop the test runtime and copy the six
+files from the archive's `lib/xeto/` into the work directory's `lib/xeto/`.
+Preserve unrelated files. Restart and check installed versions. Use a work
+directory without competing Utah sources. Never copy 4.0.6 binaries into
+4.0.7 or overwrite an active project's files.
 
-1. Download `utah-xeto-<version>-skyspark4.zip` from a SkySpark 4 release.
-   `SHA256SUMS` lists checksums for the ZIP and individual artifacts.
-2. Back up the existing Utah libraries and project data before upgrading.
-   Stop the target runtime before replacing libraries.
-3. Extract the ZIP to a temporary directory. Copy its six files from `lib/xeto/`
-   into the target SkySpark/Haxall **work directory's** `lib/xeto/` directory.
-   Keep the flat names such as `utah.ahu.xetolib`; do not rename them to the old
-   SkySpark 3 versioned-directory layout. Preserve unrelated libraries.
-4. Start the runtime and load the required libraries in the target project's
-   library management view. Include `utah` plus the domains you need.
-5. Verify the selected library version and a representative equipment/point
-   mapping in a test project before deploying to production.
+## Build and verify
 
-Use a work directory without another Utah source checkout for binary deployment.
-Source development and compiled-only installation are separate workflows.
-The release contains models, not customer records or automatic record migrations.
-See [MIGRATION.md](MIGRATION.md) for renamed library namespaces.
-
-## Build from source
+Clone the repository as its own work directory. The checkout root contains
+`src/xeto/`. Nesting the entire repository inside another `src/xeto/` adds
+an extra directory level. Use Java 21+ and Python 3.10+.
 
 ```sh
 git clone https://github.com/skyforge-labs/utah.xeto.git
 cd utah.xeto
+python -m unittest discover -s tests -v
 python scripts/build.py
-python scripts/build.py --haxall 4.0.7
+python scripts/build.py --runtime /path/to/skyspark-4.0.7
 ```
 
-The first build downloads the [public Haxall 4.0.6 runtime](https://github.com/haxall/haxall/releases/tag/v4.0.6)
-and verifies its pinned SHA-256. The build copies only the six public libraries
-into a temporary work directory, compiles them, then loads every compiled library
-in a second environment with **no Utah source**. Packaging writes `dist/v<version>/`.
-The script never installs into a running project or modifies an existing runtime.
+The default build downloads checksum-pinned Haxall 4.0.7. The last command
+uses a local SkySpark distribution instead. Both build in temporary work
+directories and test direct compilation and the GitHub installer compiler.
+Use `python scripts/build.py --package` from a clean commit for offline assets.
 
-To use an existing runtime instead of downloading Haxall:
+The previous [4.0.6 development snapshot](https://github.com/skyforge-labs/utah.xeto/tree/1ecf6007d41892df2fbe1ea715370463a0d6b93e)
+and [SkySpark 3 branch](https://github.com/skyforge-labs/utah.xeto/tree/legacy/skyspark3)
+are available separately. Later runtime versions need their own validation.
 
-```sh
-python scripts/build.py --runtime /path/to/skyspark-4.0.6
-```
-
-On Windows, use a quoted Windows path. `--runtime` takes the distribution directory
-containing `lib/java/sys.jar`, not your project/work directory.
-
-The repository intentionally has library folders at its root so it can also be
-checked out directly as a SkySpark work directory's `src/xeto/`. In that layout,
-the configured SkySpark 4 CLI can build the libraries directly:
-
-```sh
-xeto4 build utah utah.ahu utah.terminal utah.hotwater utah.chilledwater utah.meter
-```
-
-`xeto4` is a local wrapper name; the portable Python script works without it.
-
-## Use and contribute
-
-Reference qualified names such as `utah.ahu::UtahAhu` or
-`utah.terminal::UtahVav`. Extend a model for a specific equipment configuration
-and validate its required points and references against your site data.
-Compilation and binary loading do not certify conformance of a real building.
-
-Open an [issue](https://github.com/skyforge-labs/utah.xeto/issues) for missing
-equipment, mapping problems, or documentation corrections. See
-[CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow.
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [AFL-3.0](LICENSE)
